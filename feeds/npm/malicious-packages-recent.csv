@@ -14543,7 +14543,6 @@ canvas_webgl_minimal,11.11.13,MAL-2026-20110
 capacitor-assets,1.0.0,MAL-2026-11457
 capacitor-plugin-service-worker,100.0.0,MAL-2026-3327
 capacitor-plugin-service-worker,100.2.0,MAL-2026-3327
-capacitor-voice-recorder-wav,6.0.3,MAL-2025-190921
 capacity-capacity-core,35.3.7,MAL-2026-12522
 capes-ui,10.0.7,MAL-2025-49400
 capes-ui,10.0.8,MAL-2025-49400
@@ -23450,8 +23449,6 @@ git-userhub,2.1.4,MAL-2026-4573
 git-userhub,2.1.5,MAL-2026-4573
 gitgotgottten,1.0.0,MAL-2025-734
 gitgotgottten,1.0.1,MAL-2025-734
-github-action-for-generator,2.1.27,MAL-2025-190845
-github-action-for-generator,2.1.28,MAL-2025-190845
 github-app-sts-action,1.0.1,MAL-2026-12389
 github-archiver,1.0.0,MAL-2026-5259
 github-archiver,1.0.1,MAL-2026-5259
@@ -26528,6 +26525,7 @@ lil-swisgom-hlepers,49.9.9,MAL-2026-15689
 lilgabriel-baileys,2.5.10,MAL-2026-18985
 lilgabriel-baileys,2.5.8,MAL-2026-18985
 lilgabriel-baileys,2.5.9,MAL-2026-18985
+lilith-skill,0.1.3,MAL-2026-20746
 lilys-baileys,1.3.2,MAL-2026-17398
 lilys-baileys,1.3.3,MAL-2026-17398
 limit-size,0.2.4,MAL-2026-4143
@@ -32852,6 +32850,7 @@ sjs-builders,1.0.4,MAL-2026-6877
 sjs-lint-build1,1.0.4,MAL-2026-2528
 sk-lib-enc,1.0.2,MAL-2026-17284
 sketch-measure,99.9.9,MAL-2026-1096
+skilldrop-cli,1.19.0,MAL-2026-20745
 skills-detector,2.0.4,MAL-2026-4670
 skills-detector,2.0.5,MAL-2026-4670
 skillward,0.1.1,MAL-2026-18220
