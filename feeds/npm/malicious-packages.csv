@@ -7057,6 +7057,7 @@ Package,Version,MalId
 @flexmr/utils,10.0.12,MAL-2026-17888
 @flexmr/utils,2.0.12,MAL-2026-17888
 @flexmr/utils,3.0.12,MAL-2026-17888
+@fliaping/cranibox-desktop-win32-x64,1.2.2-dev.383,MAL-2026-21131
 @flight-common/components,1.2.9213,MAL-2025-42122
 @flight-common/models,1.2.9213,MAL-2025-42123
 @flight-common/services,1.2.9213,MAL-2025-42124
@@ -9275,6 +9276,8 @@ Package,Version,MalId
 @kp-admin/main,20.0.0,MAL-2024-9032
 @kre64/hello-npm-test,1.0.0,MAL-2026-17868
 @krentzen/buffer-reverse,1.0.3,MAL-2026-6536
+@krispedia/baileys,6.7.23,MAL-2026-21127
+@krispedia/baileys,6.7.24,MAL-2026-21127
 @kropa/baileys,1.0.0,MAL-2026-20310
 @kropa/baileys,1.0.1,MAL-2026-20310
 @kropa/baileys,1.0.2,MAL-2026-20310
@@ -41779,6 +41782,7 @@ aware_worm_0xrequest,,MAL-2025-99708
 aware_xerinae_z3n,,MAL-2025-112758
 awell-libs,1.999.0,MAL-2023-8011
 awesome-camera,,MAL-2025-2646
+awesome-cli-builders,,MAL-2026-21114
 awesome-cli-logger,1.0.0,MAL-2026-6799
 awesome-cli-logger,1.2.0,MAL-2026-6799
 awesome-icon,,MAL-2025-15215
@@ -43910,6 +43914,7 @@ base-app-unauth,,MAL-2022-1464
 base-counter-web,,MAL-2026-2691
 base-css-styles,,MAL-2022-1465
 base-encryption,9.9.10,MAL-2025-1066
+base-eth-checksum,,MAL-2026-21115
 base-figma-docs,,MAL-2022-1466
 base-hashing,,MAL-2025-4815
 base-or-engine,,MAL-2026-2319
@@ -58590,6 +58595,7 @@ classlink-zjrua8lg,,MAL-2026-15188
 classlink-zwfxjs6w,,MAL-2026-15189
 classnames-25,,MAL-2026-21064
 classnames-benchmarks,,MAL-2023-8453
+classnames-sub-folk,,MAL-2026-21116
 classroomhomework,1.0.0,MAL-2026-14448
 classroomlesson,1.0.0,MAL-2026-14449
 classroomwork,1.0.0,MAL-2026-14450
@@ -61265,6 +61271,7 @@ common-logify,7.12.0,MAL-2025-41544
 common-modal-module,,MAL-2025-17428
 common-node-libraries,,MAL-2025-17429
 common-pcode,,MAL-2022-2124
+common-player,,MAL-2026-21098
 common-plum-barracuda,,MAL-2025-67329
 common-pointer-cellotrack-api,,MAL-2025-17430
 common-red-sparrow,,MAL-2025-67330
@@ -65248,6 +65255,7 @@ curly_stork_z3n,,MAL-2025-101161
 curly_swordfish_z3n,,MAL-2025-101162
 curly_takin_z3n,,MAL-2025-77461
 curly_whippet_z3n,,MAL-2025-77462
+currency-player,,MAL-2026-21099
 currency-util,,MAL-2025-6709
 currencylayer-adapter,,MAL-2022-2275
 current-context-urn,99.10.9,MAL-2026-2258
@@ -68167,6 +68175,7 @@ demo-npm-dmm,,MAL-2025-18273
 demo-pet-store,2.0.1,MAL-2025-48559
 demo-pet-store,2.0.2,MAL-2025-48559
 demo-pipelinetest,,MAL-2026-1219
+demo-pkg-e2e,1.0.0,MAL-2026-21130
 demo-resources,5.5.1,MAL-2024-11165
 demo-saas,1.0.0,MAL-2023-8418
 demo-sridhar.com,,MAL-2024-1508
@@ -75644,6 +75653,7 @@ dowload_ebok_12_dias_para_atualizar_sua_vida_by_tiago_brunet_m123o,,MAL-2026-192
 dowload_ebok_14_la_autobiografia_by_johan_cruyff_8x4mz,,MAL-2026-19298
 dowload_ebok_160_questions_on_the_kabbalah_by_raphael_afilalo_i85ul,,MAL-2026-19299
 dowload_ebok_1917_une_passion_russe_by_max_gallo_d2xeh,,MAL-2025-47476
+dowload_ebok_1999_aftensang_by_gunnar_staalesen_7zfmh,,MAL-2026-21135
 dowload_ebok_1_and_2_thessalonians_by_andy_johnson_7yj6d,,MAL-2026-19671
 dowload_ebok_21_ways_to_increase_employee_engagement_by_pat_heydlauff_bcp71,,MAL-2026-19300
 dowload_ebok_5_histoires_de_petit_ours_brun_les_loisirs_by_marie_aubinais_daniele_bour_1ed5t,,MAL-2026-19301
@@ -75706,6 +75716,7 @@ dowload_ebok_blood_kissed_by_keri_arthur_jewbt,,MAL-2026-19688
 dowload_ebok_body_of_water_by_chris_dombrowski_gyjxr,,MAL-2026-19329
 dowload_ebok_bound_to_surrender_a_doms_of_genesis_novella_by_jenna_jacob_qisab,,MAL-2026-19689
 dowload_ebok_bound_todliche_erinnerung_by_cynthia_eden_xnw3s,,MAL-2026-19330
+dowload_ebok_brave_by_adele_bellis_0387y,,MAL-2026-21136
 dowload_ebok_bread_toast_crumbs_by_alexandra_stafford_31rd1,,MAL-2026-19331
 dowload_ebok_built_on_bones_by_brenna_hassett_zr43f,,MAL-2026-19332
 dowload_ebok_c_programmieren_lernen_fur_dummies_by_dan_gookin_obrev,,MAL-2026-19690
@@ -75778,6 +75789,7 @@ dowload_ebok_det_fjerde_offeret_by_erica_spindler_wo3hj,,MAL-2026-19366
 dowload_ebok_detalles_que_enamoran_by_david_gomez_1plm1,,MAL-2026-19716
 dowload_ebok_diario_das_coincidencias_by_joao_anzanello_carrascoza_x02yl,,MAL-2026-19268
 dowload_ebok_diario_de_uma_vegana_by_alana_rox_x1fm3,,MAL-2026-19717
+dowload_ebok_diario_do_amor_inteligente_by_renato_cardoso_cristiane_cardoso_937jf,,MAL-2026-21137
 dowload_ebok_die_abenteuer_des_huckleberry_finn_by_mark_twain_fluwc,,MAL-2026-19367
 dowload_ebok_die_auserwahlten_phase_null_by_james_dashner_11nzl,,MAL-2026-19368
 dowload_ebok_die_din_en_iso_9001_2015_verstehen_by_simone_brugger_gebhardt_dg4ii,,MAL-2026-19718
@@ -75806,6 +75818,7 @@ dowload_ebok_ecchi_gallery_by_takumi_kobayashi_c8fuf,,MAL-2026-19730
 dowload_ebok_ei_ei_by_marten_toonder_hefgk,,MAL-2026-19379
 dowload_ebok_eindspel_by_tom_clancy_peter_telep_6fkd5,,MAL-2026-19380
 dowload_ebok_eine_insel_im_roten_meer_by_thomas_a_seidel_wolfgang_ratzmann_y0yn1,,MAL-2026-19381
+dowload_ebok_el_arte_de_respirar_by_danny_penman_iv1rw,,MAL-2026-21138
 dowload_ebok_el_cid_by_jose_luis_corral_gimo4,,MAL-2026-19382
 dowload_ebok_el_comisario_bordelli_by_marco_vichi_a2qx7,,MAL-2026-19383
 dowload_ebok_el_compromiso_de_ana_by_corin_tellado_jia6w,,MAL-2026-19384
@@ -75981,6 +75994,7 @@ dowload_ebok_la_grande_fuga_by_susan_elizabeth_phillips_hmdt8,,MAL-2026-19482
 dowload_ebok_la_guerra_de_los_seis_dias_by_50minutos_es_2drav,,MAL-2026-19483
 dowload_ebok_la_historia_universal_en_100_preguntas_by_luis_e_inigo_fernandez_0w097,,MAL-2026-19062
 dowload_ebok_la_huitieme_vibration_by_carlo_lucarelli_fa21i,,MAL-2026-19251
+dowload_ebok_la_lumiere_vous_va_si_bien_by_rebecca_campbell_ts28u,,MAL-2026-21139
 dowload_ebok_la_maitrise_de_l_amour_by_don_miguel_ruiz_dg9x9,,MAL-2026-19484
 dowload_ebok_la_noble_ladrona_serie_chadwick_1_by_mariam_orazal_sou2o,,MAL-2026-19485
 dowload_ebok_la_preghiera_che_guarisce_by_alexis_carrel_3kfx8,,MAL-2026-19486
@@ -76055,6 +76069,7 @@ dowload_ebok_maximiliano_emperador_de_mexico_by_carlos_tello_diaz_ql02i,,MAL-202
 dowload_ebok_mein_fur_immer_by_b_h_bartsch_jjche,,MAL-2026-19064
 dowload_ebok_meisjesherinneringen_by_annie_ernaux_xpnqe,,MAL-2026-19804
 dowload_ebok_mejora_la_eficacia_de_tus_reuniones_by_50minutos_foe2n,,MAL-2026-19517
+dowload_ebok_memory_man_by_david_baldacci_w55ze,,MAL-2026-21140
 dowload_ebok_menschliche_kommunikation_by_paul_watzlawick_janet_h_beavin_don_d_jackson_tk48o,,MAL-2026-19518
 dowload_ebok_mettici_il_cuore_by_antonino_cannavacciuolo_ihq7u,,MAL-2026-19805
 dowload_ebok_mi_bipolaridad_y_sus_maremotos_by_catalina_gallo_8f5ae,,MAL-2026-19519
@@ -76092,6 +76107,7 @@ dowload_ebok_on_the_fourfold_root_of_the_principle_of_suffici_a_by_arthur_schope
 dowload_ebok_once_a_hero_by_raine_cantrell_y5qct,,MAL-2026-19816
 dowload_ebok_one_piece_79_by_eiichiro_oda_mbvhw,,MAL-2026-19537
 dowload_ebok_one_piece_edition_originale_tome_45_by_eiichiro_oda_54inu,,MAL-2026-19538
+dowload_ebok_one_piece_edition_originale_tome_46_by_eiichiro_oda_nm7bl,,MAL-2026-21141
 dowload_ebok_one_piece_edition_originale_tome_49_by_eiichiro_oda_gsx5i,,MAL-2026-19280
 dowload_ebok_one_punch_man_vol_11_by_one_dk86i,,MAL-2025-47479
 dowload_ebok_oranges_by_john_mcphee_6dfq3,,MAL-2026-19539
@@ -76127,6 +76143,7 @@ dowload_ebok_quand_la_mediumnite_s_impose_le_temoignage_bo_by_florence_hubert_c2
 dowload_ebok_quatre_filles_et_un_chateau_by_julia_quinn_eloisa_james_connie_brockway_f74qd,,MAL-2026-19557
 dowload_ebok_quem_perdoa_liberta_by_wanderley_oliveira_f5dmd,,MAL-2026-19558
 dowload_ebok_quicken_2017_the_complete_beginners_guide_by_gack_davidson_fxl3y,,MAL-2026-20367
+dowload_ebok_quien_domina_el_mundo_by_noam_chomsky_vbwee,,MAL-2026-21142
 dowload_ebok_quien_manda_aqui_by_felipe_gonzalez_gerson_damiani_jose_fernandez_a_63oo3,,MAL-2026-19826
 dowload_ebok_ragdoll_dein_letzter_tag_by_daniel_cole_hbs5n,,MAL-2026-19559
 dowload_ebok_ramcharitmanas_by_tulsidas_1ad93,,MAL-2026-19560
@@ -76282,6 +76299,7 @@ dowload_ebok_the_way_of_the_strangers_by_graeme_wood_wsep5,,MAL-2026-19885
 dowload_ebok_the_way_of_the_superior_man_by_david_deida_df8yi,,MAL-2026-19886
 dowload_ebok_the_wheel_of_health_the_secret_path_of_hunza_by_g_t_wrench_12f10,,MAL-2026-19627
 dowload_ebok_the_white_rabbit_chronicles_by_gena_showalter_zri68,,MAL-2026-19628
+dowload_ebok_the_wicked_horse_1_wicked_fall_by_sawyer_bennett_pr7v6,,MAL-2026-21143
 dowload_ebok_the_world_as_will_and_representation_by_arthur_schopenhauer_yrs4w,,MAL-2026-19887
 dowload_ebok_the_wrong_side_of_goodbye_by_michael_connelly_ecur8,,MAL-2026-20447
 dowload_ebok_theraband_by_thorsten_tschirner_edp0s,,MAL-2026-19629
@@ -76649,6 +76667,7 @@ dradis,,MAL-2025-5771
 draft-js-mention-plugin-vixlet,,MAL-2025-18732
 draft-js-sticker-plugin-vixlet,,MAL-2025-18733
 drafteo,,MAL-2025-18734
+drag-dialog,,MAL-2026-21100
 dragand-fileinfo-plugin,,MAL-2025-18735
 dragand-player-plugin,,MAL-2025-18736
 dragand-subtitle-plugin,,MAL-2025-18737
@@ -82694,6 +82713,7 @@ env-debug-logger,1.0.3,MAL-2024-9596
 env-debug-logger,1.0.4,MAL-2024-9596
 env-debug-logger,1.0.5,MAL-2024-9596
 env-embed,2.5.5,MAL-2026-2359
+env-expand-node,,MAL-2026-21117
 env-expand-radix,,MAL-2026-21065
 env-expanded,2.5.5,MAL-2026-2360
 env-express,2.5.5,MAL-2026-2361
@@ -90184,6 +90204,8 @@ farout-sync-regulus-node-config,,MAL-2025-142426
 farout-tethys-antares-koa,,MAL-2025-142427
 farout-vega-vulcan-rollup,,MAL-2025-142428
 farout-yonder-convict-iota,,MAL-2025-142429
+farplotzy,0.1.0,MAL-2026-21129
+farplotzy,1.0.1,MAL-2026-21129
 farwolf,,MAL-2025-20232
 fas_elbridge_server,,MAL-2023-8339
 fascinating-blush-gecko,,MAL-2025-68250
@@ -94525,6 +94547,7 @@ fluxible-minimal-example,3.0.1,MAL-2025-6931
 fluxible-repo,,MAL-2022-3085
 fluxible-router-example,1.3.5,MAL-2025-41566
 fluxible.io,,MAL-2025-20725
+flv-video-player,,MAL-2026-21101
 flxyop-devapptea,,MAL-2025-102837
 flybook-table,1.0.0,MAL-2024-12182
 flycord,1.0.5,MAL-2026-1198
@@ -98134,6 +98157,7 @@ gene-rator-updated-omlet-arcade-h-a-c-k-gen-erat-or-7t121y,,MAL-2026-20915
 gene-teadev,,MAL-2025-103075
 genealogy-angular,1.1.1,MAL-2024-149
 genehive,,MAL-2025-21261
+general-video-player,,MAL-2026-21102
 general_aardwolf_amethyst-75,,MAL-2025-111936
 general_aphid_dumbs,,MAL-2025-103076
 general_beetle_z3n,,MAL-2025-114163
@@ -106969,6 +106993,7 @@ hawkingradiation-volcanology-npm-delphinus,,MAL-2025-187298
 hawkingradiation-xenobiology-prettier-stylelint-buffer,,MAL-2025-187299
 haxewumbo,,MAL-2025-22295
 hayalevi,,MAL-2025-22296
+haydraxbaileys,1.0.0,MAL-2026-21128
 hayes-teadev,,MAL-2025-103616
 haywyre,,MAL-2025-22297
 hazecod,,MAL-2025-22298
@@ -107072,6 +107097,7 @@ health-check-node,,MAL-2026-362
 health-check-nodejs,3.16.1,MAL-2024-7836
 health-gbm-common,,MAL-2024-962
 health-payload-16,,MAL-2026-21066
+health-payload-byte,,MAL-2026-21118
 health-relay-client,1.0.3,MAL-2026-19094
 health-relay-client,1.0.4,MAL-2026-19094
 healthbot-container,,MAL-2025-42002
@@ -108597,6 +108623,7 @@ hhland,,MAL-2022-3623
 hhotel,,MAL-2025-22423
 hhsoig-design-system-core,,MAL-2022-3624
 hhuen,,MAL-2022-3625
+hi-kang-open-video,,MAL-2026-21103
 hiagentevilmcp,,MAL-2026-1178
 hiagenttest,,MAL-2026-1950
 hiagentxhjrce,,MAL-2026-532
@@ -110934,6 +110961,7 @@ hyrule-react-commons,2.0.4,MAL-2023-1204
 hytb3nqln1s0tp3d7ygf2wnl9djb5emc,,MAL-2025-22866
 hytm-loader,,MAL-2022-3742
 hyuimsoue,9.90.1,MAL-2024-9659
+hyupload-vue2sl,,MAL-2026-21104
 hyvee.com,3.3.3,MAL-2023-8318
 hyvorlas-notthedevs,,MAL-2025-103870
 hzero-ued-icon,99.0.1,MAL-2025-48367
@@ -125981,6 +126009,8 @@ kasms,1.0.4,MAL-2023-1494
 kasms,1.0.5,MAL-2023-1494
 kasms,1.0.6,MAL-2023-1494
 kasms,1.0.8,MAL-2023-1494
+kaspacore-lib,1.0.1,MAL-2026-21126
+kaspacore-lib,1.1.1,MAL-2026-21126
 kastjs,,MAL-2022-4116
 kastra-entanglement-lint-staged-wormhole,,MAL-2025-44845
 kastra-flare-wasat-nodemon,,MAL-2025-24337
@@ -127499,6 +127529,7 @@ kinetic-typeorm-less-loader-markdownlint,,MAL-2025-144187
 kinetic-upgrade-pino-sagitta,,MAL-2025-187696
 kinetic-xo-tool-polaris,,MAL-2025-44874
 kinetix-default-token-list,1.0.5,MAL-2025-191117
+king-app-ui,,MAL-2026-21105
 kingasd,,MAL-2025-49323
 kingchos,,MAL-2025-24528
 kinggupong,,MAL-2026-1369
@@ -137007,9 +137038,11 @@ logrocket-utils,,MAL-2025-25552
 logrocket-video,,MAL-2025-25553
 logrocket-video-common,,MAL-2025-25554
 logrocket-video-mirror,,MAL-2025-25555
+logs-bin,,MAL-2026-21119
 logs-bind,,MAL-2025-4628
 logs-buffer,,MAL-2025-4439
 logs-conf,,MAL-2025-4629
+logs-dump,,MAL-2026-21120
 logsoul,,MAL-2025-25556
 logstealer,,MAL-2025-49420
 logsymbles,,MAL-2025-25557
@@ -150268,6 +150301,7 @@ mpc-ap-styles,3.999.0,MAL-2023-8030
 mpc-ap-styles,4.999.0,MAL-2023-8030
 mpctouch,,MAL-2025-26815
 mpdncbtwfkvoajuy,,MAL-2025-26816
+mpeg-video-player,,MAL-2026-21106
 mperham,,MAL-2025-26817
 mpesa-backoffice-ekyc-backend,,MAL-2025-55034
 mpesa-backoffice-ekyc-frontend,2.17.13-EKYC,MAL-2025-42028
@@ -154953,6 +154987,7 @@ nano-perf,2.0.0,MAL-2026-11204
 nano-perf,2.0.1,MAL-2026-11204
 nano-perf,2.1.0,MAL-2026-11204
 nano-perf,2.2.0,MAL-2026-11204
+nano-semver-bump,,MAL-2026-21121
 nanoid-js,,MAL-2026-418
 nanold,,MAL-2025-27072
 nanonets_ai_website,,MAL-2022-4783
@@ -189467,6 +189502,8 @@ restpilot,,MAL-2025-5725
 restrict-imports,,MAL-2026-1353
 restsims,,MAL-2025-32160
 resttask,,MAL-2025-32161
+result-type-io,,MAL-2026-21122
+result-type-tool,,MAL-2026-21123
 resulting-copper-termite,,MAL-2025-70366
 resulting-maroon-tarsier,,MAL-2025-70367
 resulting-salmon-felidae,,MAL-2025-70368
@@ -192878,6 +192915,7 @@ rjammda,,MAL-2022-5812
 rjeactjs,1.1.2,MAL-2026-7397
 rjeactjs,1.1.4,MAL-2026-7397
 rjeactjs,8.7.6,MAL-2026-7397
+rjs-biginteger,,MAL-2026-21124
 rjs-dev-fixture,,MAL-2022-5813
 rjs-prod-fixture,,MAL-2022-5814
 rjs-test,55.3.1,MAL-2025-5594
@@ -204111,6 +204149,8 @@ skyvue,,MAL-2025-33399
 skywatcher,,MAL-2025-171881
 skywriter_server,,MAL-2022-6156
 sl-em7-gql,,MAL-2025-33400
+sl-upload,,MAL-2026-21107
+sl-upload-v3,,MAL-2026-21108
 slabs-birthday-danger,,MAL-2025-46086
 slabs-have-child,,MAL-2025-46087
 slabuni-nibia-lubi,,MAL-2025-166000
@@ -212782,6 +212822,7 @@ tailwindcss-contact-forms,0.5.9,MAL-2026-16124
 tailwindcss-contact-forms,0.6.0,MAL-2026-16124
 tailwindcss-contact-forms,0.6.1,MAL-2026-16124
 tailwindcss-contact-forms,0.6.2,MAL-2026-16124
+tailwindcss-devtools,,MAL-2026-21109
 tailwindcss-effect-lab,0.0.0-stage,MAL-2026-18087
 tailwindcss-effect-lab,1.6.7,MAL-2026-18087
 tailwindcss-effector,1.7.0,MAL-2026-6472
@@ -239637,6 +239678,7 @@ vue-device-momo,99.1.0,MAL-2025-3125
 vue-dexpot-dk,,MAL-2022-6990
 vue-docs-image-recognition,,MAL-2022-6991
 vue-dummyy,,MAL-2025-4037
+vue-easy-player,,MAL-2026-21110
 vue-gop-authenticate,0.0.0,MAL-2025-3925
 vue-gop-authenticate,13.5.6,MAL-2025-3925
 vue-gws,,MAL-2023-948
@@ -239676,6 +239718,7 @@ vue-scoped-css,9.9.0,MAL-2026-1538
 vue-search-ui-demo,1.0.0,MAL-2025-1266
 vue-sectest,0.0.1,MAL-2025-3426
 vue-sfc-require-hook,,MAL-2025-48769
+vue-slider-timer-control,,MAL-2026-21111
 vue-smooth,,MAL-2022-6994
 vue-ssr-devtools,1.0.0,MAL-2025-3656
 vue-stock-chart,,MAL-2025-38673
@@ -239684,6 +239727,7 @@ vue-style-gloder,,MAL-2022-6995
 vue-template-compiler-plugin,2.7.18,MAL-2026-3777
 vue-test-utils-mic,,MAL-2022-6996
 vue-vibe,,MAL-2025-4290
+vue-video-da-hua,,MAL-2026-21112
 vue-weapp,,MAL-2025-38675
 vue-webviews,0.0.0,MAL-2024-1549
 vue2-amis-custom-widget-k,1.1.10,MAL-2024-1310
@@ -255354,6 +255398,7 @@ zwirir,17.18.19,MAL-2024-9928
 zwirir,17.78.38,MAL-2024-9928
 zworikso,3.90.1,MAL-2024-9929
 zwork,,MAL-2024-1602
+zwplayer-react-sl,,MAL-2026-21113
 zwplayer-vue2x,1.0.35,MAL-2026-21048
 zwplayer-vue2x,1.0.36,MAL-2026-21048
 zx3rt,,MAL-2025-41235
