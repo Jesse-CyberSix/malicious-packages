@@ -9459,6 +9459,7 @@ Package,Version,MalId
 @trashcore/baileys,4.2.5,MAL-2026-18905
 @trashcore/baileys,4.2.6,MAL-2026-18905
 @trashcore/baileys,4.2.7,MAL-2026-18905
+@travaxis/travaxis-motion-engine,,MAL-2026-21145
 @tribe-digital/shopify-starter-theme,99.9.1,MAL-2026-5664
 @trp-ii-ii-component-library/ii-components,99.99.99,MAL-2026-7098
 @trp-individual-investor-adv-disc/adv-shared,99.99.99,MAL-2026-5056
@@ -35232,6 +35233,7 @@ velabuild,2.1.0,MAL-2026-13493
 velabuild,2.1.1,MAL-2026-13493
 velabuild,2.2.0,MAL-2026-13493
 veldora,1.0.1,MAL-2026-11018
+velnoric-schema-weaver,,MAL-2026-21146
 velocityfix,1.0.0,MAL-2026-6487
 velocityfix,1.0.1,MAL-2026-6487
 velocityfix,1.0.2,MAL-2026-6487
