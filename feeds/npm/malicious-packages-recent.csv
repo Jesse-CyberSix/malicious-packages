@@ -7005,6 +7005,7 @@ Package,Version,MalId
 @quantixfinance/tron,1.0.0,MAL-2026-15855
 @quantixfinance/ui,1.0.0,MAL-2026-15856
 @quantixfinance/wallet,1.0.0,MAL-2026-15857
+@querying/sneaky-win32-x64,0.5.14,MAL-2026-21002
 @querying/sneaky-win32-x64,0.5.15,MAL-2026-21002
 @quickcall/krew,0.1.7,MAL-2026-10494
 @quukk/opencode-clawmessenger,1.1.10,MAL-2026-10495
@@ -10763,6 +10764,7 @@ Package,Version,MalId
 @zaka13/zakasite,,MAL-2026-17810
 @zakhaevv/envai,,MAL-2026-1172
 @zakir300408/wechat-companion,0.1.0,MAL-2026-20133
+@zakir300408/wechat-companion,0.2.0,MAL-2026-20133
 @zannstore/baileys,2.2.6,MAL-2026-11179
 @zannstore/baileys,2.2.7,MAL-2026-11179
 @zannstore/baileys,2.2.8,MAL-2026-11179
@@ -13306,7 +13308,6 @@ beaver-ui-storybook-addon-code-description,35.7.7,MAL-2026-12826
 beaver-ui-subheader,35.7.2,MAL-2026-12827
 beaver-ui-table,35.2.7,MAL-2026-12828
 bee-quarl,,MAL-2026-1103
-beep-types,,MAL-2025-192296
 bella-tahutek63-miaww,3.4.1,MAL-2025-83643
 bellacloudy,26.3.13,MAL-2026-18950
 bellacloudy,26.3.14,MAL-2026-18950
@@ -19827,7 +19828,6 @@ elf-stats-aurora-cocoa-911,,MAL-2025-192587
 elf-stats-aurora-drum-979,1.0.0,MAL-2025-192734
 elf-stats-aurora-drum-979,1.0.1,MAL-2025-192734
 elf-stats-aurora-garland-513,1.0.1,MAL-2025-191989
-elf-stats-aurora-mailbag-938,1.0.1,MAL-2025-192325
 elf-stats-aurora-rocket-733,250.4.50,MAL-2025-192735
 elf-stats-aurora-sleigh-694,1.0.0,MAL-2025-192470
 elf-stats-aurora-sparkler-752,1.0.0,MAL-2025-192471
@@ -19838,7 +19838,6 @@ elf-stats-aurora-toy-659,99.9.9,MAL-2025-192278
 elf-stats-aurora-workbench-513,999.0.0,MAL-2025-191990
 elf-stats-aurora-workbench-5l3,999.0.0,MAL-2025-191991
 elf-stats-bright-bow-377,1.0.0,MAL-2025-191992
-elf-stats-bright-cocoa-293,,MAL-2025-192297
 elf-stats-bright-cushion-246,2.1.0,MAL-2025-191993
 elf-stats-bright-cushion-246,2.2.0,MAL-2025-191993
 elf-stats-bright-cushion-246,3.0.0,MAL-2025-191993
@@ -19851,8 +19850,6 @@ elf-stats-bright-star-712,1.0.0,MAL-2025-191994
 elf-stats-bright-star-712,1.0.1,MAL-2025-191994
 elf-stats-bright-star-712,1.0.2,MAL-2025-191994
 elf-stats-bright-workbench-558,1.0.0,MAL-2026-7257
-elf-stats-candlelit-hollyberry-248,1.0.0,MAL-2025-192326
-elf-stats-candlelit-marshmallow-663,,MAL-2025-192298
 elf-stats-candlelit-nutcracker-184,1.0.0,MAL-2025-192472
 elf-stats-candlelit-nutcracker-184,1.0.1,MAL-2025-192472
 elf-stats-candlelit-nutcracker-184,1.0.2,MAL-2025-192472
@@ -19873,8 +19870,6 @@ elf-stats-candystriped-cookiejar-799,2.4.3,MAL-2025-192475
 elf-stats-candystriped-cookiejar-799,3.4.3,MAL-2025-192475
 elf-stats-candystriped-cookiejar-799,4.4.3,MAL-2025-192475
 elf-stats-candystriped-cookiejar-799,5.4.3,MAL-2025-192475
-elf-stats-candystriped-garland-735,1.0.1,MAL-2025-192327
-elf-stats-candystriped-garland-735,1.0.2,MAL-2025-192327
 elf-stats-candystriped-hollyberry-986,99.9.9,MAL-2025-191997
 elf-stats-candystriped-hollyberry-986,99.9.99,MAL-2025-191997
 elf-stats-candystriped-lantern-205,1.0.1,MAL-2025-191998
@@ -19951,7 +19946,6 @@ elf-stats-cosy-sled-550,1.0.0,MAL-2025-192328
 elf-stats-cosy-sleigh-356,99.0.0,MAL-2025-191980
 elf-stats-cosy-sleigh-356,99.0.1,MAL-2025-191980
 elf-stats-cosy-sparkler-518,1.0.0,MAL-2025-192491
-elf-stats-cosy-toy-308,1.0.0,MAL-2025-192329
 elf-stats-cosy-wishlist-811,1.0.2,MAL-2025-192013
 elf-stats-cranberry-hollyberry-804,1.0.0,MAL-2025-192208
 elf-stats-cranberry-pinecone-878,1.0.0,MAL-2025-192330
@@ -20001,8 +19995,6 @@ elf-stats-evergreen-nightcap-747,1.3.1,MAL-2025-192495
 elf-stats-evergreen-nightcap-747,1.4.0,MAL-2025-192495
 elf-stats-evergreen-nightcap-747,2.0.0,MAL-2025-192495
 elf-stats-evergreen-pantry-410,99.0.0,MAL-2025-192280
-elf-stats-evergreen-satchel-264,1.0.0,MAL-2025-192331
-elf-stats-evergreen-satchel-264,1.1.0,MAL-2025-192331
 elf-stats-evergreen-satchel-868,1.0.0,MAL-2025-192496
 elf-stats-evergreen-sled-681,1.0.1,MAL-2025-192025
 elf-stats-evergreen-sled-681,1.0.2,MAL-2025-192025
@@ -20030,7 +20022,6 @@ elf-stats-festive-sparkler-275,1.0.4,MAL-2025-192294
 elf-stats-festive-sparkler-275,2.0.0,MAL-2025-192294
 elf-stats-festive-sparkler-275,2.0.1,MAL-2025-192294
 elf-stats-festive-sparkler-275,2.0.2,MAL-2025-192294
-elf-stats-flickering-lantern-502,1.0.0,MAL-2025-192332
 elf-stats-flickering-ornament-344,1.0.1,MAL-2025-192260
 elf-stats-flickering-saddlebag-301,1.0.0,MAL-2025-192035
 elf-stats-flickering-satchel-815,1.0.0,MAL-2025-192768
@@ -20072,7 +20063,6 @@ elf-stats-ginger-hollyberry-135,1.0.0,MAL-2025-192504
 elf-stats-ginger-ledger-106,1.0.1,MAL-2025-192053
 elf-stats-ginger-reindeer-411,1.0.1,MAL-2025-192212
 elf-stats-ginger-workshop-948,1.0.0,MAL-2025-192054
-elf-stats-ginger-wreath-646,1.0.0,MAL-2025-192303
 elf-stats-gingersnap-mitten-648,1.0.0,MAL-2025-192505
 elf-stats-gingersnap-ornament-469,9.0.0,MAL-2025-192213
 elf-stats-gingersnap-ornament-469,9.0.1,MAL-2025-192213
@@ -20111,14 +20101,10 @@ elf-stats-joyous-ribbon-819,1.0.0,MAL-2025-192509
 elf-stats-joyous-saddlebag-967,1.0.0,MAL-2025-192774
 elf-stats-joyous-sled-261,1.0.0,MAL-2025-192070
 elf-stats-joyous-train-754,1.0.0,MAL-2025-192282
-elf-stats-jubilant-ornament-641,,MAL-2025-192295
 elf-stats-jubilant-wreath-403,5.0.0,MAL-2025-192510
 elf-stats-lanternlit-cocoa-651,2.0.0,MAL-2025-192511
 elf-stats-lanternlit-fir-106,2.0.0,MAL-2025-192076
 elf-stats-lanternlit-giftbox-663,1.0.0,MAL-2026-7266
-elf-stats-lanternlit-saddlebag-279,1.0.0,MAL-2025-192333
-elf-stats-lanternlit-snowman-834,,MAL-2025-192299
-elf-stats-marzipan-cocoa-562,,MAL-2025-192300
 elf-stats-marzipan-cocoa-977,1.0.0,MAL-2025-192512
 elf-stats-marzipan-cookiejar-316,1.0.0,MAL-2025-192080
 elf-stats-marzipan-fir-795,1.0.1,MAL-2025-192082
@@ -20184,14 +20170,11 @@ elf-stats-mistletoe-sparkler-211,9999.1.3,MAL-2025-192099
 elf-stats-mulled-drum-529,2.0.1,MAL-2025-192100
 elf-stats-mulled-drum-529,2.2.0,MAL-2025-192100
 elf-stats-mulled-drum-529,2.2.1,MAL-2025-192100
-elf-stats-mulled-ornament-810,,MAL-2025-192301
-elf-stats-mulled-snowglobe-636,1.1.0,MAL-2025-192335
 elf-stats-mulled-wishlist-789,1.0.0,MAL-2025-192103
 elf-stats-northbound-bauble-535,1.0.0,MAL-2025-192518
 elf-stats-northbound-cocoa-368,1.0.0,MAL-2025-192519
 elf-stats-northbound-cocoa-368,1.0.1,MAL-2025-192519
 elf-stats-northbound-cocoa-368,1.0.2,MAL-2025-192519
-elf-stats-northbound-drum-422,99.1.0,MAL-2025-192336
 elf-stats-northbound-sparkler-410,2.0.0,MAL-2025-192304
 elf-stats-northbound-sparkler-410,3.0.0,MAL-2025-192304
 elf-stats-nutmeg-candy-869,99.9.9,MAL-2025-192520
@@ -20238,7 +20221,6 @@ elf-stats-rooftop-stockpile-626,99.0.9,MAL-2025-191977
 elf-stats-rooftop-wishlist-723,1.0.0,MAL-2025-192523
 elf-stats-shimmering-cushion-351,1.0.0,MAL-2026-7273
 elf-stats-shimmering-fir-491,1.0.2,MAL-2025-192782
-elf-stats-shimmering-garland-476,1.0.1,MAL-2025-192337
 elf-stats-shimmering-nightcap-245,99.9.25,MAL-2025-192128
 elf-stats-shimmering-nightcap-245,99.9.30,MAL-2025-192128
 elf-stats-shimmering-nightcap-245,99.9.57,MAL-2025-192128
@@ -20286,7 +20268,6 @@ elf-stats-sleighing-stocking-579,1.0.2,MAL-2025-192202
 elf-stats-sleighing-stocking-579,1.0.3,MAL-2025-192202
 elf-stats-snowdusted-bauble-546,1.0.0,MAL-2026-7275
 elf-stats-snowdusted-bell-846,2.0.0,MAL-2025-192527
-elf-stats-snowdusted-chimney-406,1.1.0,MAL-2025-192339
 elf-stats-snowdusted-cocoa-694,1.0.0,MAL-2025-192230
 elf-stats-snowdusted-cookiejar-250,2.0.0,MAL-2025-192370
 elf-stats-snowdusted-drum-647,1.0.1,MAL-2025-192231
@@ -20338,7 +20319,6 @@ elf-stats-sparkly-train-831,1.0.5,MAL-2025-192788
 elf-stats-sparkly-train-831,1.0.6,MAL-2025-192788
 elf-stats-sparkly-train-831,1.0.7,MAL-2025-192788
 elf-stats-sparkly-train-831,1.0.9,MAL-2025-192788
-elf-stats-sparkly-workbench-689,1.0.0,MAL-2025-192341
 elf-stats-sprucey-cookie-492,1.0.1,MAL-2025-192789
 elf-stats-sprucey-giftbox-118,1.0.0,MAL-2025-192790
 elf-stats-sprucey-icicle-606,999.0.0,MAL-2025-192157
@@ -20392,14 +20372,12 @@ elf-stats-sugarplum-toolkit-176,1.0.0,MAL-2025-192535
 elf-stats-sugarplum-wishlist-141,1.0.0,MAL-2025-192536
 elf-stats-tinsel-candy-605,1.0.0,MAL-2025-192270
 elf-stats-tinsel-cookiejar-315,1.0.0,MAL-2025-192537
-elf-stats-tinsel-muffin-395,1.0.0,MAL-2025-192342
 elf-stats-tinsel-pantry-856,1.0.0,MAL-2025-192178
 elf-stats-tinsel-sleigh-669,1.0.0,MAL-2025-192538
 elf-stats-tinsel-sparkler-289,1.0.0,MAL-2025-192286
 elf-stats-twinkling-bell-867,1.0.0,MAL-2025-192539
 elf-stats-twinkling-marshmallow-913,1.0.1,MAL-2025-192181
 elf-stats-twinkling-marshmallow-913,2.0.1,MAL-2025-192181
-elf-stats-twinkling-ribbon-344,2.1.1,MAL-2025-192287
 elf-stats-twinkling-wishlist-283,12.0.0,MAL-2025-192540
 elf-stats-twinkling-wishlist-283,13.0.0,MAL-2025-192540
 elf-stats-twinkling-wishlist-283,9.10.0,MAL-2025-192540
@@ -20420,7 +20398,6 @@ elf-stats-velvet-snowman-470,1.0.2,MAL-2025-192241
 elf-stats-velvet-snowman-470,1.0.3,MAL-2025-192241
 elf-stats-velvet-snowman-470,1.0.4,MAL-2025-192241
 elf-stats-velvet-sparkler-555,9999.0.0,MAL-2025-192792
-elf-stats-velvet-train-152,1.0.0,MAL-2025-192343
 elf-stats-whimsical-cocoa-243,1.0.0,MAL-2025-192793
 elf-stats-whimsical-cocoa-613,1.0.0,MAL-2025-192794
 elf-stats-whimsical-lantern-823,1.0.0,MAL-2025-192187
@@ -20431,7 +20408,6 @@ elf-stats-whimsical-marshmallow-258,1.0.0,MAL-2025-192190
 elf-stats-whimsical-marshmallow-258,1.0.1,MAL-2025-192190
 elf-stats-whimsical-marshmallow-258,1.0.2,MAL-2025-192190
 elf-stats-whimsical-muffin-613,1.0.0,MAL-2025-192191
-elf-stats-whimsical-pantry-974,1.0.0,MAL-2025-192344
 elf-stats-whimsical-rocket-922,1.0.1,MAL-2025-192192
 elf-stats-whimsical-rocket-922,1.0.2,MAL-2025-192192
 elf-stats-whimsical-satchel-586,1.0.0,MAL-2025-192795
@@ -20462,8 +20438,6 @@ ell-bail,2.0.0,MAL-2026-18970
 elpaso,,MAL-2026-20230
 elsisi-cli,9.9.9,MAL-2026-10551
 em-owa-walletconnect-sign-client,,MAL-2026-19231
-email-regexed,,MAL-2025-192291
-email-validated,,MAL-2025-192292
 emailphotogallery,99.0.1,MAL-2025-6413
 embeddable-dashboards,,MAL-2026-20832
 embeddingdistributorlocal,1.0.0,MAL-2024-2292
@@ -24734,7 +24708,6 @@ jsonify-parser,7.4.14,MAL-2026-1925
 jsonify-parser,7.4.15,MAL-2026-1925
 jsonify-parser,7.4.16,MAL-2026-1925
 jsonify-setting,2.3.8,MAL-2026-161
-jsonify-settings,,MAL-2025-192307
 jsonjoy.com,20.1.1,MAL-2025-47073
 jsonlogbundler,2.1.1,MAL-2026-4798
 jsonlogbundler,2.1.2,MAL-2026-4798
@@ -24820,6 +24793,7 @@ kafbail,2.0.12,MAL-2026-18774
 kafbail,2.0.13,MAL-2026-18774
 kafbail,2.0.14,MAL-2026-18774
 kaileys,,MAL-2026-20779
+kairo-bail-f3,7.0.0-rc13,MAL-2026-21159
 kajl,,MAL-2026-11325
 kalasnik-npm-simple-test,1.0.0,MAL-2026-17206
 kali-dywoman,89.3.5,MAL-2024-11375
@@ -26695,7 +26669,6 @@ modsync,5.0.2,MAL-2026-14257
 module-index-cache,1.0.0,MAL-2026-6700
 module-index-cache,1.0.1,MAL-2026-6700
 module-index-cache,1.0.2,MAL-2026-6700
-module-listener,,MAL-2025-192308
 module-relpath,1.0.1,MAL-2026-14561
 module-relpath,1.0.2,MAL-2026-14561
 module-relpath,1.0.3,MAL-2026-14561
@@ -27684,7 +27657,6 @@ node-core-libs,1.1.0,MAL-2026-6276
 node-coremesh,2.3.5,MAL-2026-2226
 node-denv,1.3.5,MAL-2026-5734
 node-dotenv-cli,2.4.5,MAL-2026-853
-node-dpapi1,,MAL-2025-192309
 node-env-buffer,2.2.2,MAL-2026-16403
 node-env-buffer,2.2.3,MAL-2026-16403
 node-env-detector,1.0.0,MAL-2026-6856
@@ -27780,7 +27752,6 @@ node-sysmetrics,1.0.1,MAL-2026-10216
 node-sysmon-native,1.0.0,MAL-2026-10465
 node-sysmon-native,1.0.1,MAL-2026-10465
 node-sysmon-native,1.0.2,MAL-2026-10465
-node-tailwind,,MAL-2025-192310
 node-telegram-sockets,1.1.1,MAL-2026-17845
 node-telegram-sockets,1.1.2,MAL-2026-17845
 node-telegram-sockets,1.1.3,MAL-2026-17845
@@ -30234,7 +30205,6 @@ react-hot-svg,1.1.5,MAL-2026-10439
 react-hot-svg,1.1.7,MAL-2026-10439
 react-hot-svg,1.1.8,MAL-2026-10439
 react-icon-svgs,,MAL-2026-6519
-react-icon-updater,,MAL-2025-192311
 react-icons-svgo,1.0.0,MAL-2026-10482
 react-icons-svgo,1.5.3,MAL-2026-10482
 react-icons-svgo,1.5.4,MAL-2026-10482
@@ -30362,13 +30332,10 @@ react-state-optimizer-core,3.0.8,MAL-2026-1839
 react-state-optimizer-core,3.0.9,MAL-2026-1839
 react-svg-anchor,,MAL-2026-1363
 react-svg-animator,,MAL-2026-5079
-react-svg-bundler,,MAL-2025-192312
 react-svg-chunk,,MAL-2026-19096
-react-svg-fill,,MAL-2025-192313
 react-svg-handler,,MAL-2026-822
 react-svg-helper-fast,,MAL-2026-1031
 react-svg-render,1.0.2,MAL-2026-6870
-react-svg-supporter,,MAL-2025-192314
 react-table-core,2.7.1,MAL-2026-12425
 react-tabulix-core,0.1.0,MAL-2026-10987
 react-tabulix-core,0.1.1,MAL-2026-10987
@@ -31125,7 +31092,6 @@ scrollbar-hide-plugin,1.0.1,MAL-2026-12192
 scrollbar-stylecss,,MAL-2026-144
 scw-core,,MAL-2026-16037
 scw-mobile,,MAL-2026-16038
-sd-123456,,MAL-2025-192347
 sd-active-conversation-module-client,,MAL-2026-303
 sd-agent-toolbar-module-client,,MAL-2026-304
 sd-basket-highlight,,MAL-2026-2098
@@ -33392,8 +33358,6 @@ tailwindcss-animates-css,,MAL-2026-6064
 tailwindcss-animates-kit,,MAL-2026-5630
 tailwindcss-animatics,,MAL-2026-5631
 tailwindcss-animation-advanced,,MAL-2026-1401
-tailwindcss-animation-css,,MAL-2025-192293
-tailwindcss-animation-helper,,MAL-2025-192316
 tailwindcss-animation-modern,,MAL-2026-754
 tailwindcss-animation-suite,,MAL-2026-20123
 tailwindcss-animationkit,,MAL-2026-19236
@@ -33467,7 +33431,6 @@ tailwindcss-scrollbar-hide,0.0.1,MAL-2026-12224
 tailwindcss-scrollbar-hide,2.2.5,MAL-2026-12224
 tailwindcss-scrollbar-hide,2.2.6,MAL-2026-12224
 tailwindcss-scrollbar-hide,2.3.0,MAL-2026-12224
-tailwindcss-setfont,,MAL-2025-192317
 tailwindcss-style-modify,,MAL-2026-1419
 tailwindcss-style-typography,,MAL-2026-2658
 tailwindcss-svg-helper,1.17.9,MAL-2026-6892
@@ -36140,6 +36103,7 @@ wxwxtt,2.0.1,MAL-2026-18701
 wxwxtt,3.0.0,MAL-2026-18701
 wxwxtt,99.0.1,MAL-2026-18701
 wyrj3i,,MAL-2026-18577
+wyverent,99.0.0,MAL-2026-21160
 x-clients-features,1.0.0,MAL-2026-95
 x-clients-features,8.2.31,MAL-2026-95
 x294tn,,MAL-2026-18040
