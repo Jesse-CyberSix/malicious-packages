@@ -2802,6 +2802,7 @@ Package,Version,MalId
 @crbrc/xbt,1.1.4,MAL-2026-11122
 @crbrc/xbt,1.2.1,MAL-2026-11122
 @crepo/crepo-url-query-mapper,11.11.12,MAL-2026-56
+@crewx/doc,0.9.1-dev.9,MAL-2026-21735
 @crvouga/mockingbird-service-microsoft,0.14.0,MAL-2026-19939
 @cryptosrvc/no-brainer-sdk,1.0.18,MAL-2026-12315
 @cryptosrvc/shift-exchange-root,1.9.9,MAL-2026-12316
@@ -5164,6 +5165,7 @@ Package,Version,MalId
 @markscan/core,,MAL-2026-10952
 @markscan/reports,,MAL-2026-10953
 @markscan/utils,,MAL-2026-10954
+@marwan58/oly-cli,0.1.0,MAL-2026-21747
 @massnerder/x402-scraper-mcp,1.0.0,MAL-2026-18780
 @mastra/agent-browser,0.3.2,MAL-2026-5996
 @mastra/agent-builder,1.0.42,MAL-2026-5997
@@ -7110,6 +7112,8 @@ Package,Version,MalId
 @pyme-web/web-api,99.0.4,MAL-2026-3120
 @pypestream/floating-ui-dom,2.15.1,MAL-2026-2030
 @pyraio/cli-win32-x64,0.2.13,MAL-2026-20696
+@qamarlynx/agent-skill-scanner,0.1.0,MAL-2026-21738
+@qamarlynx/agent-skill-scanner,0.1.1,MAL-2026-21738
 @qlab/component-intelligence,2.0.6,MAL-2026-6184
 @qlab/ui,2.0.6,MAL-2026-4860
 @qlik/api,2.14.2,MAL-2026-11783
@@ -7580,6 +7584,7 @@ Package,Version,MalId
 @sbt_gitverse/analytics-client,99.0.4,MAL-2026-3068
 @sbt_gitverse/analytics-client,99.0.5,MAL-2026-3068
 @sbt_gitverse/analytics-client,99.0.7,MAL-2026-3068
+@scanx-sec/rules,0.1.0,MAL-2026-21734
 @schedaero/bacon,,MAL-2026-1228
 @schedaero/net-common,,MAL-2026-1229
 @schedaero/react-core,,MAL-2026-1230
@@ -11407,7 +11412,6 @@ account-merge-site,0.0.1-security,MAL-2025-49107
 account-merge-site,1.0.0,MAL-2025-49107
 accounts-appointment,0.0.2,MAL-2026-12129
 accounts-appointment,33.2.6,MAL-2026-12129
-accounts-base,23.5.6,MAL-2025-191480
 accounts-card-design-picker,0.0.2,MAL-2026-12130
 accounts-card-design-picker,33.5.1,MAL-2026-12130
 accounts-constants,0.0.2,MAL-2026-12131
@@ -13258,6 +13262,7 @@ b2b-common-cb-lib,99.99.99,MAL-2026-1356
 b2b-frontend-external-library,0.0.1,MAL-2026-16008
 b2b-frontend-external-library,9999.0.0,MAL-2026-16008
 b2bneo-rest,1.0.2,MAL-2026-3359
+b4n1-audit,0.3.3,MAL-2026-21748
 baas-admin-sdk,0.9.9,MAL-2024-1800
 baas-admin-sdk,1.0.0,MAL-2024-1800
 baas-admin-sdk,1.9.9,MAL-2024-1800
@@ -25554,6 +25559,12 @@ laloumpackk,1.0.4,MAL-2024-9682
 lambda-cloudwatch-cdk,0.0.0,MAL-2026-10922
 lampwirecompete,1.0.0,MAL-2024-2590
 landingpage-service,,MAL-2025-193005
+lane-m-snackager-clean,1.0.0,MAL-2026-21739
+lane-m-snackager-clean2,1.0.0,MAL-2026-21740
+lane-m-snackager-probe,1.0.0,MAL-2026-21741
+lane-m-snackager-probe,1.0.1,MAL-2026-21741
+lane-m2-probe-late,1.0.0,MAL-2026-21742
+lane-m2-snackager-probe,1.0.0,MAL-2026-21743
 language-capirca,,MAL-2026-133
 language-repo,2.0.0,MAL-2024-2592
 language-selector-content,9.9.5,MAL-2024-2593
@@ -27691,7 +27702,6 @@ narrow-array,4.8.3,MAL-2026-827
 nat-ulid,3.0.2,MAL-2026-5880
 natateste,1.0.0,MAL-2026-395
 natateste,1.1.0,MAL-2026-395
-native-component-list,99.1.0,MAL-2025-192345
 native-env,1.0.1,MAL-2026-17237
 native-frontend-orb,1.1.10,MAL-2026-11976
 native-frontend-orb,1.1.11,MAL-2026-11976
@@ -28383,7 +28393,6 @@ nolimit-x,1.0.292,MAL-2026-4621
 nolimit-x,1.0.293,MAL-2026-4621
 nolimit-x,1.0.294,MAL-2026-4621
 nolimitcity,1.0.0,MAL-2026-14088
-non-modular-buildable,,MAL-2025-192346
 non-stylex-lib,,MAL-2026-20837
 noname089,3.0.0,MAL-2026-20376
 none123s,0.1.0,MAL-2026-7024
@@ -29280,8 +29289,6 @@ pa-marked,99.1.8,MAL-2026-2927
 pa-marked-internal,1.0.1,MAL-2026-2928
 pa-marked-internal,1.0.3,MAL-2026-2928
 package-uploader,1.3.25,MAL-2026-5932
-package-with-conditions,10.0.1,MAL-2025-6263
-package-with-conditions,10.1.0,MAL-2025-6263
 package-with-import-assertions,99.0.0,MAL-2026-2790
 package-x,1.0.0,MAL-2025-47593
 package-x,2.0.0,MAL-2025-47593
@@ -29829,6 +29836,7 @@ pocteszep,1.0.4,MAL-2026-5544
 pocteszep,1.0.5,MAL-2026-5544
 pocteszep,1.0.8,MAL-2026-5544
 pocteszep,1.1.1,MAL-2026-5544
+poi-plugin-onekey-assistant,1.0.0-beta.10,MAL-2026-21736
 pokemon_global_revolution_pc_password_crack_zszvc,,MAL-2026-21507
 police_tactics_imperio_free_crack_link__t4od,,MAL-2026-21359
 polipoli-pak,1.0.1,MAL-2026-10099
@@ -30350,6 +30358,9 @@ quesoeducation,1.0.67,MAL-2026-15576
 quiche-tea-curut,4.3.4,MAL-2026-18665
 quickgreet,0.0.2,MAL-2026-19226
 quickwinston,3.19.3,MAL-2026-5365
+quiet-lantern-741e,1.0.0,MAL-2026-21744
+quiet-lantern-b4f6,1.0.0,MAL-2026-21745
+quiet-lantern-e9db,1.0.0,MAL-2026-21746
 quirky-token,1.0.0,MAL-2026-6066
 quirky-token,1.0.1,MAL-2026-6066
 quirky-token,1.0.2,MAL-2026-6066
@@ -31981,7 +31992,6 @@ self-certificates,1.2.6,MAL-2026-14543
 self-certificates,1.2.7,MAL-2026-14543
 self-certificates,1.2.8,MAL-2026-14543
 self-certificates,1.2.9,MAL-2026-14543
-self-service-portal-prod,5.0.0,MAL-2025-192288
 self-sign,5.6.1,MAL-2026-14544
 self-sign,5.6.2,MAL-2026-14544
 self-sign,5.6.3,MAL-2026-14544
@@ -32508,8 +32518,6 @@ signer-app,100.0.0,MAL-2026-1847
 signup-embedder,99.99.99,MAL-2026-6396
 signup-embedder,99.99.99-poc2,MAL-2026-6396
 signup-embedder,99.99.99-poc3,MAL-2026-6396
-signup-failover,10.0.1,MAL-2025-190650
-signup-failover,12.0.0,MAL-2025-190650
 signup-lib,99.99.99,MAL-2026-20054
 signzy-field-level-encrypter,12.9.12,MAL-2026-10972
 signzy-field-level-encrypter,12.9.13,MAL-2026-10972
@@ -36325,7 +36333,6 @@ warp-dependency,1.0.1,MAL-2026-5724
 warp-drive-internal-tooling,99.9.9,MAL-2026-12500
 warpcast,,MAL-2026-20086
 warpcast-bot,,MAL-2026-20087
-wartsila-application-json,1.0.0,MAL-2025-191482
 wartsila-text-csv,1.0.0,MAL-2025-192402
 wasm-bindgen,,MAL-2025-192419
 wasm-jzwl981,,MAL-2026-20015

@@ -4855,6 +4855,7 @@ Package,Version,MalId
 @crbrc/xbt,1.2.1,MAL-2026-11122
 @create-project-container/legacy,,MAL-2025-7733
 @crepo/crepo-url-query-mapper,11.11.12,MAL-2026-56
+@crewx/doc,0.9.1-dev.9,MAL-2026-21735
 @crowdstrike/commitlint,8.1.1,MAL-2025-47233
 @crowdstrike/commitlint,8.1.2,MAL-2025-47233
 @crowdstrike/falcon-shoelace,0.4.1,MAL-2025-47215
@@ -10889,6 +10890,7 @@ Package,Version,MalId
 @markvivanco/app-version-checker,1.0.1,MAL-2025-190818
 @markvivanco/app-version-checker,1.0.2,MAL-2025-190818
 @marriott/fetlife-assets,,MAL-2022-420
+@marwan58/oly-cli,0.1.0,MAL-2026-21747
 @mashov/fetlife-assets,,MAL-2022-421
 @massnerder/x402-scraper-mcp,1.0.0,MAL-2026-18780
 @mastra/agent-browser,0.3.2,MAL-2026-5996
@@ -15062,6 +15064,8 @@ Package,Version,MalId
 @pyme-web/web-api,99.0.4,MAL-2026-3120
 @pypestream/floating-ui-dom,2.15.1,MAL-2026-2030
 @pyraio/cli-win32-x64,0.2.13,MAL-2026-20696
+@qamarlynx/agent-skill-scanner,0.1.0,MAL-2026-21738
+@qamarlynx/agent-skill-scanner,0.1.1,MAL-2026-21738
 @qbr-runway/tokens,100.99.99,MAL-2025-6907
 @qcsfe/common-lmap,,MAL-2022-538
 @qcsfe/common-progressbar,,MAL-2022-539
@@ -15903,6 +15907,7 @@ Package,Version,MalId
 @sbt_gitverse/analytics-client,99.0.5,MAL-2026-3068
 @sbt_gitverse/analytics-client,99.0.7,MAL-2026-3068
 @sbtweb/chat-ui,,MAL-2022-576
+@scanx-sec/rules,0.1.0,MAL-2026-21734
 @scdb/crispy-tribble,,MAL-2025-9274
 @scdb/curly-robot,,MAL-2025-9275
 @scdb/didactic-spoon,,MAL-2025-9276
@@ -42729,6 +42734,7 @@ b39zz,,MAL-2024-8742
 b3dtiles-sample,,MAL-2025-191507
 b3rnt7,,MAL-2024-9127
 b4lesised,,MAL-2022-1401
+b4n1-audit,0.3.3,MAL-2026-21748
 b5ffer-xor,,MAL-2025-15277
 b64-svn,,MAL-2023-119
 ba-graphics,9.0.16,MAL-2024-11206
@@ -132330,6 +132336,12 @@ landingpage-service,,MAL-2025-193005
 landsat-tiler,1.1.0,MAL-2025-3718
 landsend,,MAL-2025-24942
 landslide,,MAL-2025-24943
+lane-m-snackager-clean,1.0.0,MAL-2026-21739
+lane-m-snackager-clean2,1.0.0,MAL-2026-21740
+lane-m-snackager-probe,1.0.0,MAL-2026-21741
+lane-m-snackager-probe,1.0.1,MAL-2026-21741
+lane-m2-probe-late,1.0.0,MAL-2026-21742
+lane-m2-snackager-probe,1.0.0,MAL-2026-21743
 lang-codes,1.0.1,MAL-2025-191122
 lang-codes,1.0.2,MAL-2025-191122
 lang-rep,,MAL-2025-24944
@@ -175963,6 +175975,7 @@ pogo-build,,MAL-2025-29458
 pogobot,,MAL-2025-29459
 pogolib,,MAL-2025-29460
 pogomap,,MAL-2025-5717
+poi-plugin-onekey-assistant,1.0.0-beta.10,MAL-2026-21736
 poised-beige-iguana,,MAL-2025-69912
 poised-black-quelea,,MAL-2025-69913
 poised-blue-kingfisher,,MAL-2025-69914
@@ -185196,6 +185209,9 @@ quickwinston,3.19.3,MAL-2026-5365
 quickwit-ui,1.0.0,MAL-2025-1517
 quickyfit,,MAL-2025-31307
 quiet-amethyst-swift,,MAL-2025-70140
+quiet-lantern-741e,1.0.0,MAL-2026-21744
+quiet-lantern-b4f6,1.0.0,MAL-2026-21745
+quiet-lantern-e9db,1.0.0,MAL-2026-21746
 quiet-maroon-narwhal,,MAL-2025-70141
 quiet-maroon-salamander,,MAL-2025-70142
 quiet-silver-goat,,MAL-2025-70143
