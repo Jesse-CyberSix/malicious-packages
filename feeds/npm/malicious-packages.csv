@@ -6177,6 +6177,7 @@ Package,Version,MalId
 @dyyxyzz/baileys-mod,7.0.6,MAL-2026-20805
 @dyyxyzz/baileys-mod,7.0.7,MAL-2026-20805
 @dyyxyzz/baileys-mod,7.0.8,MAL-2026-20805
+@dyyxyzz/libsignal-dyysilence,,MAL-2026-21780
 @dz-lib/dz-cli,1.0.0,MAL-2024-12178
 @dz-lib/icon,1.0.0,MAL-2024-12179
 @e-finance/e-finance-tms-analytics,,MAL-2022-221
@@ -15628,6 +15629,7 @@ Package,Version,MalId
 @rizzkezik/bailss,1.2.0,MAL-2026-20336
 @rizzxdc/baileys,8.0.10,MAL-2026-20810
 @rizzxdc/baileys,8.1.0,MAL-2026-20810
+@rizzxdc/libsignal,,MAL-2026-21783
 @rizzzdcc/alwaysrizz,2.0.0,MAL-2026-20817
 @rmlibrary/formatting,,MAL-2026-6645
 @rnps-ppr/gensen-gotham,,MAL-2022-563
@@ -26260,6 +26262,7 @@ Package,Version,MalId
 @zapier/zapier-sdk,0.15.7,MAL-2025-190648
 @zarafront/lib-zds,99.50.55,MAL-2024-8838
 @zaxius/baileys,1.0.1,MAL-2026-18683
+@zebbern/hacktricks-mcp,0.3.2,MAL-2026-21794
 @zecho/baileys-mod,,MAL-2026-2228
 @zecho/libsignal,,MAL-2026-2229
 @zener-soft-consulting/ab-webcomponents-library,1.0.0,MAL-2025-3485
@@ -78693,6 +78696,8 @@ ecto-nightly-spirit,1.0.4,MAL-2026-5688
 ecto-nightly-spirit,1.0.5,MAL-2026-5688
 ecto-nightly-spirit,1.0.6,MAL-2026-5688
 ecto-nightly-spirit,1.1.0,MAL-2026-5688
+ecto-probe-x7q,0.0.0-stage,MAL-2026-21781
+ecto-probe-x7q,1.0.0,MAL-2026-21781
 ecto-registry,1.0.0,MAL-2026-2354
 ecto-registry,2.14.800,MAL-2026-2354
 ecto-registry,3.45.101,MAL-2026-2354
@@ -115727,6 +115732,7 @@ ing-feat-grants-granting,200.0.0,MAL-2024-1587
 ing-feat-grants-management,999.100.1,MAL-2024-1324
 ing-feat-inbox,1.0.0,MAL-2025-1135
 ing-feat-inbox,1.0.1,MAL-2025-1135
+ing-feat-itsme-oidc-authentication,0.0.0-stage,MAL-2026-5780
 ing-feat-itsme-oidc-authentication,99.9.1,MAL-2026-5780
 ing-feat-itsme-oidc-authentication,99.99.99,MAL-2026-5780
 ing-feat-kyc-consent,99.99.100,MAL-2025-192934
@@ -119569,6 +119575,8 @@ itfd,1.0.2,MAL-2023-1216
 itfd,1.0.3,MAL-2023-1216
 itfile-saver,,MAL-2022-3981
 ithemes,,MAL-2025-23464
+itm-dashboard,0.0.0-stage,MAL-2026-21782
+itm-dashboard,0.0.1,MAL-2026-21782
 itminepack101,1.0.0,MAL-2024-11372
 itminepack101,1.0.1,MAL-2024-11372
 itmoah,1.0.0,MAL-2025-23465
@@ -133928,7 +133936,7 @@ let-me-know,1.0.1,MAL-2025-3901
 let-me-know,1.0.2,MAL-2025-3901
 let1x4,8.0.6,MAL-2026-21004
 let1x5,8.0.0,MAL-2026-1769
-leticiacosta,,MAL-2025-171494
+leticiacosta,1.0.0,MAL-2025-171494
 letjzsndypcavoqr,,MAL-2025-25187
 letmeflyaadd,,MAL-2022-4288
 letotests,,MAL-2025-25188
@@ -134079,7 +134087,7 @@ lexicalclipboard,99.9.9,MAL-2023-1224
 lexicaltext,99.9.9,MAL-2023-1225
 lexicalutils,99.9.9,MAL-2023-1226
 lexicrypt,,MAL-2025-25214
-lexiokan,,MAL-2025-171495
+lexiokan,1.0.0,MAL-2025-171495
 lexiokkan,,MAL-2025-69130
 lexmar,,MAL-2025-25215
 lexruntime,,MAL-2022-4292
@@ -134201,12 +134209,12 @@ liable_worm_z3n,,MAL-2025-105112
 liaindah,,MAL-2025-171496
 liambutler,,MAL-2025-171497
 liamdavies,,MAL-2025-171498
-liamharris,,MAL-2025-171499
+liamharris,1.0.0,MAL-2025-171499
 liamjones,,MAL-2025-171500
 liamlane,,MAL-2025-171501
 liamobrien,,MAL-2025-171502
-liamthomas,,MAL-2025-171503
-liamwilson,,MAL-2025-171504
+liamthomas,1.0.0,MAL-2025-171503
+liamwilson,1.0.0,MAL-2025-171504
 liangzi-chuliao-ver2,,MAL-2025-44995
 lianji,,MAL-2025-25222
 liaoyu-chuliao-haojiandan,,MAL-2025-44996
@@ -134238,15 +134246,15 @@ libbsd,,MAL-2025-25227
 libbtc,,MAL-2024-10935
 libc-ubg-ag,,MAL-2025-183308
 libc-ubg-aga,,MAL-2025-183309
-libc-ubg-atafuaig,,MAL-2025-183310
+libc-ubg-atafuaig,1.1.4,MAL-2025-183310
 libc-ubg-atafufaig,,MAL-2025-183311
 libc-ubg-atafug,,MAL-2025-183312
 libc-ubg-atafuifaig,,MAL-2025-183313
 libc-ubg-atafuifcafaig,,MAL-2025-183314
 libc-ubg-atafuificaafaig,,MAL-2025-183315
-libc-ubg-atafuificafaffaig,,MAL-2025-183316
+libc-ubg-atafuificafaffaig,1.1.4,MAL-2025-183316
 libc-ubg-atafuig,,MAL-2025-183317
-libc-ubg-atag,,MAL-2025-183318
+libc-ubg-atag,1.1.4,MAL-2025-183318
 libc-ubg-atg,,MAL-2025-183319
 libc-ug-ag,,MAL-2025-183320
 libc-ug-agagidug,,MAL-2025-183321
@@ -135974,13 +135982,13 @@ liobc-ug-afayafuyacicig,,MAL-2025-183342
 liobc-ug-afayafuyacuicig,,MAL-2025-183343
 liobc-ug-afayafuyaicig,,MAL-2025-183344
 liobc-ug-afayafuycig,,MAL-2025-183345
-liobc-ug-afayafuyig,,MAL-2025-183346
+liobc-ug-afayafuyig,1.1.4,MAL-2025-183346
 liobc-ug-afayauyig,,MAL-2025-183347
 liobc-ug-afayig,,MAL-2025-183348
 liobc-ug-afayyig,,MAL-2025-183349
 liobc-ug-agag,,MAL-2025-183350
 liobc-ug-agfag,,MAL-2025-183351
-liobc-ug-agfiag,,MAL-2025-183352
+liobc-ug-agfiag,1.1.4,MAL-2025-183352
 liobc-ug-agufiaagidug,,MAL-2025-183353
 liobc-ug-agufiadug,,MAL-2025-183354
 liobc-ug-agufiag,,MAL-2025-183355
@@ -155892,6 +155900,8 @@ native-frontend-orb,1.1.8,MAL-2026-11976
 native-frontend-orb,1.1.9,MAL-2026-11976
 native-gacrux-antares-phoenix,,MAL-2025-188179
 native-galaxy-antares-global,,MAL-2025-188180
+native-hello-plugin,1.0.0,MAL-2026-13350
+native-hello-plugin,1.1.0,MAL-2026-13350
 native-hello-plugin,1.2.0,MAL-2026-13350
 native-iast-rewriter,213.21.24,MAL-2024-9722
 native-integration,,MAL-2025-48743
@@ -190297,6 +190307,7 @@ rey-vue-common,19.1.2,MAL-2024-1555
 rey-vue-common,19.1.4,MAL-2024-1555
 rey-vue-smarttable,19.19.19,MAL-2024-1556
 rey-vue-smarttable,20.19.2,MAL-2024-1556
+reycode-baileys,0.0.0-stage,MAL-2026-20815
 reycode-baileys,2.0.1,MAL-2026-20815
 reycode-baileys,2.0.2,MAL-2026-20815
 reycode-baileys,2.0.3,MAL-2026-20815
@@ -223183,6 +223194,7 @@ thinhdz2001-api,,MAL-2023-8156
 thinhdz2001-fb,,MAL-2023-8157
 thinkapp,,MAL-2025-36815
 thinktank-common,,MAL-2025-36816
+thinuzbaileys,0.0.0-stage,MAL-2026-20816
 thinuzbaileys,1.0.0,MAL-2026-20816
 thinuzbaileys,1.0.1,MAL-2026-20816
 thira,,MAL-2025-4515

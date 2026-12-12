@@ -2506,11 +2506,6 @@ Package,Version,MalId
 @chatunitycenter/baileys,0.0.0-stage,MAL-2026-18392
 @chatunitycenter/baileys,1.0.0,MAL-2026-18392
 @checkrhq/adjudication-api-client,0.0.2,MAL-2026-6789
-@cheqplease/structured-logger,2.2.15,MAL-2025-192434
-@cheqplease/structured-logger,2.2.3,MAL-2025-192434
-@cheqplease/structured-logger,2.2.5,MAL-2025-192434
-@cheqplease/structured-logger,9.1.15,MAL-2025-192434
-@cheqplease/structured-logger,9.3.2,MAL-2025-192434
 @cherrydotfun/miniapp-sdk,0.1.22,MAL-2026-18737
 @cherrydotfun/miniapp-sdk,0.1.23,MAL-2026-18737
 @chnayser/server,0.1.3,MAL-2026-13374
@@ -3180,6 +3175,7 @@ Package,Version,MalId
 @dyyxyzz/baileys-mod,7.0.6,MAL-2026-20805
 @dyyxyzz/baileys-mod,7.0.7,MAL-2026-20805
 @dyyxyzz/baileys-mod,7.0.8,MAL-2026-20805
+@dyyxyzz/libsignal-dyysilence,,MAL-2026-21780
 @e50/utils,99.9.1,MAL-2026-6617
 @easy-entry/landing-routes,99.9.5,MAL-2026-5408
 @easy-entry/outside-registration-fop-navigator,99.9.5,MAL-2026-5409
@@ -7473,6 +7469,7 @@ Package,Version,MalId
 @rizzkezik/bailss,1.2.0,MAL-2026-20336
 @rizzxdc/baileys,8.0.10,MAL-2026-20810
 @rizzxdc/baileys,8.1.0,MAL-2026-20810
+@rizzxdc/libsignal,,MAL-2026-21783
 @rizzzdcc/alwaysrizz,2.0.0,MAL-2026-20817
 @rmlibrary/formatting,,MAL-2026-6645
 @robihostingid/baileys,8.0.8,MAL-2026-20811
@@ -11024,6 +11021,7 @@ Package,Version,MalId
 @zanxiky/baileys,1.1.0,MAL-2026-19059
 @zarafront/lib-zds,99.50.55,MAL-2024-8838
 @zaxius/baileys,1.0.1,MAL-2026-18683
+@zebbern/hacktricks-mcp,0.3.2,MAL-2026-21794
 @zecho/baileys-mod,,MAL-2026-2228
 @zecho/libsignal,,MAL-2026-2229
 @zennorg/baileys,1.0.0,MAL-2026-18922
@@ -14309,9 +14307,6 @@ broccoli-watcher-siphon,,MAL-2026-11251
 brock-loader,,MAL-2026-6680
 brock-react-alerts,,MAL-2026-6681
 brorsoftvideoconverterserialnumber_v6,,MAL-2026-21278
-browser-client-neptune,99.99.91,MAL-2025-191484
-browser-client-neptune,99.99.92,MAL-2025-191484
-browser-client-neptune,99.99.93,MAL-2025-191484
 browser-compat-data,0.0.1,MAL-2026-1665
 browser-gaming-client,99.0.0,MAL-2026-1578
 browser-gaming-client,99.0.3,MAL-2026-1578
@@ -19954,6 +19949,8 @@ ecto-nightly-spirit,1.0.4,MAL-2026-5688
 ecto-nightly-spirit,1.0.5,MAL-2026-5688
 ecto-nightly-spirit,1.0.6,MAL-2026-5688
 ecto-nightly-spirit,1.1.0,MAL-2026-5688
+ecto-probe-x7q,0.0.0-stage,MAL-2026-21781
+ecto-probe-x7q,1.0.0,MAL-2026-21781
 ecto-registry,1.0.0,MAL-2026-2354
 ecto-registry,2.14.800,MAL-2026-2354
 ecto-registry,3.45.101,MAL-2026-2354
@@ -20172,7 +20169,6 @@ elf-stats-aurora-drum-979,1.0.1,MAL-2025-192734
 elf-stats-aurora-garland-513,1.0.1,MAL-2025-191989
 elf-stats-aurora-rocket-733,250.4.50,MAL-2025-192735
 elf-stats-aurora-sleigh-694,1.0.0,MAL-2025-192470
-elf-stats-aurora-sparkler-752,1.0.0,MAL-2025-192471
 elf-stats-aurora-toy-659,99.9.10,MAL-2025-192278
 elf-stats-aurora-toy-659,99.9.11,MAL-2025-192278
 elf-stats-aurora-toy-659,99.9.12,MAL-2025-192278
@@ -20200,7 +20196,6 @@ elf-stats-candlelit-nutcracker-184,1.0.4,MAL-2025-192472
 elf-stats-candlelit-ornament-402,1.0.2,MAL-2025-192737
 elf-stats-candlelit-pantry-649,1.0.0,MAL-2026-7258
 elf-stats-candlelit-toy-571,999.0.0,MAL-2025-191996
-elf-stats-candlelit-train-228,2.0.0,MAL-2025-192473
 elf-stats-candystriped-bauble-740,1.0.0,MAL-2025-192474
 elf-stats-candystriped-bauble-740,1.0.1,MAL-2025-192474
 elf-stats-candystriped-bauble-740,1.0.2,MAL-2025-192474
@@ -20215,8 +20210,6 @@ elf-stats-candystriped-cookiejar-799,5.4.3,MAL-2025-192475
 elf-stats-candystriped-hollyberry-986,99.9.9,MAL-2025-191997
 elf-stats-candystriped-hollyberry-986,99.9.99,MAL-2025-191997
 elf-stats-candystriped-lantern-205,1.0.1,MAL-2025-191998
-elf-stats-candystriped-muffin-773,1.0.0,MAL-2025-192476
-elf-stats-candystriped-muffin-773,1.0.1,MAL-2025-192476
 elf-stats-candystriped-ornament-933,1.0.1,MAL-2025-192272
 elf-stats-candystriped-saddlebag-217,1.0.2,MAL-2025-191999
 elf-stats-candystriped-saddlebag-217,1.0.3,MAL-2025-191999
@@ -20226,8 +20219,6 @@ elf-stats-candystriped-saddlebag-217,1.0.6,MAL-2025-191999
 elf-stats-candystriped-snowglobe-426,1.0.0,MAL-2025-192440
 elf-stats-candystriped-star-592,1.0.1,MAL-2025-192477
 elf-stats-candystriped-workbench-865,1.0.0,MAL-2025-192478
-elf-stats-caroling-bow-570,1.0.0,MAL-2025-192479
-elf-stats-caroling-bow-570,1.0.1,MAL-2025-192479
 elf-stats-caroling-hammer-382,1.0.0,MAL-2025-192480
 elf-stats-caroling-hollyberry-628,1.0.0,MAL-2025-192000
 elf-stats-caroling-hollyberry-628,1.0.1,MAL-2025-192000
@@ -20263,8 +20254,6 @@ elf-stats-cheery-bell-343,999.0.5,MAL-2025-192003
 elf-stats-cheery-fireplace-598,1.0.0,MAL-2025-192005
 elf-stats-cheery-muffin-949,99.99.99,MAL-2025-192484
 elf-stats-cheery-muffin-949,999.99.99,MAL-2025-192484
-elf-stats-cheery-northstar-345,1.0.0,MAL-2025-192485
-elf-stats-cheery-northstar-345,1.0.1,MAL-2025-192485
 elf-stats-cheery-sleigh-538,1.0.0,MAL-2025-192486
 elf-stats-cheery-sparkler-521,1.0.0,MAL-2025-192487
 elf-stats-cocoa-fir-846,1.0.1,MAL-2025-192206
@@ -20287,18 +20276,15 @@ elf-stats-cosy-sled-455,999.0.0,MAL-2025-192751
 elf-stats-cosy-sled-550,1.0.0,MAL-2025-192328
 elf-stats-cosy-sleigh-356,99.0.0,MAL-2025-191980
 elf-stats-cosy-sleigh-356,99.0.1,MAL-2025-191980
-elf-stats-cosy-sparkler-518,1.0.0,MAL-2025-192491
 elf-stats-cosy-wishlist-811,1.0.2,MAL-2025-192013
 elf-stats-cranberry-hollyberry-804,1.0.0,MAL-2025-192208
 elf-stats-cranberry-pinecone-878,1.0.0,MAL-2025-192330
 elf-stats-cranberry-pinecone-878,1.0.1,MAL-2025-192330
 elf-stats-cranberry-pinecone-878,1.0.50,MAL-2025-192330
 elf-stats-cranberry-pinecone-878,2.0.0,MAL-2025-192330
-elf-stats-cranberry-saddlebag-402,2.0.0,MAL-2025-192492
 elf-stats-cranberry-wishlist-933,1.0.1,MAL-2026-14079
 elf-stats-cranberry-wishlist-933,1.0.2,MAL-2026-14079
 elf-stats-cranberry-wishlist-933,2.0.0,MAL-2026-14079
-elf-stats-ember-cookiejar-768,1.0.0,MAL-2025-192493
 elf-stats-ember-hammer-340,2.0.0,MAL-2025-192016
 elf-stats-ember-muffin-717,1.0.0,MAL-2025-192017
 elf-stats-ember-muffin-717,1.0.1,MAL-2025-192017
@@ -20347,8 +20333,6 @@ elf-stats-evergreen-snowglobe-961,1.0.0,MAL-2025-192026
 elf-stats-evergreen-workbench-842,2.0.0,MAL-2025-192497
 elf-stats-festive-cocoa-106,2.0.0,MAL-2025-192028
 elf-stats-festive-cocoa-106,3.0.0,MAL-2025-192028
-elf-stats-festive-hollyberry-475,1.0.0,MAL-2025-192498
-elf-stats-festive-hollyberry-475,1.0.1,MAL-2025-192498
 elf-stats-festive-hollyberry-572,9.9.10,MAL-2025-192029
 elf-stats-festive-hollyberry-572,9.9.8,MAL-2025-192029
 elf-stats-festive-hollyberry-572,9.9.9,MAL-2025-192029
@@ -20377,7 +20361,6 @@ elf-stats-frostbitten-bow-539,1.0.0,MAL-2025-192038
 elf-stats-frostbitten-cookie-757,999.0.0,MAL-2025-192500
 elf-stats-frostbitten-drum-529,1.0.0,MAL-2025-192256
 elf-stats-frostbitten-drum-529,1.0.1,MAL-2025-192256
-elf-stats-frostbitten-muffin-867,1.0.0,MAL-2025-192501
 elf-stats-frostbitten-pantry-235,1.0.0,MAL-2025-192281
 elf-stats-frostbitten-ribbon-950,1.0.0,MAL-2025-192039
 elf-stats-frosty-hammer-191,1.0.0,MAL-2026-7261
@@ -20439,7 +20422,6 @@ elf-stats-jolly-snowglobe-266,99.9.8,MAL-2025-192773
 elf-stats-jolly-snowglobe-266,99.9.82,MAL-2025-192773
 elf-stats-jolly-snowglobe-266,99.9.88,MAL-2025-192773
 elf-stats-joyous-hollyberry-379,1.0.0,MAL-2025-192067
-elf-stats-joyous-ribbon-819,1.0.0,MAL-2025-192509
 elf-stats-joyous-saddlebag-967,1.0.0,MAL-2025-192774
 elf-stats-joyous-sled-261,1.0.0,MAL-2025-192070
 elf-stats-joyous-train-754,1.0.0,MAL-2025-192282
@@ -20457,7 +20439,6 @@ elf-stats-marzipan-muffin-733,1.0.4,MAL-2025-192083
 elf-stats-marzipan-muffin-733,1.0.5,MAL-2025-192083
 elf-stats-marzipan-muffin-733,1.0.6,MAL-2025-192083
 elf-stats-marzipan-muffin-733,1.0.7,MAL-2025-192083
-elf-stats-marzipan-nightcap-982,1.0.0,MAL-2025-192513
 elf-stats-marzipan-pantry-560,1.0.0,MAL-2025-192248
 elf-stats-marzipan-pantry-560,1.0.1,MAL-2025-192248
 elf-stats-marzipan-pantry-560,1.0.2,MAL-2025-192248
@@ -20479,7 +20460,6 @@ elf-stats-merry-fir-592,1.0.0,MAL-2026-7269
 elf-stats-merry-garland-548,1.0.0,MAL-2025-192201
 elf-stats-merry-garland-548,1.0.1,MAL-2025-192201
 elf-stats-merry-garland-548,1.0.2,MAL-2025-192201
-elf-stats-merry-hammer-791,1.0.0,MAL-2025-192515
 elf-stats-merry-hollyberry-699,1.0.0,MAL-2026-7270
 elf-stats-merry-icicle-449,1.0.0,MAL-2025-192444
 elf-stats-merry-snowflake-893,1.0.0,MAL-2026-7271
@@ -20504,7 +20484,6 @@ elf-stats-midnight-wreath-655,1.0.0,MAL-2025-192096
 elf-stats-midnight-wreath-655,1.0.1,MAL-2025-192096
 elf-stats-midnight-wreath-655,1.0.2,MAL-2025-192096
 elf-stats-mistletoe-cookie-256,1.0.1,MAL-2025-192776
-elf-stats-mistletoe-mailbag-834,1.0.0,MAL-2025-192517
 elf-stats-mistletoe-muffin-976,1.0.0,MAL-2025-192777
 elf-stats-mistletoe-sparkler-211,9999.0.0,MAL-2025-192099
 elf-stats-mistletoe-sparkler-211,9999.1.1,MAL-2025-192099
@@ -20513,10 +20492,6 @@ elf-stats-mulled-drum-529,2.0.1,MAL-2025-192100
 elf-stats-mulled-drum-529,2.2.0,MAL-2025-192100
 elf-stats-mulled-drum-529,2.2.1,MAL-2025-192100
 elf-stats-mulled-wishlist-789,1.0.0,MAL-2025-192103
-elf-stats-northbound-bauble-535,1.0.0,MAL-2025-192518
-elf-stats-northbound-cocoa-368,1.0.0,MAL-2025-192519
-elf-stats-northbound-cocoa-368,1.0.1,MAL-2025-192519
-elf-stats-northbound-cocoa-368,1.0.2,MAL-2025-192519
 elf-stats-northbound-sparkler-410,2.0.0,MAL-2025-192304
 elf-stats-northbound-sparkler-410,3.0.0,MAL-2025-192304
 elf-stats-nutmeg-candy-869,99.9.9,MAL-2025-192520
@@ -20527,7 +20502,6 @@ elf-stats-nutmeg-garland-645,1.0.2,MAL-2025-192263
 elf-stats-nutmeg-giftbox-398,1.0.0,MAL-2025-192109
 elf-stats-nutmeg-giftbox-398,1.0.1,MAL-2025-192109
 elf-stats-nutmeg-sleigh-350,,MAL-2025-192589
-elf-stats-peppermint-fir-730,1.0.0,MAL-2025-192521
 elf-stats-peppermint-icicle-890,1.0.0,MAL-2025-192113
 elf-stats-peppermint-icicle-890,1.0.1,MAL-2025-192113
 elf-stats-peppermint-icicle-890,1.0.2,MAL-2025-192113
@@ -20560,7 +20534,6 @@ elf-stats-rooftop-stockpile-626,99.0.6,MAL-2025-191977
 elf-stats-rooftop-stockpile-626,99.0.7,MAL-2025-191977
 elf-stats-rooftop-stockpile-626,99.0.8,MAL-2025-191977
 elf-stats-rooftop-stockpile-626,99.0.9,MAL-2025-191977
-elf-stats-rooftop-wishlist-723,1.0.0,MAL-2025-192523
 elf-stats-shimmering-cushion-351,1.0.0,MAL-2026-7273
 elf-stats-shimmering-fir-491,1.0.2,MAL-2025-192782
 elf-stats-shimmering-nightcap-245,99.9.25,MAL-2025-192128
@@ -20592,7 +20565,6 @@ elf-stats-sleighing-bow-514,1.0.3,MAL-2025-191976
 elf-stats-sleighing-bow-514,1.0.4,MAL-2025-191976
 elf-stats-sleighing-bow-514,1.0.5,MAL-2025-191976
 elf-stats-sleighing-bow-514,1.0.6,MAL-2025-191976
-elf-stats-sleighing-drum-467,1.0.0,MAL-2025-192526
 elf-stats-sleighing-hammer-214,1.0.0,MAL-2025-192136
 elf-stats-sleighing-hammer-214,1.0.1,MAL-2025-192136
 elf-stats-sleighing-hammer-902,1.0.0,MAL-2025-192785
@@ -20609,7 +20581,6 @@ elf-stats-sleighing-stocking-579,1.0.1,MAL-2025-192202
 elf-stats-sleighing-stocking-579,1.0.2,MAL-2025-192202
 elf-stats-sleighing-stocking-579,1.0.3,MAL-2025-192202
 elf-stats-snowdusted-bauble-546,1.0.0,MAL-2026-7275
-elf-stats-snowdusted-bell-846,2.0.0,MAL-2025-192527
 elf-stats-snowdusted-cocoa-694,1.0.0,MAL-2025-192230
 elf-stats-snowdusted-drum-647,1.0.1,MAL-2025-192231
 elf-stats-snowdusted-fireplace-396,1.0.0,MAL-2025-192140
@@ -20622,7 +20593,6 @@ elf-stats-snowdusted-lantern-234,1.0.5,MAL-2025-192267
 elf-stats-snowdusted-lantern-234,1.0.6,MAL-2025-192267
 elf-stats-snowdusted-lantern-234,1.0.7,MAL-2025-192267
 elf-stats-snowdusted-marshmallow-228,99.99.99,MAL-2025-192528
-elf-stats-snowdusted-saddlebag-127,2.0.0,MAL-2025-192529
 elf-stats-snowy-candy-518,1.0.0,MAL-2025-192233
 elf-stats-snowy-cookiejar-589,1.0.0,MAL-2025-192144
 elf-stats-snowy-northstar-860,1.0.0,MAL-2025-192276
@@ -20636,7 +20606,6 @@ elf-stats-snuggly-cookie-673,2.1.0,MAL-2025-192149
 elf-stats-snuggly-cookie-673,2.2.0,MAL-2025-192149
 elf-stats-snuggly-cookie-673,2.2.1,MAL-2025-192149
 elf-stats-snuggly-cookie-673,2.2.2,MAL-2025-192149
-elf-stats-snuggly-nutcracker-187,1.0.0,MAL-2025-192530
 elf-stats-snuggly-rocket-941,1.0.0,MAL-2025-192150
 elf-stats-snuggly-workshop-421,9999.0.2,MAL-2025-192152
 elf-stats-snuggly-workshop-421,9999.0.3,MAL-2025-192152
@@ -20709,14 +20678,9 @@ elf-stats-sugarplum-snowman-116,1.0.0,MAL-2025-192534
 elf-stats-sugarplum-star-404,99.9.10,MAL-2025-192173
 elf-stats-sugarplum-star-404,99.9.12,MAL-2025-192173
 elf-stats-sugarplum-star-404,99.9.9,MAL-2025-192173
-elf-stats-sugarplum-toolkit-176,1.0.0,MAL-2025-192535
-elf-stats-sugarplum-wishlist-141,1.0.0,MAL-2025-192536
 elf-stats-tinsel-candy-605,1.0.0,MAL-2025-192270
-elf-stats-tinsel-cookiejar-315,1.0.0,MAL-2025-192537
 elf-stats-tinsel-pantry-856,1.0.0,MAL-2025-192178
-elf-stats-tinsel-sleigh-669,1.0.0,MAL-2025-192538
 elf-stats-tinsel-sparkler-289,1.0.0,MAL-2025-192286
-elf-stats-twinkling-bell-867,1.0.0,MAL-2025-192539
 elf-stats-twinkling-marshmallow-913,1.0.1,MAL-2025-192181
 elf-stats-twinkling-marshmallow-913,2.0.1,MAL-2025-192181
 elf-stats-twinkling-wishlist-283,12.0.0,MAL-2025-192540
@@ -23860,7 +23824,6 @@ hiwoeusd,1.30.70,MAL-2024-9654
 hjs-biginteger,5.0.5,MAL-2026-6838
 hjs-lint-builders,1.0.4,MAL-2026-6839
 hjw-nasa-lib,,MAL-2026-11316
-hl-naduccio,1.0.7,MAL-2025-191538
 hlksdcixycvf,1.0.0,MAL-2026-13814
 hls.js,1.7.0-alpha.1.0.canary.11764,MAL-2026-3019
 hls.js,1.7.0-alpha.1.0.canary.11765,MAL-2026-3019
@@ -24299,6 +24262,7 @@ infomedia,,MAL-2026-14530
 infraestructure-svp,0.0.112,MAL-2024-2512
 infrastructure-common,99.9.9,MAL-2026-10734
 ing-feat-auth-idin,99.99.99,MAL-2025-192933
+ing-feat-itsme-oidc-authentication,0.0.0-stage,MAL-2026-5780
 ing-feat-itsme-oidc-authentication,99.9.1,MAL-2026-5780
 ing-feat-itsme-oidc-authentication,99.99.99,MAL-2026-5780
 ing-feat-kyc-consent,99.99.100,MAL-2025-192934
@@ -24746,6 +24710,8 @@ itfd,1.0.0,MAL-2023-1216
 itfd,1.0.1,MAL-2023-1216
 itfd,1.0.2,MAL-2023-1216
 itfd,1.0.3,MAL-2023-1216
+itm-dashboard,0.0.0-stage,MAL-2026-21782
+itm-dashboard,0.0.1,MAL-2026-21782
 itminepack101,1.0.0,MAL-2024-11372
 itminepack101,1.0.1,MAL-2024-11372
 itmoah,1.0.0,MAL-2025-23465
@@ -26143,6 +26109,7 @@ leobot-cli,,MAL-2026-20085
 lessload,1.0.1,MAL-2026-6579
 let1x4,8.0.6,MAL-2026-21004
 let1x5,8.0.0,MAL-2026-1769
+leticiacosta,1.0.0,MAL-2025-171494
 level-legacy,7.0.0,MAL-2024-2604
 leveldb-edit,,MAL-2026-19057
 levex-press,,MAL-2026-4318
@@ -26172,8 +26139,12 @@ levvleys,2.0.6,MAL-2026-17397
 levvleys,2.0.8,MAL-2026-17397
 levvleys,2.0.9,MAL-2026-17397
 levvleys,2.1.0,MAL-2026-17397
+lexiokan,1.0.0,MAL-2025-171495
 lgcook,99.1.1,MAL-2026-20047
 lhisp-logger,3.1.10,MAL-2026-4598
+liamharris,1.0.0,MAL-2025-171499
+liamthomas,1.0.0,MAL-2025-171503
+liamwilson,1.0.0,MAL-2025-171504
 lib-comdig,6.6.6,MAL-2024-2607
 lib-d,,MAL-2026-20833
 lib-dynamodb,213.21.24,MAL-2024-9686
@@ -26183,6 +26154,9 @@ lib-storage,213.21.24,MAL-2024-9687
 lib-streak-math,1.0.0,MAL-2026-11141
 libas-signal,1.0.0,MAL-2026-14291
 libasignal,,MAL-2026-21582
+libc-ubg-atafuaig,1.1.4,MAL-2025-183310
+libc-ubg-atafuificafaffaig,1.1.4,MAL-2025-183316
+libc-ubg-atag,1.1.4,MAL-2025-183318
 libffi-dev,1.0.0,MAL-2025-4843
 libjs-cqs,90.9.0,MAL-2026-1770
 library-explorer,25.2.1,MAL-2026-10205
@@ -26321,6 +26295,8 @@ linter-entry,1.0.0,MAL-2026-6847
 linux-ci-utils,1.0.0,MAL-2026-6377
 linux-loong64,213.21.24,MAL-2024-9692
 linux-ppc64,213.21.24,MAL-2024-9693
+liobc-ug-afayafuyig,1.1.4,MAL-2025-183346
+liobc-ug-agfiag,1.1.4,MAL-2025-183352
 liportal-web-app,99.1.9,MAL-2026-7313
 liportal-web-app,99.9.9,MAL-2026-7313
 liquity2,9.9.9,MAL-2025-3404
@@ -27697,6 +27673,8 @@ native-frontend-orb,1.1.6,MAL-2026-11976
 native-frontend-orb,1.1.7,MAL-2026-11976
 native-frontend-orb,1.1.8,MAL-2026-11976
 native-frontend-orb,1.1.9,MAL-2026-11976
+native-hello-plugin,1.0.0,MAL-2026-13350
+native-hello-plugin,1.1.0,MAL-2026-13350
 native-hello-plugin,1.2.0,MAL-2026-13350
 native-rabobank,1.0.0,MAL-2026-20946
 native-runner,1.0.0,MAL-2026-17218
@@ -29756,7 +29734,6 @@ plugin-senna,9.3.133,MAL-2025-192602
 plugin-senna,9.3.134,MAL-2025-192602
 plugin-vue,1.0.1,MAL-2026-425
 plugin-vue,8.0.11,MAL-2026-425
-pluxee-design-system,,MAL-2025-191502
 pm-claude-skills-mcp,1.0.0,MAL-2026-11475
 pmhq-dist-win-x64,9.0.2,MAL-2026-19945
 pmhq-dist-win-x64,9.0.6,MAL-2026-19945
@@ -31118,6 +31095,7 @@ rewactjs,1.1.2,MAL-2026-7391
 rewactjs,1.1.4,MAL-2026-7391
 rewactjs,8.7.6,MAL-2026-7391
 rex-react-diag-tools-v1,,MAL-2026-19104
+reycode-baileys,0.0.0-stage,MAL-2026-20815
 reycode-baileys,2.0.1,MAL-2026-20815
 reycode-baileys,2.0.2,MAL-2026-20815
 reycode-baileys,2.0.3,MAL-2026-20815
@@ -34585,6 +34563,7 @@ theta-sdk-js,1.2.17,MAL-2026-10135
 thevoid,0.1.3,MAL-2026-4692
 thevoid,0.1.4,MAL-2026-4692
 thidweb,0.0.8,MAL-2026-6343
+thinuzbaileys,0.0.0-stage,MAL-2026-20816
 thinuzbaileys,1.0.0,MAL-2026-20816
 thinuzbaileys,1.0.1,MAL-2026-20816
 thirdwb,0.0.8,MAL-2026-6693
@@ -36371,7 +36350,6 @@ wct-st,1.0.0,MAL-2026-13990
 wdb-cli,0.1.1,MAL-2026-4713
 wdb-core,0.1.2,MAL-2026-5191
 wdb-sdk,0.1.2,MAL-2026-4714
-wds-icons,1.0.0,MAL-2025-191494
 wealthbox-marketing,0.0.1,MAL-2025-192885
 wealthbox-marketing,1.0.0,MAL-2025-192885
 weavedb-base,0.45.3,MAL-2026-4715
