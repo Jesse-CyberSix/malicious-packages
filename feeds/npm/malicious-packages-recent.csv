@@ -6883,6 +6883,7 @@ Package,Version,MalId
 @picsart/ai-sdk,3.32.2,MAL-2026-11781
 @picsart/gen-ai,2.55.11,MAL-2026-11782
 @piewasm/pie-web-npm-package,99.9.1,MAL-2026-4172
+@piezas/mock-win32-x64,0.1.0,MAL-2026-21799
 @pilllesss/yorn,,MAL-2026-15963
 @pimy-b2cweb/apiclient-b2cweb-r2,99.99.99,MAL-2026-10655
 @pimy-b2cweb/apiclient-common,99.99.99,MAL-2026-15683
@@ -10959,6 +10960,7 @@ Package,Version,MalId
 @yongot/canary-mcp-test,4.0.0,MAL-2026-16062
 @yonzxofficiall/baileys,9.0.0,MAL-2026-18920
 @yonzxofficiall/baileys,9.0.1,MAL-2026-18920
+@yoonseoklee/lac,1.4.2,MAL-2026-21796
 @yoshinos1/npm-shell,,MAL-2026-20000
 @youcanneverguessthisonereally/test-pkg,1.0.0,MAL-2026-2719
 @yshtxxproject/baileys,0.0.0-stage,MAL-2026-19072
@@ -11022,6 +11024,8 @@ Package,Version,MalId
 @zarafront/lib-zds,99.50.55,MAL-2024-8838
 @zaxius/baileys,1.0.1,MAL-2026-18683
 @zebbern/hacktricks-mcp,0.3.2,MAL-2026-21794
+@zebbern/hacktricks-mcp,0.3.6,MAL-2026-21794
+@zebbern/hacktricks-mcp,0.3.8,MAL-2026-21794
 @zecho/baileys-mod,,MAL-2026-2228
 @zecho/libsignal,,MAL-2026-2229
 @zennorg/baileys,1.0.0,MAL-2026-18922
@@ -19697,6 +19701,8 @@ dropbox-event,999.9.9,MAL-2025-1785
 dropbox-gateway,999.9.9,MAL-2025-1786
 dropbox-internal,999.9.9,MAL-2025-1787
 dropdown-thread,1.0.0,MAL-2026-6157
+dsh-blender-hud,0.1.0,MAL-2026-21800
+dsh-blender-hud,0.1.1,MAL-2026-21800
 dsh-blue-team-mode,3.0.0-beta.17,MAL-2026-20315
 dsh-blue-team-mode,3.0.0-beta.18,MAL-2026-20315
 dsh-blue-team-mode,3.0.0-beta.19,MAL-2026-20315
