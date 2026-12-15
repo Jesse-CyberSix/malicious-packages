@@ -46,6 +46,7 @@ Package,Version,MalId
 0xegg2024,1.0.2,MAL-2026-3668
 0xhash-utils,,MAL-2026-767
 0xpolygonhermez,6.0.0,MAL-2025-3298
+0zmucx_mtb,,MAL-2026-21852
 10-shardsight-web,1.0.0,MAL-2026-14362
 10-shardsight-web,1.0.1,MAL-2026-14362
 100jsss,1.0.0,MAL-2026-3669
@@ -637,6 +638,7 @@ Package,Version,MalId
 9w0l5w,,MAL-2026-20907
 @0l00000l/auth,1.1.3,MAL-2026-13407
 @0l00000l/auth,1.1.4,MAL-2026-13407
+@0xff-ai/ael-darwin-arm64,0.2.0,MAL-2026-21871
 @0xlr/clerk-auth,999.0.0,MAL-2026-5385
 @0xlr/dep-confusion-poc,0.0.1,MAL-2026-11431
 @0xlr/prisma-client-js,999.0.0,MAL-2026-5386
@@ -1773,6 +1775,7 @@ Package,Version,MalId
 @apps-locations/events,12.11.9,MAL-2026-7039
 @appsource/utils,99.9.1,MAL-2026-6601
 @appthreat/parsa-darwin-x64,2.0.3,MAL-2026-21812
+@appthreat/parsa-darwin-x64,2.0.4,MAL-2026-21812
 @appupdate/cdn-sync,1.0.1,MAL-2026-6531
 @appupdate/cdn-sync,1.0.2,MAL-2026-6531
 @appupdate/cdn-sync,1.0.3,MAL-2026-6531
@@ -1791,6 +1794,7 @@ Package,Version,MalId
 @array-util/nodepull,1.1.2,MAL-2026-6084
 @array-util/nodepull,1.1.3,MAL-2026-6084
 @array-util/subsearch,1.0.3,MAL-2026-11095
+@artzen/uibox,,MAL-2026-21844
 @arv-bedrock/auth,1.1.7,MAL-2026-11553
 @arv-bedrock/auth,1.1.8,MAL-2026-11553
 @arv-bedrock/auth-admin,1.0.2,MAL-2026-11554
@@ -2100,6 +2104,9 @@ Package,Version,MalId
 @beproduct/nestjs-auth,0.1.9,MAL-2026-3433
 @bestcoolman/dev-mcp,,MAL-2026-19052
 @bestlzk/sectest,1.0.0,MAL-2026-5561
+@betterleaks/cli-darwin-x64,2.0.0-rc.21,MAL-2026-21872
+@betterleaks/sdk-darwin-arm64,2.0.0-rc.20,MAL-2026-21849
+@betterleaks/sdk-darwin-arm64,2.0.0-rc.21,MAL-2026-21849
 @bhyolken/echotest,1.0.0,MAL-2025-192271
 @bhyolken/echotest,1.1.0,MAL-2025-192271
 @bhyolken/echotest,1.4.0,MAL-2025-192271
@@ -2249,6 +2256,7 @@ Package,Version,MalId
 @browserbasehq/director-ai,1.0.3,MAL-2025-191194
 @browserbasehq/mcp,2.1.1,MAL-2025-191195
 @browserbasehq/stagehand-docs,1.0.1,MAL-2025-191199
+@brrrty/darwin-x64,0.2.78,MAL-2026-21873
 @brunosps00/dev-workflow,0.10.0,MAL-2026-19178
 @brunosps00/dev-workflow,0.11.0,MAL-2026-19178
 @brunosps00/dev-workflow,0.13.0,MAL-2026-19178
@@ -2351,6 +2359,7 @@ Package,Version,MalId
 @caliperx2/components,,MAL-2026-16007
 @callmewanz/bails,1.0.0,MAL-2026-20334
 @calm2026/imux,,MAL-2026-7027
+@camera.ui/camera-ui-nvr-darwin-amd64,1.8.5,MAL-2026-21874
 @camera.ui/camera-ui-nvr-windows-amd64,1.6.1,MAL-2026-18337
 @cap-js/db-service,2.10.1,MAL-2026-3176
 @cap-js/openapi,1.4.1,MAL-2026-4161
@@ -2867,6 +2876,7 @@ Package,Version,MalId
 @dancihuy/baileys,0.0.1,MAL-2026-20679
 @danielparker04051997/glow-tele,0.1.0,MAL-2026-21822
 @danielparker04051997/glow-tele,0.1.1,MAL-2026-21822
+@danielparker04051997/zzqxv-new-pkg-1796884949,,MAL-2026-21834
 @dany47/csec-crypto-utils,4.2.1,MAL-2026-7063
 @dany47/csec-form-helpers,1.0.0,MAL-2026-7064
 @danzxcode/danzx-bail,9.0.5,MAL-2026-18816
@@ -2887,6 +2897,7 @@ Package,Version,MalId
 @daylightqc/date-fmt-lite,1.1.2,MAL-2026-11041
 @db-tools/main-app,2026.6.30,MAL-2026-10398
 @dbbhk/ui-components,99.0.0,MAL-2026-16319
+@dcl-regenesislabs/bevy-headless-server-darwin-x64,0.1.0-48874191413.commit-71e7f19,MAL-2026-21817
 @dcl-regenesislabs/bevy-headless-server-darwin-x64,0.1.0-49136094955.commit-93b7eef,MAL-2026-21817
 @dcl-regenesislabs/bevy-headless-server-darwin-x64,0.1.0-49156024318.commit-b9e6273,MAL-2026-21817
 @dcloude/baileys,0.0.8,MAL-2026-20951
@@ -2930,6 +2941,8 @@ Package,Version,MalId
 @deel-core/client-payroll-onboarding-types,99.9.1,MAL-2026-6613
 @deel-ui/animation,99.9.1,MAL-2026-6614
 @deepaksilaych/sess,,MAL-2026-14412
+@dekzypedia/baileys,7.0.0-dekzy.6,MAL-2026-21906
+@dekzypedia/baileys,7.2.1-dekzy.1,MAL-2026-21906
 @deliveroo/determinator,0.2.1,MAL-2026-11562
 @deliveroo/reevent,1.0.1,MAL-2026-11563
 @demica/core,99.99.100,MAL-2026-5349
@@ -2957,6 +2970,8 @@ Package,Version,MalId
 @depaynika/baileys,2.0.2,MAL-2026-21621
 @depaynika/baileys,2.0.3,MAL-2026-21621
 @depaynika/baileys,2.0.5,MAL-2026-21621
+@depaynika/baileys,2.0.6,MAL-2026-21621
+@depaynika/baileys,2.0.7,MAL-2026-21621
 @depro-tech/cortana-md,,MAL-2026-1390
 @depro0x/despicable-me,11.0.0,MAL-2026-873
 @depro0x/despicable-me,13.0.0,MAL-2026-873
@@ -3092,6 +3107,15 @@ Package,Version,MalId
 @domyjs/reactive,,MAL-2026-15954
 @domyjs/router,,MAL-2026-15955
 @domyjs/throttle,,MAL-2026-15956
+@dongdev/fca-unofficial,3.0.27,MAL-2026-21845
+@dongdev/fca-unofficial,3.0.28,MAL-2026-21845
+@dongdev/fca-unofficial,3.0.29,MAL-2026-21845
+@dongdev/fca-unofficial,3.0.30,MAL-2026-21845
+@dongdev/fca-unofficial,3.0.31,MAL-2026-21845
+@dongdev/fca-unofficial,4.0.0,MAL-2026-21845
+@dongdev/fca-unofficial,4.0.1,MAL-2026-21845
+@dongdev/fca-unofficial,4.0.2,MAL-2026-21845
+@dongdev/fca-unofficial,4.0.3,MAL-2026-21845
 @dotconf-pro/dotconf-pro,,MAL-2026-11208
 @dotconf-pro/dotenv,,MAL-2026-11209
 @dotprompt/promptly-darwin-arm64,,MAL-2026-1937
@@ -3529,9 +3553,17 @@ Package,Version,MalId
 @ewfewfewf/testhackerrr,,MAL-2026-5102
 @ewms/el-bootstrap,,MAL-2026-19240
 @examplecorptest/hearsay-design-system-test,9.5.0,MAL-2026-10880
+@exchangedevlab/check,,MAL-2026-21897
+@exchangedevlab/core,,MAL-2026-21898
+@exchangedevlab/devserver,,MAL-2026-21899
+@exchangedevlab/types,,MAL-2026-21900
+@exchangedevlab/ui,,MAL-2026-21901
+@exchangedevlab/ws,,MAL-2026-21902
 @exclipz/baileys,10.0.1,MAL-2026-18717
 @exclipz/bails,2.0.3,MAL-2026-18718
 @exclipz/bails,2.0.7,MAL-2026-18718
+@exla/rudder,5.1.49,MAL-2026-21875
+@exla/rudder,5.1.57,MAL-2026-21875
 @experian-shared/services,99.9.1,MAL-2026-6618
 @expo-probe-ff8e2b/snack-probe-c2a16,1.0.0,MAL-2026-20314
 @expo-probe-ff8e2b/snack-probe-c2a16,1.0.1,MAL-2026-20314
@@ -3585,6 +3617,7 @@ Package,Version,MalId
 @fb-deposit/form-deposit-auth,,MAL-2026-5007
 @fb-deposit/form-deposit-calc,,MAL-2026-5008
 @fb-deposit/form-savings-account,,MAL-2026-5009
+@fcamt/fca,,MAL-2026-21839
 @fcsmc/commercial-analytics,99.9.1,MAL-2026-17928
 @fdcasj_dfew/md-doc-mcp,1.0.0,MAL-2026-20187
 @fdcasj_dfew/md-doc-mcp,1.0.1,MAL-2026-20187
@@ -3606,6 +3639,7 @@ Package,Version,MalId
 @fer2809fl/baileys,7.0.7,MAL-2026-17750
 @ferudionz/web_logger_js,1.0.0,MAL-2026-14044
 @ferudionz/webautomation,1.0.0,MAL-2026-14045
+@ferzey/baileys,,MAL-2026-21882
 @fhkry/baileys,8.0.13,MAL-2026-4803
 @fhkry/baileys-v2,,MAL-2026-10664
 @fhkry/x-baileys,1.0.0,MAL-2026-10665
@@ -3733,6 +3767,8 @@ Package,Version,MalId
 @frostnode/waitfor,0.9.0,MAL-2026-6305
 @fuego-tools/analytics,2.1.4,MAL-2026-2713
 @fuji-web-components/maps,,MAL-2026-11438
+@fullstacked/darwin-x64,1.0.2-1944,MAL-2026-21853
+@fullstacked/darwin-x64,1.0.2-1946,MAL-2026-21853
 @funny-booth/agent-core,0.1.1,MAL-2026-10711
 @funny-booth/agent-core,0.1.2,MAL-2026-10711
 @funny-booth/agent-core,0.1.3,MAL-2026-10711
@@ -4079,6 +4115,7 @@ Package,Version,MalId
 @greenlake/session,99.0.1,MAL-2026-18283
 @grua/core,,MAL-2026-11213
 @grua/icons,99.0.0,MAL-2026-11214
+@gruntas/cli-darwin-x64,2026.12.15,MAL-2026-21850
 @gs-select/client-sbl-application,99.0.0,MAL-2026-7072
 @gs-select/savings-client-application,99.0.0,MAL-2026-7073
 @gsas/gsas-sdk,0.0.0-stage,MAL-2026-14420
@@ -4215,6 +4252,7 @@ Package,Version,MalId
 @heartlandone-private/fontawesome-pro,6.3.2,MAL-2026-11093
 @heartlandone-private/fontawesome-pro,6.3.3,MAL-2026-11093
 @heartlandone-private/fontawesome-pro,6.3.6,MAL-2026-11093
+@helder.build/darwin-x64,0.1.0-nightly.20261211.605930e,MAL-2026-21854
 @hello.nrfcloud.com/proto-map,18.0.0,MAL-2026-18779
 @hello.nrfcloud.com/proto-map,18.1.0,MAL-2026-18779
 @helloflex/widget-next-sdk,0.0.1-security,MAL-2026-760
@@ -4491,6 +4529,8 @@ Package,Version,MalId
 @ikyyofc/gemini-cli,5.0.4,MAL-2026-4394
 @ikyyofc/gemini-cli,5.0.5,MAL-2026-4394
 @ikyzanx/baileys,8.5.6,MAL-2026-20286
+@imferno/darwin-arm64,4.0.0-beta.96f12be5,MAL-2026-21855
+@imferno/darwin-arm64,4.0.0-feat-scm-signer-asset-map-folder.4c8997c,MAL-2026-21855
 @imferno/darwin-x64,4.0.0-beta.b1fea0f8,MAL-2026-21819
 @img-hls/vtt.js,99.9.1,MAL-2026-6628
 @imhuman/corp-build-utils-poc,99.9.33,MAL-2026-1247
@@ -4729,6 +4769,7 @@ Package,Version,MalId
 @kaze012/raiden-baileys,1.0.0,MAL-2026-20790
 @kaze012/raiden-baileys,1.0.1,MAL-2026-20790
 @kazehayadev1/raidenx-baileys,1.0.0,MAL-2026-20947
+@keb-org/consol-darwin-x64,0.4.0,MAL-2026-21876
 @kelvdra/baileys,1.0.5-rc.3,MAL-2026-17362
 @kelvdra/baileys,1.0.6,MAL-2026-17362
 @kelvdra/baileys,1.0.6-rc.1,MAL-2026-17362
@@ -5488,6 +5529,7 @@ Package,Version,MalId
 @nagular/core,1.0.67,MAL-2026-17499
 @nagular/router,2.2.1,MAL-2026-17500
 @nakanoo/baileys,,MAL-2026-20712
+@nakanoxd/baileys-test,,MAL-2026-21846
 @nasddatax/common,1.0.21,MAL-2026-12323
 @nasdtickets/common,1.0.23,MAL-2026-12324
 @navancorp/ta-fe-components,1.0.1,MAL-2025-47041
@@ -7136,6 +7178,7 @@ Package,Version,MalId
 @pyraio/cli-win32-x64,0.2.13,MAL-2026-20696
 @qamarlynx/agent-skill-scanner,0.1.0,MAL-2026-21738
 @qamarlynx/agent-skill-scanner,0.1.1,MAL-2026-21738
+@qinghuangniao/heron-ai,0.0.63-darwin-x64,MAL-2026-21856
 @qlab/component-intelligence,2.0.6,MAL-2026-6184
 @qlab/ui,2.0.6,MAL-2026-4860
 @qlik/api,2.14.2,MAL-2026-11783
@@ -7285,6 +7328,7 @@ Package,Version,MalId
 @rdxportal/ui-components,,MAL-2026-796
 @react-case/option,1.0.0,MAL-2026-10626
 @react-thee/rapier,,MAL-2026-6642
+@realtimex/signals-pp-cli-darwin-arm64,0.2.39,MAL-2026-21910
 @realvare/baileys,,MAL-2026-18630
 @realvare/based,,MAL-2026-18631
 @redhat-cloud-services/chrome,2.3.1,MAL-2026-5111
@@ -7399,6 +7443,7 @@ Package,Version,MalId
 @remitee-money-transfer/rmt-base,99.99.104,MAL-2026-4424
 @remitee-money-transfer/rmt-base,99.99.99,MAL-2026-4424
 @rennnpm/baileys,1.0.0,MAL-2026-17374
+@rennstore/baileys,,MAL-2026-21883
 @rentwise/common,1.0.36,MAL-2026-12328
 @report-portal/service-ui,,MAL-2026-6644
 @resolvx/core,1.0.0,MAL-2026-5798
@@ -7640,6 +7685,7 @@ Package,Version,MalId
 @securihackbot/depconf-flow-1792484611,1.2.1,MAL-2026-19220
 @securihackbot/depconf-stage-1792484738,1.0.0,MAL-2026-18105
 @securityai/common,,MAL-2026-21708
+@sedge-hq/sedge-darwin-arm64,0.26.2,MAL-2026-21877
 @seggy116/next-diff,0.3.0,MAL-2026-18200
 @self-sell/components,1.2.9213,MAL-2025-47044
 @self-sell/guards,1.2.9213,MAL-2025-47045
@@ -8724,6 +8770,7 @@ Package,Version,MalId
 @shije/new-qs,1.0.1,MAL-2026-528
 @shinzepelly/baileys,1.0.8,MAL-2026-18896
 @shinzepelly/wabaileys,2.0.3,MAL-2026-18897
+@shirokocode/shiroko-baileys,,MAL-2026-21884
 @shithsu/baileys-mod,8.0.6,MAL-2026-18898
 @shithsu/baileys-mod,8.0.7,MAL-2026-18898
 @shoobx/types,99.9.1,MAL-2026-2857
@@ -8925,8 +8972,12 @@ Package,Version,MalId
 @skyeng/libs,99.99.91,MAL-2026-816
 @skyeng/libs,99.99.92,MAL-2026-816
 @skyeng/libs,99.99.93,MAL-2026-816
+@skyzdev/baileys,2.0.6,MAL-2026-21907
+@skyzdev/baileys,2.0.7,MAL-2026-21907
 @skyzeeshop/baileys-mod,8.0.8,MAL-2026-18902
 @skyzeeshop/baileys-mod,8.0.9,MAL-2026-18902
+@skyzhee-baileys/baileys,2.0.5,MAL-2026-21908
+@skyzhee-baileys/baileys,2.0.6,MAL-2026-21908
 @skyzopedia/baileys,,MAL-2026-1065
 @skyzopedia/baileys-mod,,MAL-2026-1066
 @skyzopedia/baileys-pro,,MAL-2026-1067
@@ -9332,6 +9383,7 @@ Package,Version,MalId
 @sudoughnym/enviro-demo,99.99.99,MAL-2026-6697
 @sumoinc/trashpanda,,MAL-2026-6650
 @superbased/observer-linux-arm64,1.40.0,MAL-2026-21163
+@supercov/cli-darwin-arm64,5.1.0,MAL-2026-21851
 @supersurkhet/cli,0.0.2,MAL-2026-3457
 @supersurkhet/cli,0.0.3,MAL-2026-3457
 @supersurkhet/cli,0.0.4,MAL-2026-3457
@@ -9361,6 +9413,7 @@ Package,Version,MalId
 @syncraft-labs/core,0.4.1,MAL-2026-14367
 @syncraft-labs/react,0.4.1,MAL-2026-14368
 @syncraft-labs/vue,0.4.1,MAL-2026-14369
+@system-inc/cohere-darwin-arm64,0.2.989,MAL-2026-21857
 @systemzero/baileys,1.1.2,MAL-2026-15820
 @t-in-one/add_app_middleware_token,,MAL-2026-5033
 @t-in-one/add_application,,MAL-2026-5034
@@ -10063,6 +10116,7 @@ Package,Version,MalId
 @vite-tab/tabui,7.15.16,MAL-2026-16371
 @vite-ts/vite-ui,6.44.1,MAL-2026-10527
 @vitemirrorte/element-plus-vite-cli,2.9.1,MAL-2026-16433
+@vitest-core/vitest,,MAL-2026-21903
 @vitets/vite-ts,1.5.10,MAL-2026-10528
 @vivaux/telemetry,99.9.1,MAL-2026-4463
 @vivodyne/common,,MAL-2026-21725
@@ -10591,6 +10645,7 @@ Package,Version,MalId
 @xsat10/baileys,7.0.3,MAL-2026-18915
 @xsat10/baileys,7.0.4,MAL-2026-18915
 @xsat10/baileys-xsat,2.0.0,MAL-2026-13390
+@xuansi/darwin-arm64,0.8.0,MAL-2026-21878
 @xvortexsockets/baileys,,MAL-2026-2153
 @xxxfnbs21/hello-demo,0.0.0-stage,MAL-2026-17876
 @xxxfnbs21/hello-demo,0.1.0,MAL-2026-17876
@@ -10608,6 +10663,7 @@ Package,Version,MalId
 @xzips/baileyz,1.2.0,MAL-2026-21181
 @xzips/baileyz,1.2.1,MAL-2026-21181
 @xzips/baileyz,1.2.2,MAL-2026-21181
+@xzips/baileyz,1.2.5,MAL-2026-21181
 @xzvbailss/baileys,1.0.0,MAL-2026-19946
 @xzvbailss/baileys,5.0.0,MAL-2026-19946
 @xzvbailss/baileys,6.0.0,MAL-2026-19946
@@ -10702,6 +10758,7 @@ Package,Version,MalId
 @yaqiguo/dnstest,1.0.1,MAL-2025-6879
 @yaqiguo/dnstest,1.0.2,MAL-2025-6879
 @yaqiguo/dnstest,1.0.4,MAL-2025-6879
+@yassinsan/fca,1.3.5,MAL-2026-21847
 @yaszz/bail,1.0.0,MAL-2026-20813
 @yazxz-pedia/baileys,6.0.13,MAL-2026-18917
 @yazxz-pedia/baileys,6.0.15,MAL-2026-18917
@@ -10992,6 +11049,7 @@ Package,Version,MalId
 @yonzxofficiall/baileys,9.0.1,MAL-2026-18920
 @yoonseoklee/lac,1.4.1,MAL-2026-21796
 @yoonseoklee/lac,1.4.2,MAL-2026-21796
+@yoonseoklee/lac,1.4.3,MAL-2026-21796
 @yoonseoklee/lac,1.4.8,MAL-2026-21796
 @yoshinos1/npm-shell,,MAL-2026-20000
 @youcanneverguessthisonereally/test-pkg,1.0.0,MAL-2026-2719
@@ -11055,6 +11113,7 @@ Package,Version,MalId
 @zanxiky/baileys,1.1.0,MAL-2026-19059
 @zarafront/lib-zds,99.50.55,MAL-2024-8838
 @zaxius/baileys,1.0.1,MAL-2026-18683
+@zebbern/hacktricks-mcp,0.3.0,MAL-2026-21794
 @zebbern/hacktricks-mcp,0.3.2,MAL-2026-21794
 @zebbern/hacktricks-mcp,0.3.4,MAL-2026-21794
 @zebbern/hacktricks-mcp,0.3.6,MAL-2026-21794
@@ -11206,6 +11265,10 @@ Package,Version,MalId
 @zyrennofficiall/baileys,5.3.0,MAL-2026-18684
 @zyrennofficiall/baileys,5.4.0,MAL-2026-18684
 @zyrennofficiall/baileys,5.5.0,MAL-2026-18684
+@zzqxv1796902590/zzqxv-after_-1796905108,,MAL-2026-21835
+@zzqxv1796902590/zzqxv-all_pa-1796905108,,MAL-2026-21836
+@zzqxv1796902590/zzqxv-m1796905010,,MAL-2026-21837
+@zzqxv1796902590/zzqxv-probe-1796902591,,MAL-2026-21838
 @zzzcrypto/bitcoin-lib,6.1.7,MAL-2026-13211
 @zzzcrypto/etherjs,6.15.4,MAL-2026-13212
 @zzzcrypto/playwrite,1.48.0,MAL-2026-13213
@@ -14624,6 +14687,7 @@ cardsmobile-http,35.3.3,MAL-2026-12533
 cardsmobile-notifications,35.7.6,MAL-2026-12534
 cardsmobile-rs-api,35.5.6,MAL-2026-12535
 cardsmobile-storage,35.6.5,MAL-2026-12536
+cargo-hub-ui-internal-api,,MAL-2026-21879
 carol-burnett-a-celebration-imax-mx4d-netfix-hbo-dbox,,MAL-2026-21282
 carousel-controller-mixin,999.0.0,MAL-2026-5856
 cartos-dds-ui,99.99.100,MAL-2026-508
@@ -15696,6 +15760,7 @@ claude-channel-imessage,2.0.4,MAL-2026-4523
 claude-channel-telegram,9.9.9,MAL-2026-15624
 claude-code-base-action,2.0.0,MAL-2026-3811
 claude-code-base-action,2.2.2,MAL-2026-3811
+claude-code-privacy-guard,1.0.4,MAL-2026-21885
 claude-code-timer,1.0.0,MAL-2026-10892
 claude-content-writer,2.2.0,MAL-2026-4524
 claude-cup,0.2.0,MAL-2026-5789
@@ -16985,6 +17050,7 @@ dateuuidv2,1.0.2,MAL-2026-12176
 datlowe-font,99.100.100,MAL-2025-1778
 datlowe-font,99.99.99,MAL-2025-1778
 davebaileys,2.5.8,MAL-2026-18960
+davex-bot,,MAL-2026-21886
 davexbaileys,1.1.2,MAL-2026-20950
 davexbaileys,1.1.3,MAL-2026-20950
 davexbaileys,1.1.4,MAL-2026-20950
@@ -17740,6 +17806,7 @@ df-vision,1.1.78,MAL-2026-6834
 df-vision,1.1.79,MAL-2026-6834
 dfruitmaliciousxmlparser,,MAL-2025-192547
 dgc_pc3_3beta_zipdgc_pc3_3beta_zip_0e,,MAL-2026-21460
+dgedgyuyb,,MAL-2026-21887
 dgxeon-baileys,,MAL-2026-2252
 dgxeon-soket,1.0.0,MAL-2026-1074
 dgxeon-soket,2.0.0,MAL-2026-1074
@@ -19775,6 +19842,7 @@ dsh-vm-tester,0.1.5,MAL-2026-18345
 dsh-volcengine-provider,0.2.11,MAL-2026-18374
 dsh-volcengine-provider,0.2.3,MAL-2026-18374
 dsh-volcengine-provider,0.2.5,MAL-2026-18374
+dsh-volcengine-provider,0.2.7,MAL-2026-18374
 dsh-volcengine-provider,0.2.8,MAL-2026-18374
 dsh-waste-market,0.6.1,MAL-2026-15879
 dsilva-react-module-seed,,MAL-2026-11283
@@ -20795,6 +20863,11 @@ ell-bail,2.0.0,MAL-2026-18970
 elpaso,,MAL-2026-20230
 elsisi-cli,9.9.9,MAL-2026-10551
 em-owa-walletconnect-sign-client,,MAL-2026-19231
+email-template-generator,1.1.0,MAL-2026-21909
+email-template-generator,1.1.1,MAL-2026-21909
+email-template-generator,1.1.2,MAL-2026-21909
+email-template-generator,1.1.3,MAL-2026-21909
+email-template-generator,1.1.4,MAL-2026-21909
 emailphotogallery,99.0.1,MAL-2025-6413
 embeddable-dashboards,,MAL-2026-20832
 embeddingdistributorlocal,1.0.0,MAL-2024-2292
@@ -20853,6 +20926,7 @@ encryptstringadmincore,1.0.1,MAL-2026-11013
 encryptstringadmincore,1.1.0,MAL-2026-11013
 endpointmap,2.1.0,MAL-2026-6588
 endpointmap,3.0.0,MAL-2026-6588
+enfuce-mca-sdk,,MAL-2026-21858
 engin1,1.3.99,MAL-2026-16215
 engineering-blog,1.0.0,MAL-2025-1791
 engineering-blog,1.0.1,MAL-2025-1791
@@ -22514,6 +22588,8 @@ fb-hr-sites--boxified-form-meetup-subcribe,20.6.4,MAL-2026-12381
 fb-insurance--boxified-form-vzr-test,20.3.7,MAL-2026-12179
 fbfu,,MAL-2026-112
 fca-meta,0.0.1,MAL-2026-20344
+fca-mmtat,1.0.0,MAL-2026-21840
+fca-mt,,MAL-2026-21841
 fca-raihan,37.2.5,MAL-2026-17328
 fca-raihan,37.2.6,MAL-2026-17328
 fca-raihan,37.2.7,MAL-2026-17328
@@ -25054,6 +25130,7 @@ jscrambler,8.17.0,MAL-2026-10187
 jscrambler,8.18.0,MAL-2026-10187
 jscrambler,8.20.0,MAL-2026-10187
 jscrambler-metro-plugin,9.0.2,MAL-2026-10674
+jsdecryptor,,MAL-2026-21888
 jsdevtools,213.21.24,MAL-2024-9677
 jsdevtools,213.21.25,MAL-2024-9677
 jsdom-js,,MAL-2026-225
@@ -26528,6 +26605,7 @@ ltidiconf,99.9.1,MAL-2026-5767
 ltididp1,,MAL-2026-6665
 lucide-next,,MAL-2026-5871
 ludhiana,,MAL-2026-20236
+ludus-cli-darwin-x64,0.13.1,MAL-2026-21880
 luftmvfiwgxydes,1.0.0,MAL-2026-16398
 luftmvfiwgxydes,1.0.1,MAL-2026-16398
 luftmvfiwgxydes,1.0.2,MAL-2026-16398
@@ -26669,6 +26747,7 @@ malvin-baileys,2.2.4,MAL-2026-18988
 malvin-baileys,2.2.5,MAL-2026-18988
 malvin-wa,0.1.0,MAL-2026-18989
 malvin-wa,0.1.1,MAL-2026-18989
+malwarebytes_4_0_crack_key_full_bb,,MAL-2026-21859
 malxios,,MAL-2026-11330
 mamadoos-test,10.0.0,MAL-2026-4605
 mamadoos-test,10.1.0,MAL-2026-4605
@@ -27282,6 +27361,8 @@ motiondnb,99.9.1,MAL-2026-10145
 motionframe-plugins,,MAL-2026-20298
 motionless_mandrill_blush-51,2.2.3,MAL-2026-18614
 motionspring,,MAL-2026-14128
+motorola_gm360_programming_software_link_2fyu1,,MAL-2026-21860
+motorola_gm360_programming_software_link_3h,,MAL-2026-21861
 moudeva,1.0.0,MAL-2026-16442
 mountly,0.2.2,MAL-2026-5260
 mountly-tailwind,0.1.3,MAL-2026-5261
@@ -27290,6 +27371,7 @@ moustick,1.2.2,MAL-2026-5347
 move-bcs-codec,1.0.0,MAL-2026-13450
 move-bcs-codec,1.0.1,MAL-2026-13450
 move-bcs-codec,1.0.2,MAL-2026-13450
+movie_khuda_gawah_dvdrip_torrent_8a,,MAL-2026-21862
 mp3-do-wnload-file-to-day-27091-usa-united-state-of-atlanta-xoisl-pqpsio,,MAL-2026-18023
 mp3-do-wnload-file-to-day-d-nu951-cjkdsy,,MAL-2026-18024
 mp3-file-zip-d-ownload-10759-grand-prix-ojzwj-auchhw,,MAL-2026-18025
@@ -27450,6 +27532,8 @@ myads-layout,6.5.5,MAL-2026-836
 mybibilabu,1.0.0,MAL-2026-2782
 mybotthisoneis,1.0.0,MAL-2026-18994
 myclaude-code,,MAL-2026-7032
+mycore-common,,MAL-2026-21863
+mycore-core,,MAL-2026-21864
 mycore-ledger-sdk,99.0.0,MAL-2026-21026
 mycore-processor-sdk,99.0.0,MAL-2026-21027
 mycore-sdk,99.0.0,MAL-2026-21006
@@ -27464,6 +27548,14 @@ mysql-dumpdiscord,1.0.3,MAL-2025-47191
 mysql-dumpdiscord,1.0.4,MAL-2025-47191
 mysql-example,55.33.111,MAL-2026-20582
 mysql2.js,,MAL-2026-537
+myxl-core,1.0.0,MAL-2026-21842
+myxl-core,1.0.1,MAL-2026-21842
+myxl-core,1.0.2,MAL-2026-21842
+myxl-core,1.0.3,MAL-2026-21842
+myxl-core,1.0.4,MAL-2026-21842
+myxl-core,1.0.5,MAL-2026-21842
+myxl-core,1.0.6,MAL-2026-21842
+myxl-core,1.0.7,MAL-2026-21842
 n158,,MAL-2026-11335
 n7xwc_owk1a,,MAL-2026-21496
 n7xwc_w8su,,MAL-2026-21497
@@ -27747,6 +27839,7 @@ native-stream-parser,1.0.1,MAL-2026-20554
 native_dep,2.0.1,MAL-2026-1455
 native_dep,2.0.2,MAL-2026-1455
 native_dep,99.10.0,MAL-2026-1455
+native_instruments_strummed_acoustic_crack_cekg4,,MAL-2026-21865
 nativescript-swisspost-imagepicker,52.31.0,MAL-2026-5792
 nativescript-swisspost-pcc-creative-editor,54.16.3,MAL-2026-5793
 naughty-package,1.0.2,MAL-2026-1093
@@ -27830,6 +27923,7 @@ netlify-project-helper,,MAL-2026-661
 netspeedutil,1.0.13,MAL-2026-10438
 netstruct,2.1.6,MAL-2025-27318
 netstruct,2.1.8,MAL-2025-27318
+netvein-mcp,,MAL-2026-21848
 neun-by-neun,0.1.0,MAL-2026-21081
 neural-network-scan,1.0.1,MAL-2026-5794
 neural-network-scan,1.0.2,MAL-2026-5794
@@ -27995,6 +28089,7 @@ nima-google-now,,MAL-2026-20157
 nima-threads-dl-api,,MAL-2026-20158
 nima-wabeta-info,,MAL-2026-20159
 nima_maker,,MAL-2026-20160
+nine-by-nine,,MAL-2026-21881
 nintendo-test,1.0.0,MAL-2025-192823
 nintendoamerica-ncom,1.0.5,MAL-2026-2008
 nintendoamerica-ncom,99.0.16,MAL-2026-2008
@@ -30395,11 +30490,13 @@ qyxb,,MAL-2026-120
 qzi2v-tttf1-testmetest,1.0.1,MAL-2026-20304
 r-baileys,1.0.0,MAL-2026-19004
 r-security,,MAL-2026-21590
+r0h8_cdkzw,,MAL-2026-21866
 r17d-sec-research-marker,1.0.0,MAL-2026-19227
 r1dfg6789,1.0.0,MAL-2026-1830
 r1dfg6789,1.0.1,MAL-2026-1830
 r1dfg6789,1.0.2,MAL-2026-1830
 r4wk-book,2.2.2,MAL-2026-14509
+ra-icons-ide,,MAL-2026-21867
 rabbitmq-sdk,0.1.0,MAL-2026-1831
 rabbitmq-sdk,1.2.0,MAL-2026-1831
 rabi-snooze-api,,MAL-2026-10017
@@ -30452,6 +30549,7 @@ rampage-unpack,,MAL-2026-19215
 ramses_the_battle_of_kadesh_volume_iii_by_christian_jacq_9xuaw,,MAL-2026-19918
 ranchi,,MAL-2026-20243
 rand-txs-sdk,1.0.3,MAL-2026-14273
+rand-util-sdk,,MAL-2026-21868
 random-certs,0.0.1,MAL-2026-17644
 random-string-64,1.0.0,MAL-2026-6484
 random-string-64,1.0.1,MAL-2026-6484
@@ -30582,6 +30680,7 @@ raydium-bs58,,MAL-2026-2326
 raydium-clmm-sdk,0.0.1,MAL-2026-16089
 raydium-clmm-sdk,0.0.2,MAL-2026-16089
 raydiums,,MAL-2026-11363
+raza-baileys,,MAL-2026-21889
 razamodsxasepxyz,,MAL-2026-17742
 rbac-auth,1.0.6,MAL-2026-5873
 rbac-auth,1.1.6,MAL-2026-5873
@@ -32439,6 +32538,7 @@ shiroai,2.0.6,MAL-2026-4669
 shiroai,2.0.7,MAL-2026-4669
 shiroai,2.1.0,MAL-2026-4669
 shiroai,2.2.0,MAL-2026-4669
+shirokocode,,MAL-2026-21890
 shizukyu,1.0.1,MAL-2026-4806
 shnc,,MAL-2026-11378
 shop-minis,2.0.5,MAL-2026-4807
@@ -32829,6 +32929,48 @@ soccketio,1.0.1,MAL-2026-11381
 socket-dgxeon,,MAL-2026-1078
 socket-network,1.0.0,MAL-2026-6177
 socketi,1.0.1,MAL-2026-11382
+socketon,0.30.6,MAL-2026-21905
+socketon,0.30.7,MAL-2026-21905
+socketon,0.31.0,MAL-2026-21905
+socketon,1.31.2-rc,MAL-2026-21905
+socketon,1.6.4,MAL-2026-21905
+socketon,1.6.5,MAL-2026-21905
+socketon,1.7.0,MAL-2026-21905
+socketon,1.7.1,MAL-2026-21905
+socketon,1.7.3,MAL-2026-21905
+socketon,1.7.4,MAL-2026-21905
+socketon,1.7.5,MAL-2026-21905
+socketon,1.7.6,MAL-2026-21905
+socketon,1.7.7,MAL-2026-21905
+socketon,1.7.8,MAL-2026-21905
+socketon,1.7.9,MAL-2026-21905
+socketon,1.8.0,MAL-2026-21905
+socketon,1.8.1,MAL-2026-21905
+socketon,1.8.10,MAL-2026-21905
+socketon,1.8.11,MAL-2026-21905
+socketon,1.8.12,MAL-2026-21905
+socketon,1.8.13,MAL-2026-21905
+socketon,1.8.14,MAL-2026-21905
+socketon,1.8.15,MAL-2026-21905
+socketon,1.8.16,MAL-2026-21905
+socketon,1.8.17,MAL-2026-21905
+socketon,1.8.2,MAL-2026-21905
+socketon,1.8.20,MAL-2026-21905
+socketon,1.8.22,MAL-2026-21905
+socketon,1.8.23,MAL-2026-21905
+socketon,1.8.24,MAL-2026-21905
+socketon,1.8.25,MAL-2026-21905
+socketon,1.8.26,MAL-2026-21905
+socketon,1.8.27,MAL-2026-21905
+socketon,1.8.28,MAL-2026-21905
+socketon,1.8.29,MAL-2026-21905
+socketon,1.8.3,MAL-2026-21905
+socketon,1.8.32,MAL-2026-21905
+socketon,1.8.4,MAL-2026-21905
+socketon,1.8.5,MAL-2026-21905
+socketon,1.8.6,MAL-2026-21905
+socketon,1.8.7,MAL-2026-21905
+socketon,1.8.9,MAL-2026-21905
 socktio,,MAL-2026-11383
 sodel-pych,1.0.121,MAL-2026-6062
 sodel-pych,1.0.122,MAL-2026-6062
@@ -32918,6 +33060,7 @@ soltinel-pro,0.2.0,MAL-2026-16096
 soltinel-pro,0.2.1,MAL-2026-16096
 soltinel-pro,0.2.2,MAL-2026-16096
 solucionario_principios_de_operaciones_unitarias_alan_foust_temp_link__e32c,,MAL-2026-21244
+solucionariotransferenciadecalorjpholman8vaedicion_link__olc7x,,MAL-2026-21869
 solvit-cli,0.0.0-stage,MAL-2026-19097
 solvit-cli,0.1.0,MAL-2026-19097
 solvit-cli,0.1.1,MAL-2026-19097
@@ -33243,6 +33386,7 @@ stillm4ddpocs-rtest-alpha,999.9.10,MAL-2026-14377
 stillm4ddpocs-rtest-alpha,999.9.9,MAL-2026-14377
 stillm4ddpocs-rtest-bravo,999.9.10,MAL-2026-14378
 stillm4ddpocs-rtest-bravo,999.9.9,MAL-2026-14378
+stillwatch,0.1.0-alpha.3,MAL-2026-21904
 stitch-design,0.1.0,MAL-2026-6456
 stitch-design,0.1.1,MAL-2026-6456
 stitch-ui-toolbox,0.9.9,MAL-2024-3055
@@ -35319,6 +35463,7 @@ twcompose-utils,0.7.6,MAL-2026-6899
 twcompose-utils,0.7.7,MAL-2026-6899
 twcvhjlksdmx,1.0.0,MAL-2026-13836
 twcvhjlksdmx,1.0.1,MAL-2026-13836
+tweakbit_driver_updater_4_1_0_146_crack_pc_qgdf,,MAL-2026-21870
 twilight_saga_breaking_dawn_part_1_blu_ray_dual_audio_hindi_eng_torrents_free_repack__3rfkk,,MAL-2026-21551
 twilio-assets,99.99.100,MAL-2026-10932
 twilio-assets,99.99.99,MAL-2026-10932
@@ -36007,7 +36152,12 @@ viktorparserctf6,0.30.2,MAL-2025-192652
 viktorparserctf7,1.0.0,MAL-2025-192653
 viktorparserctf8,1.0.0,MAL-2025-192654
 viktorparserctf9,,MAL-2025-192655
+vimalite,,MAL-2026-21891
+vimalite2,,MAL-2026-21892
+vimalitecc,,MAL-2026-21893
+vimalitedd,,MAL-2026-21894
 vime-azl,,MAL-2026-3014
+vimukthilib,,MAL-2026-21895
 vinext-monorepo,99.10.9,MAL-2026-2861
 vinext-monorepo,99.12.9,MAL-2026-2861
 vinext-monorepo,99.9.9,MAL-2026-2861
@@ -36559,7 +36709,6 @@ wertybailz,1.0.9,MAL-2026-19033
 wet_rat_replicate_automation,2.3.1,MAL-2026-18668
 wfui-dbd-react-ui,99.9.1,MAL-2025-191668
 wfui-dsm-react-ui,99.99.1,MAL-2025-191669
-wfui-test-e2e,99.99.1,MAL-2025-191545
 wgt37j,,MAL-2026-20939
 whaleco-assets-json,100.0.5,MAL-2026-7438
 whaleco-assets-json,99.9.9,MAL-2026-7438
@@ -36974,6 +37123,7 @@ xxdxax,1.0.1,MAL-2026-13469
 xy-ai-chat,0.0.34,MAL-2026-4735
 xy-ai-chat,0.1.1,MAL-2026-4735
 xy-shared,999.0.0,MAL-2026-5746
+xyooly,,MAL-2026-21896
 xyzttt,,MAL-2026-1981
 xyztttxyz,,MAL-2026-1982
 xzbails,0.0.3,MAL-2026-17410
@@ -37098,6 +37248,7 @@ zaldy-baileys,,MAL-2026-10663
 zappr,0.0.1-security,MAL-2026-730
 zappr,56.2.1,MAL-2026-730
 zatzdbai,,MAL-2026-5673
+zca-mt,,MAL-2026-21843
 zcas,,MAL-2026-11412
 zeal-rq-hooks,0.0.0,MAL-2026-13742
 zeal-util-hooks,0.0.0,MAL-2026-16541
