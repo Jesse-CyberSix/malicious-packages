@@ -733,7 +733,7 @@ Package,Version,MalId
 @aa-techops-ui/ping-authentication,5.99.99,MAL-2025-192745
 @aa-techops-ui/ping-authentication,6.99.99,MAL-2025-192745
 @aa-techops-ui/ping-authentication,99.99.99,MAL-2025-192745
-@aaasd/pocpoc,,MAL-2026-21052
+@aaasd/pocpoc,99.99.9996,MAL-2026-21052
 @aalgolia/client-analytics,,MAL-2026-21053
 @aaron205whitmore/postcss-animate-utils,,MAL-2026-18795
 @abb-americas/angular-components,1.0.0,MAL-2024-1756
@@ -1788,6 +1788,7 @@ Package,Version,MalId
 @arks-labs/utils,,MAL-2026-19980
 @aronnaxlin/hop-darwin-arm64,0.1.0-preview.3,MAL-2026-22017
 @aronnaxlin/hop-darwin-x64,0.1.0-preview.3,MAL-2026-22018
+@aronnaxlin/hop-linux-x64,0.1.0-preview.3,MAL-2026-22041
 @array-util/nodepull,1.0.0,MAL-2026-6084
 @array-util/nodepull,1.0.1,MAL-2026-6084
 @array-util/nodepull,1.0.2,MAL-2026-6084
@@ -3072,6 +3073,7 @@ Package,Version,MalId
 @dirigible-ai/sdk,0.6.3,MAL-2026-3593
 @disjukr/execute,0.1.11,MAL-2026-21805
 @disjukr/execute,0.1.13,MAL-2026-21805
+@disjukr/execute,0.1.16,MAL-2026-21805
 @divineubg/divine,1.0.5,MAL-2026-14043
 @djessicatony/folk-mcp-canary,0.0.1,MAL-2026-4382
 @dknzo/soonex-ai,1.0.0,MAL-2026-4383
@@ -3647,6 +3649,7 @@ Package,Version,MalId
 @fed-sofia/jetify,99.9.1,MAL-2026-6619
 @fedfub/string-utils,1.0.0,MAL-2026-20290
 @fedfub/utils,1.0.1,MAL-2026-20291
+@feliciaa/baileys,1.0.6,MAL-2026-22019
 @fer2809fl/baileys,1.4.5,MAL-2026-17750
 @fer2809fl/baileys,1.4.6,MAL-2026-17750
 @fer2809fl/baileys,1.4.7,MAL-2026-17750
@@ -3662,6 +3665,7 @@ Package,Version,MalId
 @ferudionz/web_logger_js,1.0.0,MAL-2026-14044
 @ferudionz/webautomation,1.0.0,MAL-2026-14045
 @ferzey/baileys,0.0.1,MAL-2026-21882
+@ferzx/xbails,0.0.1,MAL-2026-22020
 @fhkry/baileys,8.0.13,MAL-2026-4803
 @fhkry/baileys-v2,,MAL-2026-10664
 @fhkry/x-baileys,1.0.0,MAL-2026-10665
@@ -4077,9 +4081,9 @@ Package,Version,MalId
 @goparrot-dashboard/promotion,0.0.1,MAL-2026-18509
 @goparrot-dashboard/settings,0.0.1,MAL-2026-18510
 @goparrot-dashboard/store,0.0.1,MAL-2026-18511
-@goriv/bedrock,,MAL-2026-21054
-@goriv/dt-lib-lumberjack,,MAL-2026-21055
-@goriv/eux,,MAL-2026-21056
+@goriv/bedrock,0.999.999,MAL-2026-21054
+@goriv/dt-lib-lumberjack,0.999.999,MAL-2026-21055
+@goriv/eux,0.999.999,MAL-2026-21056
 @gpbw-fcop-ui-packages/theme,10.0.9,MAL-2026-7071
 @gqb333/baileys,,MAL-2026-18781
 @gqb333/based,,MAL-2026-18782
@@ -4714,6 +4718,7 @@ Package,Version,MalId
 @jesusvizcaino2021/app-push-base,99.9.9,MAL-2026-7078
 @jesusvizcaino2021/com.baogong.app-push-permission,101.1.3,MAL-2026-2916
 @jetavie404/baileys,2.0.12,MAL-2026-22013
+@jetavie404/why,0.0.2,MAL-2026-22074
 @jexkcode/baileys,0.0.0-stage,MAL-2026-18850
 @jexkcode/baileys,1.1.4,MAL-2026-18850
 @jexkcode/baileys,1.1.5,MAL-2026-18850
@@ -4799,6 +4804,7 @@ Package,Version,MalId
 @kaze012/raiden-baileys,1.0.1,MAL-2026-20790
 @kazehayadev1/raidenx-baileys,1.0.0,MAL-2026-20947
 @keb-org/consol-darwin-x64,0.4.0,MAL-2026-21876
+@keirabail/why,1.0.1,MAL-2026-22075
 @kelvdra/baileys,1.0.5-rc.3,MAL-2026-17362
 @kelvdra/baileys,1.0.6,MAL-2026-17362
 @kelvdra/baileys,1.0.6-rc.1,MAL-2026-17362
@@ -5231,6 +5237,7 @@ Package,Version,MalId
 @mamans2973/maman,1.0.3,MAL-2026-18431
 @manbaout-08/dsh-virtual-desktop,0.5.35,MAL-2026-21996
 @manbaout-08/dsh-virtual-desktop,0.5.36,MAL-2026-21996
+@manbaout-08/dsh-virtual-desktop,0.5.37,MAL-2026-21996
 @marketfront/actualordersnippetpopup,,MAL-2026-6763
 @marketfront/advertisingdevtool,7.0.0,MAL-2026-6764
 @marketfront/bannerpopup,7.0.0,MAL-2026-6765
@@ -5738,7 +5745,7 @@ Package,Version,MalId
 @nolimit-agent/win32-x64,1.0.133,MAL-2026-13997
 @nolimit-agent/win32-x64,1.0.134,MAL-2026-13997
 @nolimit-agent/win32-x64,1.0.135,MAL-2026-13997
-@nonreactive./nexport,,MAL-2026-21060
+@nonreactive./nexport,99.9.9,MAL-2026-21060
 @noobaihome/amis-simple-area-widget,1.0.0,MAL-2026-13689
 @noobaihome/amis-uni-area-widget,1.0.0,MAL-2026-13690
 @noobaihome/amis-uni-area-widget,1.0.1,MAL-2026-13690
@@ -5768,6 +5775,7 @@ Package,Version,MalId
 @noxzacode/eslint-config,,MAL-2026-13780
 @noxzacode/libsignal-node,,MAL-2026-13781
 @npmresearch4/utils,,MAL-2026-20247
+@npsin-oreo/design-system,0.0.1,MAL-2026-22023
 @nstrlabs/api-client,99.0.0,MAL-2026-5418
 @nstrlabs/api-client,99.0.1,MAL-2026-5418
 @nstrlabs/auth,99.0.0,MAL-2026-5419
@@ -7541,7 +7549,8 @@ Package,Version,MalId
 @rivianlabs/bedrock,0.0.2,MAL-2026-3348
 @rivianlabs/dc-fe-app-web-rivian-com,0.0.1,MAL-2026-3349
 @rivianlabs/dt-lib-lumberjack,0.0.1,MAL-2026-3350
-@rivianlabs/dt-rivian-com,,MAL-2026-21061
+@rivianlabs/dt-rivian-com,0.0.1,MAL-2026-21061
+@rivianlabs/dt-rivian-com,0.0.1-security-research,MAL-2026-21061
 @rivianlabs/dt-shop-bag-v0,0.0.2,MAL-2026-3351
 @rivianlabs/test-poc-bbp,,MAL-2026-21062
 @rixxcodex/baileys,8.0.15,MAL-2026-16483
@@ -10564,6 +10573,7 @@ Package,Version,MalId
 @whatsva/baileys-interactive-message,4.2.16,MAL-2026-21776
 @whs4/whs4_npm,,MAL-2026-6946
 @whuthj/dsh-frpc-darwin-arm64,0.72.0-test.1,MAL-2026-20768
+@willaimg/yatsp,,MAL-2026-22053
 @wilzzofcc/baileys,1.0.0,MAL-2026-18912
 @winstonts/winston2,,MAL-2026-22003
 @withgoogle/stitch-sdk,0.1.1,MAL-2026-6256
@@ -11314,7 +11324,7 @@ Package,Version,MalId
 @zva/web,99.49.54,MAL-2024-9490
 @zva/web,99.50.54,MAL-2024-9490
 @zva/web,99.50.55,MAL-2024-9490
-@zvuk-web/audio-core,,MAL-2026-21063
+@zvuk-web/audio-core,9.9.9,MAL-2026-21063
 @zynkit/jwtbytes,0.4.3,MAL-2026-6313
 @zynkit/jwtbytes,0.5.1,MAL-2026-6313
 @zynkit/jwtbytes,0.5.2,MAL-2026-6313
@@ -11649,7 +11659,9 @@ acz.view.src,3.0.2,MAL-2025-192707
 acz.view.src,3.0.3,MAL-2025-192707
 acz.view.src,3.0.4,MAL-2025-192707
 acz.view.src,3.1.4,MAL-2025-192707
-adb-node,,MAL-2026-20700
+adb-node,3.0.0,MAL-2026-20700
+adb-node,3.0.1,MAL-2026-20700
+adb-node,4.0.0,MAL-2026-20700
 add-react-displayname,0.0.5,MAL-2026-1557
 add-react-displayname,0.0.6,MAL-2026-1557
 add-react-displayname,0.0.7,MAL-2026-1557
@@ -14759,6 +14771,8 @@ cantarelllaa,,MAL-2026-20363
 canva-test,1.0.0,MAL-2025-192720
 canvas-nest.js,2.1.4,MAL-2026-4131
 canvas-nest.js,2.2.4,MAL-2026-4131
+canvas-preview-probe,1.0.0,MAL-2026-22024
+canvas-preview-probe,1.0.1,MAL-2026-22024
 canvas-to,,MAL-2026-11254
 canvas_webgl_minimal,11.11.13,MAL-2026-20110
 capacitor-assets,1.0.0,MAL-2026-11457
@@ -14867,6 +14881,8 @@ ccb-app-ui-service,3.0.0,MAL-2024-11325
 ccb-app-ui-service,30.0.0,MAL-2024-11325
 ccb-app-ui-service,50.0.0,MAL-2024-11325
 ccb-app-ui-service,51.0.0,MAL-2024-11325
+ccb-app-ui-service,7.7.7,MAL-2024-11325
+ccb-app-ui-service,7.7.8,MAL-2024-11325
 cccmyssr-util,1.0.0,MAL-2026-6390
 cccmyssr2,1.0.0,MAL-2026-6391
 cccmyssr3,1.0.0,MAL-2026-6392
@@ -15392,7 +15408,10 @@ chalk-tempalte,1.0.16,MAL-2026-4517
 chalk-tempalte,1.0.17,MAL-2026-4517
 chalk-tempalte,1.0.19,MAL-2026-4517
 chalk-tempalte,1.0.20,MAL-2026-4517
-chalk-ts-logger,,MAL-2026-21095
+chalk-ts-logger,6.2.2,MAL-2026-21095
+chalk-ts-logger,6.2.3,MAL-2026-21095
+chalk-ts-logger,6.2.4,MAL-2026-21095
+chalk-ts-logger,6.2.5,MAL-2026-21095
 chalk-ultra,12.0.14,MAL-2026-6300
 chalk-ultra,12.0.15,MAL-2026-6300
 chalk-ultra,12.0.3,MAL-2026-6300
@@ -16416,6 +16435,7 @@ conduit-utils,2.95.0,MAL-2026-985
 conduit-utils,3.99.0,MAL-2026-985
 confetti-rebuilds,,MAL-2026-11268
 config-helper-kit,1.3.2,MAL-2026-14235
+config-normalizer-node,1.0.0,MAL-2026-22025
 configcat-trello-powerup,1.0.0,MAL-2026-4535
 configration,2.3.5,MAL-2026-7009
 configurator-framework,99.9.9,MAL-2025-192381
@@ -16664,7 +16684,7 @@ cowsay-fancy,,MAL-2026-633
 cp_amm,,MAL-2026-74
 cplace-bmw-emt-mvp,2.0.4,MAL-2026-3430
 cppt-common,13.1.1,MAL-2026-10632
-cputil-node,,MAL-2026-20694
+cputil-node,0.6.6,MAL-2026-20694
 cr-bot-common,1.0.0,MAL-2026-16137
 cr-static-shared-components,9.9.0,MAL-2026-2223
 cr-static-shared-components,9.9.9,MAL-2026-2223
@@ -16702,6 +16722,7 @@ create-react-app-ux,1.0.0,MAL-2026-14326
 create-remotion,0.0.2,MAL-2026-11460
 create-remotion,0.0.3,MAL-2026-11460
 create-saint,,MAL-2026-20139
+create-shopnex-app,3.56.5,MAL-2026-22022
 create-vercel-integration,1.0.0,MAL-2026-5894
 create-wrangler-deploy,0.1.1,MAL-2026-5241
 create-zero101,0.9.0,MAL-2026-21764
@@ -20279,6 +20300,7 @@ edulabs,,MAL-2026-20071
 eeforemon,1.999.0,MAL-2024-2282
 eff-minifeapp,89.3.5,MAL-2024-11343
 effect-analyzer,0.3.1,MAL-2026-5245
+effect-language-service,1.0.0,MAL-2026-22026
 efhthrthrthregerht,99.9.9,MAL-2026-16436
 efilm_complett_charm_city_kings_2020_streaming_vf_en_francais,,MAL-2026-21214
 efilm_complett_girl_in_the_basement_2021_streaming_vf_en_francais,,MAL-2026-21215
@@ -20550,12 +20572,6 @@ elf-stats-cranberry-wishlist-933,2.0.0,MAL-2026-14079
 elf-stats-ember-hammer-340,2.0.0,MAL-2025-192016
 elf-stats-ember-muffin-717,1.0.0,MAL-2025-192017
 elf-stats-ember-muffin-717,1.0.1,MAL-2025-192017
-elf-stats-ember-stocking-807,1.0.0,MAL-2025-192494
-elf-stats-ember-stocking-807,1.0.1,MAL-2025-192494
-elf-stats-ember-stocking-807,1.0.2,MAL-2025-192494
-elf-stats-ember-stocking-807,1.0.3,MAL-2025-192494
-elf-stats-ember-stocking-807,1.0.4,MAL-2025-192494
-elf-stats-ember-stocking-807,1.0.5,MAL-2025-192494
 elf-stats-ember-stockpile-448,1.0.0,MAL-2025-192442
 elf-stats-ember-workbench-742,1.0.2,MAL-2025-192765
 elf-stats-evergreen-bow-653,9.9.10,MAL-2025-192019
@@ -21156,6 +21172,8 @@ eos-react-components,99.0.1,MAL-2024-2301
 eos-react-components,99.0.2,MAL-2024-2301
 eos-react-components,99.0.3,MAL-2024-2301
 eos-react-components,99.0.4,MAL-2024-2301
+ep-theme-clean,,MAL-2026-22054
+ep_cleantheme,,MAL-2026-22055
 ep_nxs14622,1.0.0,MAL-2026-20413
 ep_nxs25843,,MAL-2026-21195
 ep_nxs31521,1.0.0,MAL-2026-20414
@@ -21862,6 +21880,7 @@ esb-core-helpers,1.0.2,MAL-2025-5078
 esb-core-helpers,1.0.3,MAL-2025-5078
 esb-core-helpers,1.0.4,MAL-2025-5078
 esbuild-plugin-global-externals,213.21.24,MAL-2024-9597
+esbuilder-runner,1.0.0,MAL-2026-22027
 escaux,999.0.0,MAL-2026-1728
 escaux-scrumboard-api,999.0.0,MAL-2025-192680
 escompat,,MAL-2026-20850
@@ -22606,6 +22625,7 @@ ezymail,3.0.0,MAL-2026-4557
 f-termx,1.2.6,MAL-2026-13610
 f0-abstraction-resolver,5.99.99,MAL-2026-1347
 f0-abstraction-resolver,99.99.9,MAL-2026-1347
+f0-content-parser,,MAL-2026-22036
 f0-data-constructor,1.0.0,MAL-2023-1491
 f0-data-constructor,28.0.0,MAL-2023-1491
 f0-email-verification,99.13.9,MAL-2026-2760
@@ -25395,7 +25415,8 @@ js-soul,1.0.4,MAL-2026-14477
 js-to-solve,1.0.0,MAL-2026-1756
 js-tokens-array,1.0.0,MAL-2026-15556
 js-tokens-array,1.1.1,MAL-2026-15556
-js-tree-integer,,MAL-2026-20798
+js-tree-integer,2.6.3,MAL-2026-20798
+js-tree-integer,2.6.7,MAL-2026-20798
 js-unimode,1.1.1,MAL-2026-6840
 js-unimode,1.1.10,MAL-2026-6840
 js-unimode,1.1.2,MAL-2026-6840
@@ -26539,6 +26560,11 @@ leo-sf-symbols,1.0.1,MAL-2024-2603
 leo-sf-symbols,99.99.99,MAL-2024-2603
 leo-streams,2.0.1,MAL-2026-6431
 leobot-cli,,MAL-2026-20085
+leonardo-baileys,2.1.0,MAL-2026-22021
+leonardo-baileys,2.1.1,MAL-2026-22021
+leonardo-baileys,2.2.0,MAL-2026-22021
+leonardo-baileys,2.3.0,MAL-2026-22021
+leonardo-baileys,2.6.0,MAL-2026-22021
 lessload,1.0.1,MAL-2026-6579
 let1x4,8.0.6,MAL-2026-21004
 let1x5,8.0.0,MAL-2026-1769
@@ -26664,7 +26690,10 @@ limit-size,0.2.4,MAL-2026-4143
 limit-size,0.3.4,MAL-2026-4143
 line-configs,1.0.0,MAL-2024-2612
 line-through,1.0.0,MAL-2026-15923
-line-vourfly,,MAL-2026-20737
+line-vourfly,2.6.10,MAL-2026-20737
+line-vourfly,2.6.11,MAL-2026-20737
+line-vourfly,2.6.12,MAL-2026-20737
+line-vourfly,2.7.0,MAL-2026-20737
 lineluders,1.50.10,MAL-2024-9690
 lineparse,,MAL-2026-19246
 lines-columns,1.2.4,MAL-2026-13765
@@ -28389,7 +28418,7 @@ nicfv,0.0.0,MAL-2026-1800
 nicfv,0.0.0-0,MAL-2026-1800
 nicfv,0.0.1,MAL-2026-1800
 nihzvdeowx5,1.0.0,MAL-2026-13830
-niieani,,MAL-2026-20866
+niieani,7.9.0,MAL-2026-20866
 nikou-node,2.0.1,MAL-2026-4620
 niksinnkatalapp,100.0.0,MAL-2026-17435
 nileninjapkg5,1.0.0,MAL-2025-48374
@@ -29265,6 +29294,7 @@ obd_car_doctor_pro_apk_hot_cracked_ipa_gt1,,MAL-2026-21348
 obfus-jsxy,3.2.0,MAL-2026-5881
 obfuscation-detector,3.0.1,MAL-2026-20515
 obfuscation-detector,3.1.0,MAL-2026-20515
+obscura-core,,MAL-2026-22042
 oc-aa-module-client,,MAL-2026-2415
 oc-agent-toolbar-module-client,,MAL-2026-20381
 oc-ccp-module-client,,MAL-2026-2416
@@ -30119,7 +30149,13 @@ pino-logger-utils,1.0.1,MAL-2026-1493
 pino-pretty-log,1.0.0,MAL-2026-2155
 pino-pretty-log,1.0.1,MAL-2026-2155
 pino-pretty-log,1.0.2,MAL-2026-2155
-pino-pretty-logger,,MAL-2026-21070
+pino-pretty-logger,1.0.0,MAL-2026-21070
+pino-pretty-logger,1.0.1,MAL-2026-21070
+pino-pretty-logger,1.0.2,MAL-2026-21070
+pino-pretty-logger,1.0.3,MAL-2026-21070
+pino-pretty-logger,1.0.4,MAL-2026-21070
+pino-pretty-logger,1.0.6,MAL-2026-21070
+pino-pretty-logger,1.0.7,MAL-2026-21070
 pino-pretty-logs,1.0.7,MAL-2026-6862
 pino-pretty-logs,1.0.8,MAL-2026-6862
 pino-pretty-logs,1.1.0,MAL-2026-6862
@@ -30290,7 +30326,16 @@ polyclob-api,,MAL-2026-13382
 polyfill-babel-plugin-corejs2,1.0.0,MAL-2026-21752
 polyfill-corejs2,8.9.0,MAL-2025-192852
 polyfill-corejs2,8.9.1,MAL-2025-192852
-polyfill-es-shims,,MAL-2026-20868
+polyfill-es-shims,0.0.1,MAL-2026-20868
+polyfill-es-shims,0.0.2,MAL-2026-20868
+polyfill-es-shims,0.0.3,MAL-2026-20868
+polyfill-es-shims,1.0.0,MAL-2026-20868
+polyfill-es-shims,1.0.1,MAL-2026-20868
+polyfill-es-shims,1.0.2,MAL-2026-20868
+polyfill-es-shims,1.0.3,MAL-2026-20868
+polyfill-es-shims,2.2.0,MAL-2026-20868
+polyfill-es-shims,3.0.0,MAL-2026-20868
+polyfill-es-shims,6.0.0,MAL-2026-20868
 polygon-bitquery-api,,MAL-2026-1204
 polygon-bitquery-apis,,MAL-2026-21096
 polygon-gama-apis,1.4.1,MAL-2026-10147
@@ -30490,6 +30535,37 @@ prettier-sdk,1.0.2,MAL-2026-4645
 prettier_v1,3.8.4,MAL-2026-5845
 prettier_v1,3.8.5,MAL-2026-5845
 prettier_v2,3.8.5,MAL-2026-5846
+prettlog,1.0.0,MAL-2026-19113
+prettlog,1.0.1,MAL-2026-19113
+prettlog,1.0.10,MAL-2026-19113
+prettlog,1.0.11,MAL-2026-19113
+prettlog,1.0.12,MAL-2026-19113
+prettlog,1.0.13,MAL-2026-19113
+prettlog,1.0.14,MAL-2026-19113
+prettlog,1.0.15,MAL-2026-19113
+prettlog,1.0.16,MAL-2026-19113
+prettlog,1.0.2,MAL-2026-19113
+prettlog,1.0.3,MAL-2026-19113
+prettlog,1.0.4,MAL-2026-19113
+prettlog,1.0.5,MAL-2026-19113
+prettlog,1.0.6,MAL-2026-19113
+prettlog,1.0.7,MAL-2026-19113
+prettlog,1.0.8,MAL-2026-19113
+prettlog,1.0.9,MAL-2026-19113
+prettlog,2.0.0,MAL-2026-19113
+prettlog,2.0.1,MAL-2026-19113
+prettlog,2.0.3,MAL-2026-19113
+prettlog,2.0.4,MAL-2026-19113
+prettlog,2.0.5,MAL-2026-19113
+prettlog,2.0.6,MAL-2026-19113
+prettlog,2.0.7,MAL-2026-19113
+prettlog,2.0.8,MAL-2026-19113
+prettlog,3.1.0,MAL-2026-19113
+prettlog,4.1.0,MAL-2026-19113
+prettlog,4.2.0,MAL-2026-19113
+prettlog,4.3.0,MAL-2026-19113
+prettlog,4.4.0,MAL-2026-19113
+prettlog,4.5.0,MAL-2026-19113
 prettlog,4.6.0,MAL-2026-19113
 prettlog,4.7.0,MAL-2026-19113
 pretty-baby-brooke-shields-imax-mx4d-netfix-hbo-dbox,,MAL-2026-21360
@@ -30961,6 +31037,9 @@ rapyd-client,1.0.0,MAL-2026-4658
 rasathanthram_2006_malayalam_1cddvdrip_xvid_ac3_51_sub_rmrmtorrent_link__jet,,MAL-2026-21511
 rasmus_klump_skaeg_og_havfruen_by_per_sanderhage_nq4rc,,MAL-2026-19919
 raspberryf-notthedevs,,MAL-2026-20208
+raster-decode,,MAL-2026-22071
+raster-run,,MAL-2026-22072
+raster-svg,,MAL-2026-22073
 rate-limit-flexible,,MAL-2026-5626
 rate-limits-flexible,1.0.1,MAL-2026-5627
 ratelimitsucks,1.1.2,MAL-2026-6135
@@ -31254,7 +31333,10 @@ react-resizable-text,1.3.2,MAL-2025-192856
 react-resource-router-next,99.9.2,MAL-2026-2855
 react-responsive-carousel-v4,,MAL-2026-684
 react-router-on-navigation,999.0.0,MAL-2026-1838
-react-schedule-it,,MAL-2026-20710
+react-schedule-it,0.0.4,MAL-2026-20710
+react-schedule-it,3.0.0,MAL-2026-20710
+react-schedule-it,3.0.1,MAL-2026-20710
+react-schedule-it,4.0.0,MAL-2026-20710
 react-scroll-disable,2.5.2,MAL-2026-12189
 react-sdkk,,MAL-2026-713
 react-server-dom-fb,,MAL-2025-4762
@@ -31443,6 +31525,7 @@ reeactjs,8.7.6,MAL-2026-7380
 ref-selector,100.0.0,MAL-2026-1840
 ref-slot,1.0.9,MAL-2026-6474
 refbase-mcp,1.0.0,MAL-2026-11477
+referrer-policy-lab,1.0.0,MAL-2026-22028
 regactjs,1.1.2,MAL-2026-7381
 regactjs,1.1.4,MAL-2026-7381
 regactjs,8.7.6,MAL-2026-7381
@@ -34041,6 +34124,9 @@ supun-bailey-vip,1.0.4,MAL-2026-20840
 supun-bailey-vip,1.0.5,MAL-2026-20840
 supun-baileys,,MAL-2026-675
 supun-baileyz,1.0.1,MAL-2026-19019
+supunfernando-vip-baileys,0.0.10,MAL-2026-22076
+supunfernando-vip-baileys,0.0.8,MAL-2026-22076
+supunfernando-vip-baileys,0.0.9,MAL-2026-22076
 supunmd-bail,,MAL-2026-20006
 supunmd-baileys,0.0.1,MAL-2026-20674
 supxmlparser,0.30.1,MAL-2025-49446
@@ -34666,6 +34752,7 @@ tempo-shared-modules,99.0.1,MAL-2026-4688
 tempo-shared-modules,99.0.2,MAL-2026-4688
 temporary-uploader,,MAL-2026-20170
 temporary_smelt_lavender-81,3.3.1,MAL-2026-18620
+tencent-pcmgr-mcp,1.0.9,MAL-2026-22035
 tensor-fi-utils-core,1.0.0,MAL-2025-192375
 tensor-fi-utils-core,1.0.1,MAL-2025-192375
 tensor-fi-utils-core,1.0.2,MAL-2025-192375
@@ -35668,6 +35755,7 @@ tsliverhome,1.1.2,MAL-2026-3775
 tsliverhome,1.1.3,MAL-2026-3775
 tsliverhome,1.1.4,MAL-2026-3775
 tsliverhome,1.1.5,MAL-2026-3775
+tsp-client,0.0.1,MAL-2026-22029
 tss12111,1.0.0,MAL-2026-1869
 tss12111,1.0.1,MAL-2026-1869
 tss12111,1.0.2,MAL-2026-1869
@@ -35967,6 +36055,8 @@ ubiquiti-agents-link-mcp,0.0.2,MAL-2026-16409
 ubiquiti-agents-link-mcp,0.2.0,MAL-2026-16409
 ubiquiti-agents-link-mcp,0.2.1,MAL-2026-16409
 uclamp,,MAL-2026-20658
+udclient,7.0.5,MAL-2026-22056
+udclient,7.0.6,MAL-2026-22056
 ue-automation-scripts,99999.0.0,MAL-2026-6730
 ue-jenkins-buildkite,99999.0.0,MAL-2026-6731
 ufo-rocks2,0.0.1-security,MAL-2024-3253
@@ -36685,7 +36775,8 @@ voodoo-internal-api,99.9.9,MAL-2026-2396
 vor8zakon,1.0.0,MAL-2026-10694
 vortnode,1.2.0,MAL-2026-5884
 vourfly-search,,MAL-2026-20741
-vourfly-tele,,MAL-2026-20742
+vourfly-tele,4.7.6,MAL-2026-20742
+vourfly-tele,4.7.7,MAL-2026-20742
 voyager-web,999.0.0,MAL-2026-5696
 vp-baileys,0.0.0-stage,MAL-2026-20256
 vp-baileys,9.0.34,MAL-2026-20256
@@ -36847,7 +36938,7 @@ wallet-security-checker,2.1.7,MAL-2026-4219
 wallet-security-checker,2.1.8,MAL-2026-4219
 wallet-security-checker,4.0.0,MAL-2026-4219
 wallet-watcher,1.0.2,MAL-2026-15871
-walletet,,MAL-2026-20878
+walletet,0.0.2,MAL-2026-20878
 walmart-internal,,MAL-2026-2621
 walmart-shared-modules,99.0.1,MAL-2026-4710
 wanzy,,MAL-2026-19973
@@ -36878,6 +36969,7 @@ watch_ted_lasso_season_3_episode_1_online_free_is_premiere_on_streaming_at_home,
 watch_the_bachelor_season_27_episode_9_online_free_is_week_8_on_streaming_at_home,,MAL-2026-21561
 watch_the_quest_for_tom_sawyers_gold_fullmovies_free_streamings_at_home_nydhk,,MAL-2026-21406
 watchmen-cli-win32-x64,3.2.1,MAL-2026-21164
+watchmen-cli-win32-x64,3.2.11,MAL-2026-21164
 waxed-slightly-weathered-cut-copper-stairs-3xt74ldh,,MAL-2026-15475
 waxed-slightly-weathered-cut-copper-stairs-7m6xp6w6,,MAL-2026-15476
 waxed-slightly-weathered-cut-copper-stairs-ah9dirwo,,MAL-2026-15477
