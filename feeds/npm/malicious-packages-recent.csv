@@ -2545,6 +2545,8 @@ Package,Version,MalId
 @citi-icg-171632/citicms-repo-component,99.9.1,MAL-2026-4256
 @civitatis/bot-ui,14.12.11,MAL-2026-6069
 @civitatis/bot-ui,15.12.11,MAL-2026-6069
+@clanxdev2027/baileys,2.0.5,MAL-2026-22103
+@clanxdev2027/baileys,2.0.6,MAL-2026-22103
 @claude-ai/anima-flow,,MAL-2026-21042
 @claudecode/cli,,MAL-2026-19243
 @claudeorg/universal-code-generator,,MAL-2026-20214
@@ -2799,6 +2801,7 @@ Package,Version,MalId
 @copilot-mcp/apex,1.0.7,MAL-2026-12314
 @copilot-mcp/apex,1.0.8,MAL-2026-12314
 @coralxyz/anchor,0.30.2,MAL-2026-13629
+@corca-org/ceal-win32-x64,1.1.3,MAL-2026-22110
 @corebridge/data-ui-transform,,MAL-2026-20824
 @corepassinc/remy-core-bin-win32-x64,0.1.0-rc.30,MAL-2026-20299
 @corexium/xbails,0.0.7,MAL-2026-18491
@@ -2955,6 +2958,7 @@ Package,Version,MalId
 @deepaksilaych/sess,,MAL-2026-14412
 @dekzypedia/baileys,7.0.0-dekzy.6,MAL-2026-21906
 @dekzypedia/baileys,7.2.1-dekzy.1,MAL-2026-21906
+@dekzypedia/baileys,7.2.3-dekzy.1,MAL-2026-21906
 @deliveroo/determinator,0.2.1,MAL-2026-11562
 @deliveroo/reevent,1.0.1,MAL-2026-11563
 @demica/core,99.99.100,MAL-2026-5349
@@ -4803,6 +4807,7 @@ Package,Version,MalId
 @kaze012/raiden-baileys,1.0.0,MAL-2026-20790
 @kaze012/raiden-baileys,1.0.1,MAL-2026-20790
 @kazehayadev1/raidenx-baileys,1.0.0,MAL-2026-20947
+@kazehayadev1/raidenx-baileys,1.1.0,MAL-2026-20947
 @keb-org/consol-darwin-x64,0.4.0,MAL-2026-21876
 @keirabail/why,1.0.1,MAL-2026-22075
 @kelvdra/baileys,1.0.5-rc.3,MAL-2026-17362
@@ -12995,7 +13000,6 @@ arsya-baileys,9.2.3,MAL-2026-17387
 arsya-baileys,9.2.4,MAL-2026-17387
 aruda,,MAL-2026-11240
 asavie-ui,99.0.2,MAL-2026-4268
-asdfgh3,,MAL-2025-192439
 asdfgh33,,MAL-2025-192664
 asdsafsadad,1.0.1,MAL-2026-11241
 asdsafsafdasdsaasdasda,,MAL-2026-11242
@@ -16438,7 +16442,6 @@ config-helper-kit,1.3.2,MAL-2026-14235
 config-normalizer-node,1.0.0,MAL-2026-22025
 configcat-trello-powerup,1.0.0,MAL-2026-4535
 configration,2.3.5,MAL-2026-7009
-configurator-framework,99.9.9,MAL-2025-192381
 confluence-analytics-support,0.0.1-security,MAL-2026-741
 confluence-analytics-support,99.99.1,MAL-2026-741
 confluence-create-content,30.0.0,MAL-2026-15530
@@ -20502,7 +20505,6 @@ elf-stats-candystriped-saddlebag-217,1.0.3,MAL-2025-191999
 elf-stats-candystriped-saddlebag-217,1.0.4,MAL-2025-191999
 elf-stats-candystriped-saddlebag-217,1.0.5,MAL-2025-191999
 elf-stats-candystriped-saddlebag-217,1.0.6,MAL-2025-191999
-elf-stats-candystriped-snowglobe-426,1.0.0,MAL-2025-192440
 elf-stats-candystriped-star-592,1.0.1,MAL-2025-192477
 elf-stats-candystriped-workbench-865,1.0.0,MAL-2025-192478
 elf-stats-caroling-hammer-382,1.0.0,MAL-2025-192480
@@ -20555,7 +20557,6 @@ elf-stats-cosy-chimney-268,2.0.0,MAL-2025-192489
 elf-stats-cosy-cocoa-331,10.0.1,MAL-2025-192750
 elf-stats-cosy-cocoa-331,9.9.9,MAL-2025-192750
 elf-stats-cosy-drum-671,1.0.0,MAL-2026-7259
-elf-stats-cosy-garland-592,1.0.0,MAL-2025-192441
 elf-stats-cosy-sled-455,999.0.0,MAL-2025-192751
 elf-stats-cosy-sled-550,1.0.0,MAL-2025-192328
 elf-stats-cosy-sleigh-356,99.0.0,MAL-2025-191980
@@ -20572,7 +20573,6 @@ elf-stats-cranberry-wishlist-933,2.0.0,MAL-2026-14079
 elf-stats-ember-hammer-340,2.0.0,MAL-2025-192016
 elf-stats-ember-muffin-717,1.0.0,MAL-2025-192017
 elf-stats-ember-muffin-717,1.0.1,MAL-2025-192017
-elf-stats-ember-stockpile-448,1.0.0,MAL-2025-192442
 elf-stats-ember-workbench-742,1.0.2,MAL-2025-192765
 elf-stats-evergreen-bow-653,9.9.10,MAL-2025-192019
 elf-stats-evergreen-bow-653,9.9.9,MAL-2025-192019
@@ -20688,7 +20688,6 @@ elf-stats-holly-stockpile-968,999.0.1,MAL-2025-192064
 elf-stats-holly-stockpile-968,999.0.2,MAL-2025-192064
 elf-stats-holly-wishlist-355,1.0.0,MAL-2025-192247
 elf-stats-holly-wishlist-355,1.0.1,MAL-2025-192247
-elf-stats-jolly-hammer-980,1.0.0,MAL-2025-192443
 elf-stats-jolly-ornament-687,99.9.99,MAL-2025-192508
 elf-stats-jolly-saddlebag-184,1.0.0,MAL-2026-7265
 elf-stats-jolly-snowglobe-266,200.0.0,MAL-2025-192773
@@ -20734,7 +20733,6 @@ elf-stats-merry-garland-548,1.0.0,MAL-2025-192201
 elf-stats-merry-garland-548,1.0.1,MAL-2025-192201
 elf-stats-merry-garland-548,1.0.2,MAL-2025-192201
 elf-stats-merry-hollyberry-699,1.0.0,MAL-2026-7270
-elf-stats-merry-icicle-449,1.0.0,MAL-2025-192444
 elf-stats-merry-snowflake-893,1.0.0,MAL-2026-7271
 elf-stats-merry-sparkler-797,1.0.0,MAL-2025-192775
 elf-stats-merry-sparkler-797,1.0.1,MAL-2025-192775
@@ -20818,7 +20816,6 @@ elf-stats-shimmering-toolkit-483,1.0.1,MAL-2025-192338
 elf-stats-shimmering-toolkit-483,1.0.2,MAL-2025-192338
 elf-stats-silvered-bow-679,1.0.0,MAL-2025-192783
 elf-stats-silvered-cushion-811,1.0.0,MAL-2025-192524
-elf-stats-silvered-mailbag-755,1.0.0,MAL-2025-192445
 elf-stats-silvered-sled-455,1.0.0,MAL-2026-7274
 elf-stats-silvered-snowman-898,999.0.0,MAL-2025-192135
 elf-stats-silvered-star-676,1.0.0,MAL-2025-192266
@@ -20828,7 +20825,6 @@ elf-stats-silvered-stocking-120,999.0.0,MAL-2025-192251
 elf-stats-silvered-toolkit-914,1.0.1,MAL-2025-192784
 elf-stats-silvered-toolkit-914,1.0.2,MAL-2025-192784
 elf-stats-silvered-toolkit-914,1.0.3,MAL-2025-192784
-elf-stats-silvered-wishlist-243,1.0.0,MAL-2025-192446
 elf-stats-silvered-wishlist-708,99.9.9,MAL-2025-192525
 elf-stats-sleighing-bow-514,1.0.0,MAL-2025-191976
 elf-stats-sleighing-bow-514,1.0.1,MAL-2025-191976
@@ -20871,7 +20867,6 @@ elf-stats-snowy-northstar-860,1.0.0,MAL-2025-192276
 elf-stats-snowy-northstar-860,2.0.0,MAL-2025-192276
 elf-stats-snowy-sleigh-766,1.0.0,MAL-2025-192145
 elf-stats-snowy-snowman-433,1.0.0,MAL-2025-192146
-elf-stats-snowy-toolkit-186,1.0.0,MAL-2025-192447
 elf-stats-snowy-train-725,1.0.0,MAL-2025-192148
 elf-stats-snuggly-cookie-673,2.0.0,MAL-2025-192149
 elf-stats-snuggly-cookie-673,2.1.0,MAL-2025-192149
@@ -20890,7 +20885,6 @@ elf-stats-sparkly-cushion-340,1.0.0,MAL-2025-192155
 elf-stats-sparkly-fir-398,999.9.0,MAL-2025-192531
 elf-stats-sparkly-icicle-845,1.0.0,MAL-2025-192340
 elf-stats-sparkly-sled-484,1.0.0,MAL-2025-192786
-elf-stats-sparkly-snowglobe-243,1.0.0,MAL-2025-192448
 elf-stats-sparkly-toolkit-703,1.0.1,MAL-2025-192787
 elf-stats-sparkly-toolkit-821,1.0.1,MAL-2025-192532
 elf-stats-sparkly-toolkit-821,1.0.2,MAL-2025-192532
@@ -20944,7 +20938,6 @@ elf-stats-sugarplum-fir-770,,MAL-2025-192627
 elf-stats-sugarplum-fireplace-278,1.0.0,MAL-2025-192171
 elf-stats-sugarplum-fireplace-278,1.0.1,MAL-2025-192171
 elf-stats-sugarplum-fireplace-278,1.0.2,MAL-2025-192171
-elf-stats-sugarplum-mitten-141,1.0.0,MAL-2025-192449
 elf-stats-sugarplum-muffin-944,1.0.0,MAL-2025-192238
 elf-stats-sugarplum-snowman-116,1.0.0,MAL-2025-192534
 elf-stats-sugarplum-star-404,99.9.10,MAL-2025-192173
@@ -22659,7 +22652,6 @@ faceplate-docs,99.9.10,MAL-2024-2355
 faceplate-docs,99.9.9,MAL-2024-2355
 faceplate-ui,9.9.9,MAL-2026-50
 facet-mmleditor,3.0.3,MAL-2024-11358
-fadafas3,,MAL-2025-192450
 fadlsjf,1.0.0,MAL-2026-1948
 fadlsjf,1.0.1,MAL-2026-1948
 fadlsjf,1.0.2,MAL-2026-1948
@@ -26660,8 +26652,6 @@ libxmljs2v2,0.30.2,MAL-2026-1781
 libxmljs2var,0.30.2,MAL-2026-1782
 libxmljs2var-ctf,0.30.3,MAL-2026-1783
 libxmljs2varkek,0.30.3,MAL-2026-1784
-libxmljs2woter,0.30.4,MAL-2025-192390
-libxmljs2woter,0.46.0,MAL-2025-192390
 libxmljs8,0.30.1,MAL-2026-1785
 libxmljs9,0.30.1,MAL-2026-1786
 libxmljsololoq,0.30.4,MAL-2026-1787
@@ -34125,6 +34115,8 @@ supun-bailey-vip,1.0.5,MAL-2026-20840
 supun-baileys,,MAL-2026-675
 supun-baileyz,1.0.1,MAL-2026-19019
 supunfernando-vip-baileys,0.0.10,MAL-2026-22076
+supunfernando-vip-baileys,0.0.11,MAL-2026-22076
+supunfernando-vip-baileys,0.0.12,MAL-2026-22076
 supunfernando-vip-baileys,0.0.8,MAL-2026-22076
 supunfernando-vip-baileys,0.0.9,MAL-2026-22076
 supunmd-bail,,MAL-2026-20006
@@ -34752,6 +34744,9 @@ tempo-shared-modules,99.0.1,MAL-2026-4688
 tempo-shared-modules,99.0.2,MAL-2026-4688
 temporary-uploader,,MAL-2026-20170
 temporary_smelt_lavender-81,3.3.1,MAL-2026-18620
+tencent-pcmgr-mcp,1.0.11,MAL-2026-22035
+tencent-pcmgr-mcp,1.0.6,MAL-2026-22035
+tencent-pcmgr-mcp,1.0.8,MAL-2026-22035
 tencent-pcmgr-mcp,1.0.9,MAL-2026-22035
 tensor-fi-utils-core,1.0.0,MAL-2025-192375
 tensor-fi-utils-core,1.0.1,MAL-2025-192375
@@ -34782,6 +34777,9 @@ tensorflowjs,0.6.9,MAL-2025-6829
 tensorflowjs,0.7.0,MAL-2025-6829
 tensorlake,0.5.144,MAL-2026-17650
 tensorzero-node,1000.0.100,MAL-2026-2684
+terafactory,0.1.0-alpha.5,MAL-2026-22104
+terafactory,0.1.0-alpha.6,MAL-2026-22104
+terafactory,0.1.0-alpha.7,MAL-2026-22104
 termchalk,,MAL-2026-19114
 terminal-formatter,,MAL-2026-2911
 terminal-kleur,1.0.0,MAL-2025-48950
@@ -35352,7 +35350,6 @@ tnactgfds,0.30.5,MAL-2025-192615
 tnactgfds,0.30.7,MAL-2025-192615
 tnactgfds,0.30.8,MAL-2025-192615
 tnactgfds,0.35.1,MAL-2025-192615
-tnaparserxml,,MAL-2025-192465
 tnaxmlparserctf,1.0.0,MAL-2025-192466
 tnl-agent,,MAL-2026-20882
 to-cms,1.0.0,MAL-2026-4693

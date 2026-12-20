@@ -3699,6 +3699,8 @@ Package,Version,MalId
 @civitatis/bot-ui,14.12.11,MAL-2026-6069
 @civitatis/bot-ui,15.12.11,MAL-2026-6069
 @clalit/fetlife-assets,,MAL-2022-171
+@clanxdev2027/baileys,2.0.5,MAL-2026-22103
+@clanxdev2027/baileys,2.0.6,MAL-2026-22103
 @claude-ai/anima-flow,,MAL-2026-21042
 @claudecode/cli,,MAL-2026-19243
 @claudeorg/universal-code-generator,,MAL-2026-20214
@@ -4033,6 +4035,7 @@ Package,Version,MalId
 @copilot-web-widgets/common-core-sdk,1.9.0,MAL-2024-9212
 @copilot-web-widgets/common-core-sdk,2.100.0,MAL-2024-9212
 @coralxyz/anchor,0.30.2,MAL-2026-13629
+@corca-org/ceal-win32-x64,1.1.3,MAL-2026-22110
 @core-pas/cyb-core,,MAL-2025-7136
 @core-plp/lib-core-utils,,MAL-2022-183
 @corebridge/data-ui-transform,,MAL-2026-20824
@@ -5096,6 +5099,7 @@ Package,Version,MalId
 @defectdojo/fetlife-assets,,MAL-2022-197
 @dekzypedia/baileys,7.0.0-dekzy.6,MAL-2026-21906
 @dekzypedia/baileys,7.2.1-dekzy.1,MAL-2026-21906
+@dekzypedia/baileys,7.2.3-dekzy.1,MAL-2026-21906
 @deliveroo/determinator,0.2.1,MAL-2026-11562
 @deliveroo/reevent,1.0.1,MAL-2026-11563
 @demica/core,99.99.100,MAL-2026-5349
@@ -9195,6 +9199,7 @@ Package,Version,MalId
 @kaze012/raiden-baileys,1.0.0,MAL-2026-20790
 @kaze012/raiden-baileys,1.0.1,MAL-2026-20790
 @kazehayadev1/raidenx-baileys,1.0.0,MAL-2026-20947
+@kazehayadev1/raidenx-baileys,1.1.0,MAL-2026-20947
 @keb-org/consol-darwin-x64,0.4.0,MAL-2026-21876
 @keirabail/why,1.0.1,MAL-2026-22075
 @kellyman17/kellymanteasproject,,MAL-2025-97559
@@ -212097,6 +212102,8 @@ supun-bailey-vip,1.0.5,MAL-2026-20840
 supun-baileys,,MAL-2026-675
 supun-baileyz,1.0.1,MAL-2026-19019
 supunfernando-vip-baileys,0.0.10,MAL-2026-22076
+supunfernando-vip-baileys,0.0.11,MAL-2026-22076
+supunfernando-vip-baileys,0.0.12,MAL-2026-22076
 supunfernando-vip-baileys,0.0.8,MAL-2026-22076
 supunfernando-vip-baileys,0.0.9,MAL-2026-22076
 supunmd-bail,,MAL-2026-20006
@@ -219840,6 +219847,9 @@ tenacious-fetch,2.3.3,MAL-2025-191023
 tenant.web,1.0.1,MAL-2024-3097
 tenantadm,,MAL-2025-48586
 tencent-js-sdk,,MAL-2022-6456
+tencent-pcmgr-mcp,1.0.11,MAL-2026-22035
+tencent-pcmgr-mcp,1.0.6,MAL-2026-22035
+tencent-pcmgr-mcp,1.0.8,MAL-2026-22035
 tencent-pcmgr-mcp,1.0.9,MAL-2026-22035
 tencentcloud-cos-sdk-react-native,,MAL-2025-34706
 tendable,99.0.0,MAL-2024-3098
@@ -219972,6 +219982,9 @@ ter-sohyun-srasasav,,MAL-2025-179022
 ter-sohyun-srasasdsav,,MAL-2025-179023
 ter-sohyun-srasav,,MAL-2025-179024
 ter-sohyun-srassav,,MAL-2025-179025
+terafactory,0.1.0-alpha.5,MAL-2026-22104
+terafactory,0.1.0-alpha.6,MAL-2026-22104
+terafactory,0.1.0-alpha.7,MAL-2026-22104
 terakhir558,,MAL-2025-181169
 terapeak-subman-new,,MAL-2025-34719
 terereyes,,MAL-2025-34720
