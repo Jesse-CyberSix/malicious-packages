@@ -19345,6 +19345,8 @@ Package,Version,MalId
 @testsecuiitytestme/cache-helper,1.0.7,MAL-2026-18358
 @texashealth/fetlife-assets,,MAL-2022-635
 @tezign/html-webpack-plugin,,MAL-2025-190916
+@tfnb666/taffy-ver,1.0.39,MAL-2026-22353
+@tfnb666/taffy-ver,1.0.55,MAL-2026-22353
 @than-xs/libsignal-node,,MAL-2026-2848
 @than1st/baileys,2.0.5,MAL-2026-2849
 @than1st/baileys,2.0.6,MAL-2026-2849
@@ -26796,6 +26798,7 @@ Package,Version,MalId
 @zervonex/baileys,4.0.8,MAL-2026-20362
 @zervonex/baileys,4.0.9,MAL-2026-20362
 @zervonex/baileys,4.0.9-patch.1,MAL-2026-20362
+@zervonexdev/baileys,6.0.4,MAL-2026-22352
 @zervonexx/baileys,6.0.2,MAL-2026-22114
 @zervonexx/baileys,6.0.3,MAL-2026-22114
 @zetagoaurum-socket/wasocket,2.1.0,MAL-2026-18927
@@ -42618,6 +42621,9 @@ awake_snail_z3n,,MAL-2025-112756
 awake_swallow_requirement,,MAL-2025-93324
 awake_tahr_z3n,,MAL-2025-93325
 awake_tiger_z3n,,MAL-2025-55275
+awan-baileys,1.0.0,MAL-2026-22356
+awan-baileys,1.0.2,MAL-2026-22356
+awan-baileys,1.0.3,MAL-2026-22356
 aware-aqua-louse,,MAL-2025-66902
 aware-coffee-sparrow,,MAL-2025-66903
 aware-coral-swift,,MAL-2025-66904
@@ -168159,6 +168165,7 @@ oh-langfuse,0.1.52,MAL-2026-4625
 oh-langfuse,0.1.53,MAL-2026-4625
 oh-langfuse,0.1.56,MAL-2026-4625
 oh-my-ashclaw,4.11.2,MAL-2026-5751
+oh-my-gigabytes-win32-x64,0.4.1,MAL-2026-22357
 oh-my-got,,MAL-2022-5036
 oh-no,,MAL-2025-28170
 oh-skillhub,,MAL-2026-20854
