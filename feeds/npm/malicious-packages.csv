@@ -15906,6 +15906,8 @@ Package,Version,MalId
 @rixxcodex/baileys,9.0.0,MAL-2026-16483
 @rixxcodex/baileys,9.0.1,MAL-2026-16483
 @rixxcodex/baileys,9.0.3,MAL-2026-16483
+@rixxcodexyz/baileys,7.3.1,MAL-2026-22377
+@rixxcodexyz/baileys,7.3.2,MAL-2026-22377
 @riyanofficial/baileys,10.0.0,MAL-2026-18885
 @riyanofficial/baileys,3.0.0,MAL-2026-18885
 @riyanofficial/baileys,3.0.1,MAL-2026-18885
@@ -16001,6 +16003,7 @@ Package,Version,MalId
 @rsi-core-services/rsi-authorization-client,,MAL-2023-1544
 @rstackjs/cli-win32-ia32-msvc,0.10.0,MAL-2026-21166
 @ruaxbonz/tooltreovip,1.0.1,MAL-2026-20412
+@rudyrustam/cobalt,6.0.1,MAL-2026-22376
 @rupahealth/design,9.9.9,MAL-2025-5801
 @rustore-web/config,2.1.4,MAL-2023-1104
 @ruthless-imperium/baileys,0.0.0-stage,MAL-2026-19150
@@ -17507,6 +17510,7 @@ Package,Version,MalId
 @shr3k/tdspt-helper-ng,1.2.3,MAL-2025-191540
 @shurainc/baileys,3.0.2,MAL-2026-18899
 @shurainc/baileys,3.0.3,MAL-2026-18899
+@shvmkj/shipsy-child-canary,1.0.2,MAL-2026-22378
 @shwetkhushi/field-group,2.0.0,MAL-2024-9471
 @shwfed/nuxt,0.12.0,MAL-2026-4444
 @shwfed/nuxt,0.13.0,MAL-2026-4444
@@ -20338,6 +20342,7 @@ Package,Version,MalId
 @usaa-grp-inf-presentation/usaa-tw-base,1.2.4,MAL-2024-9480
 @usaa-grp-payments-web-experience/bk-acknowledge-module,2.9.11,MAL-2025-6671
 @usaa-grp-payments-web-experience/bk-acknowledge-module,2.9.9,MAL-2025-6671
+@usaa-grp-payments-web-experience/bk-aem-tools,9.9.10,MAL-2026-22379
 @usaa-grp-personal-profile/personal-profile-common,999.0.0,MAL-2026-14370
 @usabilityhub/fetlife-assets,,MAL-2022-699
 @usealloy/api-contract,99.0.0,MAL-2026-2969
@@ -91253,6 +91258,7 @@ fantastic_wolf_z3n,,MAL-2025-113906
 fantasy-android-react-native,,MAL-2022-2965
 fantasy-react-native,,MAL-2022-2966
 fanza-baileys,7.3.2,MAL-2026-22362
+fanza-baileys,7.3.3,MAL-2026-22362
 fapshi,1.1.4,MAL-2026-19077
 far-aquamarine-parakeet,,MAL-2025-68247
 far-cyan-mite,,MAL-2025-68248
@@ -141741,6 +141747,7 @@ magnificent_wolverine_z3n,,MAL-2025-95352
 magnificent_woodpecker_z3n,,MAL-2025-95353
 magpie-monitor,,MAL-2025-2685
 magpie-privacy-cn,0.2.2,MAL-2026-22122
+magpie-privacy-jp,0.1.0,MAL-2026-22381
 magpie_rose-91-tisubasah,,MAL-2025-98091
 magsdk-core,,MAL-2025-25780
 magshimim,,MAL-2025-25781
@@ -212953,6 +212960,8 @@ supun-bailey-vip,1.0.5,MAL-2026-20840
 supun-baileys,,MAL-2026-675
 supun-baileyz,1.0.1,MAL-2026-19019
 supunfernando-bail,0.0.27,MAL-2026-22364
+supunfernando-bail,0.0.28,MAL-2026-22364
+supunfernando-bail,0.0.30,MAL-2026-22364
 supunfernando-baileys,0.0.16,MAL-2026-22227
 supunfernando-baileys,0.0.17,MAL-2026-22227
 supunfernando-baileys,0.0.18,MAL-2026-22227
@@ -237524,6 +237533,7 @@ vega-morphcharts-test-es6,10.0.1,MAL-2025-47740
 vega-nebula-gacrux-sqlite,,MAL-2025-149095
 vega-panspermia-jwt-gemini,,MAL-2025-190134
 vega-pino-async-xenon,,MAL-2025-149096
+vega-player-demos,4.7.13,MAL-2026-22365
 vega-redis-yonder-iota,,MAL-2025-149097
 vega-semantic-release-vuepress-venus,,MAL-2025-149098
 vega-supervisor-exec-taurus,,MAL-2025-149099
