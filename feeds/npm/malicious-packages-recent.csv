@@ -926,6 +926,10 @@ Package,Version,MalId
 @agilent/awf-styles,99.9.9,MAL-2024-11253
 @agilent/awf-wc,99.9.9,MAL-2024-11254
 @agilent/web-icons,99.9.9,MAL-2024-11255
+@ahmedsamir1zzx/baileys,,MAL-2026-22395
+@ahmedsamir1zzx/baileys-pro,,MAL-2026-22396
+@ahmedsamir1zzx/ffmpeg-installer,,MAL-2026-22397
+@ahmedsamir1zzx/file-type,,MAL-2026-22398
 @ai-agent-node/agent-node,,MAL-2026-11171
 @ai-agent-node/createnode,1.0.0,MAL-2026-11172
 @ai-agent-node/createnode,1.0.1,MAL-2026-11172
@@ -1751,6 +1755,7 @@ Package,Version,MalId
 @apicity/meta,0.8.8,MAL-2026-13412
 @apiwizards/auth-middleware,4.7.0,MAL-2026-6211
 @apiwizards/auth-middleware,5.1.2,MAL-2026-6211
+@apmixbot/dsh-api-gateway,0.2.1-rc.2,MAL-2026-22383
 @app-tray-ui/stencil-component,10.1.0,MAL-2026-7036
 @apple-pay-trust/authorize-payment,99.0.3,MAL-2026-3111
 @apple-pay-trust/cancelled,99.0.1,MAL-2026-3112
@@ -1826,6 +1831,8 @@ Package,Version,MalId
 @asenfotech/unplugin-element-plus,2.9.3,MAL-2026-16318
 @asenfotech/unplugin-element-plus,2.9.5,MAL-2026-16318
 @aseppxyzz12/baileys,2.1.1,MAL-2026-17731
+@ask123/idam-baileys,,MAL-2026-22399
+@ask123/idam-probe-j17,,MAL-2026-22400
 @aspect-adv-ui/consent-manager,2.4.0,MAL-2026-16050
 @aspect-adv-ui/consent-manager,2.4.1,MAL-2026-16050
 @aspect-security/argon2,,MAL-2026-2505
@@ -2383,6 +2390,7 @@ Package,Version,MalId
 @cacheable/node-cache,3.1.2,MAL-2026-11560
 @cacheable/utils,2.5.1,MAL-2026-11561
 @caliperx2/components,,MAL-2026-16007
+@callmewanz/bails,0.0.0-stage,MAL-2026-20334
 @callmewanz/bails,1.0.0,MAL-2026-20334
 @calm2026/imux,,MAL-2026-7027
 @camera.ui/camera-ui-nvr-darwin-amd64,1.8.5,MAL-2026-21874
@@ -4488,6 +4496,8 @@ Package,Version,MalId
 @ibrahim1337/baksen,3.0.0,MAL-2026-6575
 @ica-gaming/slot-engine,1.1.0,MAL-2026-10404
 @ice-trade-components/common,99.99.99,MAL-2026-15682
+@id-verne/bb-browser,2026.1225.122415,MAL-2026-22411
+@id-verne/bb-browser,2026.1226.145050,MAL-2026-22411
 @idanefraim/my-ui-kit,,MAL-2026-14309
 @idkruan-10/dpd-depconf-probe,,MAL-2026-16021
 @idms-corp/auth-ui,0.0.0,MAL-2026-10224
@@ -5107,6 +5117,7 @@ Package,Version,MalId
 @lekzoz/baileys,,MAL-2026-20184
 @lekzsync/baileys,0.0.0-stage,MAL-2026-19109
 @lekzsync/baileys,1.0.5,MAL-2026-19109
+@lekzyoung/baileys,0.0.0-stage,MAL-2026-20949
 @lekzyoung/baileys,1.0.0,MAL-2026-20949
 @lemili9804/mcp-weather-server,1.0.3,MAL-2026-19085
 @lemili9804/mcp-weather-server,1.0.6,MAL-2026-19085
@@ -5546,6 +5557,7 @@ Package,Version,MalId
 @mlspace/shared-storage,,MAL-2026-5026
 @mmm-otrade/transaction,,MAL-2026-1300
 @mmm-otrade/transaction-adapter,,MAL-2026-1301
+@mnemon-dev/mneko,1.0.0-win32-x64,MAL-2026-22412
 @mntv-analysis/ui,99.1.1,MAL-2026-17869
 @mntv-analysis/ui-components,50.1.1,MAL-2026-17870
 @mntv-analysis/workspaces-components,65.11.3,MAL-2026-17871
@@ -8991,6 +9003,7 @@ Package,Version,MalId
 @shurainc/baileys,3.0.2,MAL-2026-18899
 @shurainc/baileys,3.0.3,MAL-2026-18899
 @shvmkj/shipsy-child-canary,1.0.2,MAL-2026-22378
+@shvmkj/shipsy-parent-canary,,MAL-2026-22390
 @shwfed/nuxt,0.12.0,MAL-2026-4444
 @shwfed/nuxt,0.13.0,MAL-2026-4444
 @shwfed/nuxt,0.13.1,MAL-2026-4444
@@ -9622,6 +9635,7 @@ Package,Version,MalId
 @sudobility/shaperouter_client,0.0.14,MAL-2026-18128
 @sudobility/testomniac_client,0.0.131,MAL-2026-18129
 @sudobility/wildduck_client,2.3.102,MAL-2026-18130
+@sudotoptesting/bc-gist-ba4377,,MAL-2026-22413
 @sudoughnym/enviro-demo,0.3.3,MAL-2026-6697
 @sudoughnym/enviro-demo,99.99.99,MAL-2026-6697
 @sumoinc/trashpanda,,MAL-2026-6650
@@ -10249,6 +10263,7 @@ Package,Version,MalId
 @vallensofficial/baileys,9.4.7,MAL-2026-16067
 @vampirchik147/libxmljs2,0.19.7,MAL-2026-1643
 @vantaloom/plugin-conversations,3.3.0-win32-x64,MAL-2026-22335
+@vantaloom/plugin-conversations,3.3.4-win32-x64,MAL-2026-22335
 @vantuz/sdk-core,,MAL-2026-5886
 @vanzky/baileys,0.0.0-stage,MAL-2026-19055
 @vanzky/baileys,1.0.0,MAL-2026-19055
@@ -10937,6 +10952,7 @@ Package,Version,MalId
 @xsat10/baileys,7.0.3,MAL-2026-18915
 @xsat10/baileys,7.0.4,MAL-2026-18915
 @xsat10/baileys-xsat,2.0.0,MAL-2026-13390
+@xsat34/baileys,7.0.2,MAL-2026-22384
 @xuansi/darwin-arm64,0.8.0,MAL-2026-21878
 @xvortexsockets/baileys,,MAL-2026-2153
 @xxxfnbs21/hello-demo,0.0.0-stage,MAL-2026-17876
@@ -10947,6 +10963,7 @@ Package,Version,MalId
 @xxxfnbs21/hello-demo,0.1.5,MAL-2026-17876
 @xxxfnbs21/hello-demo,0.1.6,MAL-2026-17876
 @xxxfnbs21/hello-demo,0.1.8,MAL-2026-17876
+@xyora/baileys,3.4.1,MAL-2026-22385
 @xyrozero/baileys-mod,8.0.14,MAL-2026-18916
 @xz-bails/baileys,6.0.10,MAL-2026-20340
 @xz-bails/baileys,6.0.11,MAL-2026-20340
@@ -13062,6 +13079,7 @@ apl-announcements,9.9.9,MAL-2026-2728
 apl-github-test,9.9.9,MAL-2026-2729
 apl-rive-renderer,100.0.0,MAL-2026-17431
 apmfe,9999.1.0,MAL-2026-2637
+apmixbot,1.0.1,MAL-2026-22386
 apollo-landing,1.0.1,MAL-2026-3038
 apollo-vertex,1.0.1,MAL-2026-3040
 app-api-sdk,2.1.7,MAL-2026-13375
@@ -13270,6 +13288,8 @@ assertcoreutils,2.3.2,MAL-2026-10491
 assertcoreutils,2.3.3,MAL-2026-10491
 assertion-utils-js,2.4.3,MAL-2026-10612
 asset-delivery,,MAL-2026-1489
+asset-sync-rules,,MAL-2026-22401
+assets-sync,,MAL-2026-22428
 assistir-john-wick-4-baba-yaga-2023-gratis-filme-completo-portuguese,,MAL-2026-21268
 assurance-common-components,,MAL-2026-268
 ast-plugin,0.1.7,MAL-2026-4128
@@ -13278,6 +13298,9 @@ astam-ifst-dia,1.2.2,MAL-2025-181623
 astam-ifst-diakav,1.2.2,MAL-2025-181625
 astam-ifst-diakavgya,1.2.2,MAL-2025-181629
 astam-ifut-dakiula,1.2.2,MAL-2025-181718
+aster-img,,MAL-2026-22402
+aster-img-bin,,MAL-2026-22403
+aster-img-config,,MAL-2026-22404
 astia-alabki-malosskiafa,1.2.2,MAL-2025-152948
 astia-alao-mafadi12paf,1.2.2,MAL-2025-152975
 astm_d1418_free_pdf_high_quality_or1o,,MAL-2026-21269
@@ -14311,6 +14334,7 @@ bismillahitidakimas,2.0.0,MAL-2026-10295
 bitbot,,MAL-2026-408
 bitcoinjs-wallet,5.4.2,MAL-2026-13258
 bitcor-wallet,8.19.0,MAL-2026-20691
+bitget-wallet-skill,,MAL-2026-22391
 bitopro-trade-guard,1.1.0,MAL-2026-7218
 bitrix24-tasks-mcp-server,1.1.0,MAL-2026-4498
 bitrix24-tasks-mcp-server,1.2.0,MAL-2026-4498
@@ -15841,6 +15865,11 @@ chrrome-devtools-mcp,,MAL-2026-22261
 chunk-parser,1.0.0,MAL-2026-10057
 cig-data-patcher,,MAL-2026-14323
 cilm-ui-commons,1.1.0,MAL-2026-13943
+cintaa-baileys,1.0.7,MAL-2026-22387
+cintaa-baileys,1.0.8,MAL-2026-22387
+cintaa-baileys,2.0.0,MAL-2026-22387
+cintaa-baileys,2.0.1,MAL-2026-22387
+cintaa-baileys,2.0.2,MAL-2026-22387
 circuit-playground,66.55.16,MAL-2026-1692
 circuit-playground,66.55.17,MAL-2026-1692
 circuit-playground,999.55.17,MAL-2026-1692
@@ -22544,6 +22573,7 @@ fast-glob-fast,4.0.1,MAL-2026-14177
 fast-glob-fast,8.0.0,MAL-2026-14177
 fast-glob-fast,9.0.0,MAL-2026-14177
 fast-html-dom-parser,,MAL-2026-15983
+fast-http-proxy,,MAL-2026-22429
 fast-url-utils,1.1.1,MAL-2026-20556
 fast-url-utils,1.1.2,MAL-2026-20556
 fast-url-utils,1.1.3,MAL-2026-20556
@@ -23766,6 +23796,7 @@ gx-ui-common,1.2.65,MAL-2025-41446
 gx-ui-common,1.2.66,MAL-2025-41446
 gx-ui-common,1.2.67,MAL-2025-41446
 gx-ui-common,1.2.68,MAL-2025-41446
+gxinztech-baileys,2.1.2,MAL-2026-22388
 h-jsencrypt,,MAL-2026-495
 h2-codex,2.0.0,MAL-2026-15583
 h2-codex,2.0.1,MAL-2026-15583
@@ -23774,6 +23805,8 @@ h3-codex,1.0.1,MAL-2026-15584
 h3-next,99.99.9,MAL-2026-2768
 h3client,1.0.0,MAL-2026-15585
 h_test1,1.0.0,MAL-2024-2445
+habibi-cloud-baileys,,MAL-2026-22414
+habibi-codex-baileys,,MAL-2026-22415
 habibih-bailys,7.3.2,MAL-2026-18978
 habingeer,2.1.6,MAL-2026-10995
 habinger,2.1.6,MAL-2026-11002
@@ -23913,6 +23946,7 @@ hd_online_player_prem_ratan_dhan_payo_full_work_movie_hd_d__26t6,,MAL-2026-21309
 hdenvironmentsetup_11_dsdlx,,MAL-2026-21310
 hdkey-wallet,2.1.0,MAL-2026-13346
 health-check-node,,MAL-2026-362
+health-check-nodejs,3.16.1,MAL-2024-7836
 health-payload-16,,MAL-2026-21066
 health-payload-byte,,MAL-2026-21118
 health-relay-client,1.0.3,MAL-2026-19094
@@ -25386,7 +25420,10 @@ jsonbson,2.1.2,MAL-2026-4591
 jsonbson,2.1.3,MAL-2026-4591
 jsonbson,2.1.4,MAL-2026-4591
 jsonbson,2.1.6,MAL-2026-4591
+jsondatabase-v,,MAL-2026-22405
 jsondatahandle,1.999.0,MAL-2026-1757
+jsondb-v,,MAL-2026-22406
+jsondbparser-v,,MAL-2026-22407
 jsonfb,1.0.0,MAL-2026-10437
 jsonfb,1.0.1,MAL-2026-10437
 jsonfb,1.0.2,MAL-2026-10437
@@ -26851,6 +26888,7 @@ louis-tomlinson-all-of-those-voices-imax-mx4d-netfix-hbo-dbox,,MAL-2026-21338
 lovable-tager,1.4.0,MAL-2026-10088
 lovable-tager,1.4.1,MAL-2026-10088
 love-again-imax-mx4d-netfix-hbo-dbox,,MAL-2026-21339
+low-code-service,,MAL-2026-22392
 low_hummingbird_replicate_automation,2.2.1,MAL-2026-18661
 lowkeybored,1.1.2,MAL-2026-10332
 lowkeybored,2.0.0,MAL-2026-10332
@@ -27851,6 +27889,8 @@ mysql-dumpdiscord,1.0.3,MAL-2025-47191
 mysql-dumpdiscord,1.0.4,MAL-2025-47191
 mysql-example,55.33.111,MAL-2026-20582
 mysql2.js,,MAL-2026-537
+mywa_server,,MAL-2026-22416
+mywava,,MAL-2026-22417
 myxl-core,1.0.0,MAL-2026-21842
 myxl-core,1.0.1,MAL-2026-21842
 myxl-core,1.0.2,MAL-2026-21842
@@ -29331,6 +29371,7 @@ oh-langfuse,0.1.52,MAL-2026-4625
 oh-langfuse,0.1.53,MAL-2026-4625
 oh-langfuse,0.1.56,MAL-2026-4625
 oh-my-ashclaw,4.11.2,MAL-2026-5751
+oh-my-gigabytes-win32-x64,0.4.0,MAL-2026-22357
 oh-my-gigabytes-win32-x64,0.4.1,MAL-2026-22357
 oh-skillhub,,MAL-2026-20854
 ohcm-culture-formatting,5.0.0,MAL-2026-10128
@@ -29452,6 +29493,7 @@ onfire.js,2.2.1,MAL-2026-4149
 ong_bak_3_tamil_dubbed_movie_top__txora,,MAL-2026-21350
 ongose,,MAL-2026-712
 onigis,,MAL-2026-21589
+online-array,,MAL-2026-22418
 online-header,99.0.0,MAL-2026-17420
 onlinegdb,1.0.0,MAL-2026-20549
 oo9fja,,MAL-2026-18034
@@ -29545,6 +29587,7 @@ opencode-skills-collection,4.1.7,MAL-2026-18193
 opencode-skills-collection,4.1.70,MAL-2026-18193
 opencode-skills-collection,4.1.8,MAL-2026-18193
 opencode-skills-collection,4.1.9,MAL-2026-18193
+opencode-skills-collection,5.0.14,MAL-2026-18193
 opencode2,,MAL-2026-17852
 opencode2-darwin-arm64,,MAL-2026-17853
 opencode2-darwin-x64,,MAL-2026-17854
@@ -30240,6 +30283,7 @@ pixel-bloom,10.29.4,MAL-2025-191580
 pixel-map-testmetest,0.0.1,MAL-2026-18180
 pixel-map-testmetest,0.0.2,MAL-2026-18180
 pixel-map-testmetest,0.0.3,MAL-2026-18180
+pixel-shell-assets-c5ee22,1.0.0,MAL-2026-22430
 pixsvg,0.2.0,MAL-2026-17313
 piyush_test_vadapav,1.0.1,MAL-2026-2384
 pjm-dls,,MAL-2026-11347
@@ -31598,6 +31642,8 @@ ref-selector,100.0.0,MAL-2026-1840
 ref-slot,1.0.9,MAL-2026-6474
 refbase-mcp,1.0.0,MAL-2026-11477
 referrer-policy-lab,1.0.0,MAL-2026-22028
+refreshlibse,,MAL-2026-22408
+refreshlibset,,MAL-2026-22409
 regactjs,1.1.2,MAL-2026-7381
 regactjs,1.1.4,MAL-2026-7381
 regactjs,8.7.6,MAL-2026-7381
@@ -32143,6 +32189,7 @@ sanantonio,,MAL-2026-20244
 sandbox-hooks,0.0.1-security,MAL-2026-525
 sandbox-hooks,1.0.0,MAL-2026-525
 sandbox-hooks,99.0.0,MAL-2026-525
+sandbox_mywava,,MAL-2026-22419
 sanitize-url,8.9.9,MAL-2026-2701
 sanka-baileyss,1.8.4,MAL-2026-20948
 sanka-baileyss,2.4.4,MAL-2026-20948
@@ -33027,6 +33074,7 @@ shikimori-baileys,1.0.0,MAL-2026-20781
 shikimori-baileys,1.0.2,MAL-2026-20781
 shin-yagami,2.0.4,MAL-2026-19015
 shiphero-dashboard,1.1.0,MAL-2026-7419
+shipsy-helper,,MAL-2026-22393
 shiroai,2.0.4,MAL-2026-4669
 shiroai,2.0.5,MAL-2026-4669
 shiroai,2.0.6,MAL-2026-4669
@@ -33584,6 +33632,7 @@ something-not-in-cache,99.0.0,MAL-2025-49435
 something-not-in-cache,9999.0.0,MAL-2025-49435
 somsodamsd,,MAL-2026-582
 sonia3-npm-js,1.0.0,MAL-2025-192670
+sonic-trading-lab,,MAL-2026-22420
 sonmors,2.11.2,MAL-2026-16055
 sonsonsahur,1.0.0,MAL-2026-14466
 sophia-ctf-probe-7f3c,1.0.0,MAL-2026-22340
@@ -36094,6 +36143,7 @@ typedoc-xyz,0.28.19,MAL-2026-14513
 typeface-maison-neue,99.0.0,MAL-2025-192881
 typeorm-encrypt,1.0.1,MAL-2026-5633
 typeorm-encrypt,1.0.2,MAL-2026-5633
+types_test,,MAL-2026-22421
 typescipt-cli,1.0.0,MAL-2026-14146
 typescipt-core,1.0.0,MAL-2026-14147
 typescirpt-cli,1.0.0,MAL-2026-14148
@@ -36990,6 +37040,8 @@ w-screenctl,1.0.4,MAL-2026-13618
 w-screenctl,1.0.6,MAL-2026-13618
 w-screenctl,1.0.7,MAL-2026-13618
 w34eypfh_kx,,MAL-2026-21405
+waapico,,MAL-2026-22422
+waapico_multidevice,,MAL-2026-22423
 wac-atl-context,99.9.1,MAL-2026-6671
 wac-react,99.99.1,MAL-2026-200
 wac-react-dom,99.99.1,MAL-2026-201
@@ -37249,6 +37301,10 @@ whatsadmaidk,2.0.0,MAL-2026-10396
 whatsapp-core-auth-drzak,99.9.9,MAL-2026-1404
 whatsapp-fastdesk-utils-drzak,99.9.9,MAL-2026-1405
 whatsgoodlookingbabycreed,1.0.0,MAL-2026-14470
+whatshay,,MAL-2026-22424
+whatsva,,MAL-2026-22425
+whatsvamd,,MAL-2026-22426
+whatsvi,,MAL-2026-22427
 when-you-finish-saving-the-world-2023-hdhub4u-filmyzilla,,MAL-2026-21407
 where-to-watch-legion-of-super-heroes-2023-full-movies-online-at-alone-home,,MAL-2026-21408
 where-to-watch-the-quest-for-tom-sawyers-gold-online-2023-fullmovies-downlad,,MAL-2026-21409
@@ -37934,6 +37990,38 @@ zubn7b,,MAL-2026-18044
 zwplayer-react-sl,,MAL-2026-21113
 zwplayer-vue2x,1.0.35,MAL-2026-21048
 zwplayer-vue2x,1.0.36,MAL-2026-21048
+zwplayervue3,1.0.19,MAL-2026-22394
+zwplayervue3,1.0.20,MAL-2026-22394
+zwplayervue3,1.0.21,MAL-2026-22394
+zwplayervue3,1.0.22,MAL-2026-22394
+zwplayervue3,1.0.23,MAL-2026-22394
+zwplayervue3,1.0.24,MAL-2026-22394
+zwplayervue3,1.0.25,MAL-2026-22394
+zwplayervue3,1.0.26,MAL-2026-22394
+zwplayervue3,1.0.27,MAL-2026-22394
+zwplayervue3,1.0.28,MAL-2026-22394
+zwplayervue3,1.0.29,MAL-2026-22394
+zwplayervue3,1.0.30,MAL-2026-22394
+zwplayervue3,1.0.31,MAL-2026-22394
+zwplayervue3,1.0.32,MAL-2026-22394
+zwplayervue3,1.0.33,MAL-2026-22394
+zwplayervue3,1.0.34,MAL-2026-22394
+zwplayervue3,1.0.35,MAL-2026-22394
+zwplayervue3,1.0.36,MAL-2026-22394
+zwplayervue3,1.1.0,MAL-2026-22394
+zwplayervue3,1.1.1,MAL-2026-22394
+zwplayervue3,1.1.10,MAL-2026-22394
+zwplayervue3,1.1.11,MAL-2026-22394
+zwplayervue3,1.1.12,MAL-2026-22394
+zwplayervue3,1.1.13,MAL-2026-22394
+zwplayervue3,1.1.2,MAL-2026-22394
+zwplayervue3,1.1.3,MAL-2026-22394
+zwplayervue3,1.1.4,MAL-2026-22394
+zwplayervue3,1.1.5,MAL-2026-22394
+zwplayervue3,1.1.6,MAL-2026-22394
+zwplayervue3,1.1.7,MAL-2026-22394
+zwplayervue3,1.1.8,MAL-2026-22394
+zwplayervue3,1.1.9,MAL-2026-22394
 zxcvb90-utils-helper,1.0.1,MAL-2026-19228
 zxhgssiyluwxchn,1.0.0,MAL-2026-17941
 zyleys,1.0.0,MAL-2026-19050
