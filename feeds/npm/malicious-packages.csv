@@ -5052,6 +5052,7 @@ Package,Version,MalId
 @cygnus-finance/sdk,,MAL-2026-19983
 @cygnusfi/sdk,,MAL-2026-19984
 @cynb666/taffy-ver,1.0.10,MAL-2026-22214
+@cynb666/taffy-ver,1.0.11,MAL-2026-22214
 @cynb666/taffy-ver,1.0.20,MAL-2026-22214
 @cynb666/taffy-ver,1.0.8,MAL-2026-22214
 @cynb666/taffy-ver,1.0.9,MAL-2026-22214
@@ -9316,6 +9317,7 @@ Package,Version,MalId
 @kelvdra/baileys,1.0.6-rc.5,MAL-2026-17362
 @kelvdra/baileys,1.0.6-rc.6,MAL-2026-17362
 @kennylindahl/malicious-npm-package,,MAL-2023-1043
+@kestiro/cli-linux-arm64,0.1.1,MAL-2027-4
 @kevin-b2t/baileys,1.0.4,MAL-2026-18855
 @keybank/fetlife-assets,,MAL-2022-376
 @keydev/pino-pretty-logger,1.1.0,MAL-2026-7080
@@ -14739,6 +14741,7 @@ Package,Version,MalId
 @pasqua-baileys/baileys,2.8.8,MAL-2026-18629
 @pasqua-baileys/baileys,2.8.9,MAL-2026-18629
 @pasqua-dev/baileys,2.1.1,MAL-2026-22456
+@pasqua-dev/baileys,2.1.3,MAL-2026-22456
 @passit/fetlife-assets,,MAL-2022-497
 @patheon-systems/workspace-configs,99.9.0,MAL-2025-1204
 @patheon-systems/workspace-configs,99.9.1,MAL-2025-1204
@@ -15991,6 +15994,7 @@ Package,Version,MalId
 @rootenterprise/rootrename,1.0.9,MAL-2026-21757
 @rootenterprise/rootrework,1.0.1,MAL-2026-21758
 @rosyn/whats,0.1.10,MAL-2026-22481
+@rosyn/whats,0.1.12,MAL-2026-22481
 @rothaus/falcologgerinternalstate,,MAL-2026-1303
 @row-components/pricing-embedded-sui,0.0.1-security,MAL-2026-526
 @row-components/pricing-embedded-sui,77.7.7,MAL-2026-526
@@ -19230,6 +19234,7 @@ Package,Version,MalId
 @teamteanpm2024/voluptatibus-sequi-dolorem,,MAL-2025-9558
 @teamteanpm2024/voluptatum-eum-doloribus,,MAL-2025-42923
 @teamteanpm2024/voluptatum-totam-ullam,,MAL-2025-42924
+@teamx32/baileys,1.3.2,MAL-2026-22531
 @teasource/ad-nam-doloremque,,MAL-2025-42925
 @teasource/aliquid-eos-delectus-quas,,MAL-2025-9559
 @teasource/asperiores-error-dolor,,MAL-2025-42926
@@ -19380,6 +19385,7 @@ Package,Version,MalId
 @texashealth/fetlife-assets,,MAL-2022-635
 @tezign/html-webpack-plugin,,MAL-2025-190916
 @tfnb666/taffy-ver,1.0.39,MAL-2026-22353
+@tfnb666/taffy-ver,1.0.43,MAL-2026-22353
 @tfnb666/taffy-ver,1.0.50,MAL-2026-22353
 @tfnb666/taffy-ver,1.0.55,MAL-2026-22353
 @than-xs/libsignal-node,,MAL-2026-2848
@@ -21798,6 +21804,7 @@ Package,Version,MalId
 @yane88/workbuddy-03,1.0.1,MAL-2026-15667
 @yane88/workbuddy-03,1.0.2,MAL-2026-15667
 @yane88/workbuddy-03,1.0.3,MAL-2026-15667
+@yanzzxd/baileys,1.0.1,MAL-2026-22532
 @yaoii-bails/baileys,,MAL-2026-1123
 @yaoii-bails/libsignal-node,,MAL-2026-1124
 @yaoii-bails/libsignall-node,,MAL-2026-1125
@@ -146847,6 +146854,7 @@ mcp-server-supabase,0.0.2,MAL-2026-5485
 mcp-server-todo,,MAL-2026-2328
 mcp-strict-payload-validator,,MAL-2026-20977
 mcp-telecom-resource-schema,,MAL-2026-20978
+mcp-usdt-invoice,1.0.0,MAL-2026-22534
 mcp-use,1.4.2,MAL-2025-190923
 mcp-use,1.4.3,MAL-2025-190923
 mcp-util-helpers,1.0.0,MAL-2026-13880
@@ -209968,6 +209976,7 @@ ssr-catalogue-sfcc,99.99.4,MAL-2026-2391
 ssr-data-router,,MAL-2025-1627
 ssr-dom-shim,213.21.24,MAL-2024-9867
 ssr-frontend,1.0.0,MAL-2025-33885
+ssrce-pkgpub-probe-cec9d9,1.1.15,MAL-2027-1
 sss2h,0.0.6,MAL-2024-11106
 sssaya-salwa-tea,,MAL-2025-178693
 ssssaya-salwa-tea,,MAL-2025-178694
@@ -234754,6 +234763,7 @@ updated-gen-erator-ott-navigator-iptv-h-a-c-k-gen-erat-or-aggjfz,,MAL-2026-20934
 updated-gen-erator-producer-h-a-c-k-gen-erat-or-g8pi55,,MAL-2026-18568
 updated-gen-erator-rainbow-six-mobile-h-a-c-k-gen-erat-or-1179lh,,MAL-2026-18569
 updated-gen-erator-shadow-brides-h-a-c-k-gen-erat-or-wr1gf9,,MAL-2026-20935
+updated-license-checker,1.0.0,MAL-2026-22535
 updated-object-diff,,MAL-2022-6802
 updated-script-50-50-pick-a-door-script-rooms-check-vr6en2,,MAL-2024-9193
 updated-script-poop-with-friends-script-0rxgqp,,MAL-2024-9194
@@ -235859,6 +235869,7 @@ usb_dev,,MAL-2025-191531
 usbcan,,MAL-2025-37961
 uscpi-one-adapter,,MAL-2022-6862
 usdc.js,1.0.0,MAL-2024-11223
+usdt-invoice-no-kyc,1.2.1,MAL-2026-22536
 use-feature-flags-plugin,99.0.0,MAL-2026-2660
 use-form-builder-plugin,,MAL-2026-2529
 use-http-2,1.0.0,MAL-2024-3804
@@ -241301,6 +241312,8 @@ vite-paypal,1.0.0,MAL-2025-717
 vite-paypal,1.2.3,MAL-2025-717
 vite-paypal,10.9.9,MAL-2025-717
 vite-paypal,9.9.9,MAL-2025-717
+vite-plugin-asset-stamp,1.0.0,MAL-2027-2
+vite-plugin-asset-stamp,1.0.1,MAL-2027-2
 vite-plugin-bar-plus,1.0.47,MAL-2026-20289
 vite-plugin-bug-tracker,1.0.0,MAL-2026-14479
 vite-plugin-bug-tracker,1.1.0,MAL-2026-14479

@@ -2914,6 +2914,7 @@ Package,Version,MalId
 @cygnus-finance/sdk,,MAL-2026-19983
 @cygnusfi/sdk,,MAL-2026-19984
 @cynb666/taffy-ver,1.0.10,MAL-2026-22214
+@cynb666/taffy-ver,1.0.11,MAL-2026-22214
 @cynb666/taffy-ver,1.0.20,MAL-2026-22214
 @cynb666/taffy-ver,1.0.8,MAL-2026-22214
 @cynb666/taffy-ver,1.0.9,MAL-2026-22214
@@ -4895,6 +4896,7 @@ Package,Version,MalId
 @kelvdra/baileys,1.0.6-rc.4,MAL-2026-17362
 @kelvdra/baileys,1.0.6-rc.5,MAL-2026-17362
 @kelvdra/baileys,1.0.6-rc.6,MAL-2026-17362
+@kestiro/cli-linux-arm64,0.1.1,MAL-2027-4
 @kevin-b2t/baileys,1.0.4,MAL-2026-18855
 @keydev/pino-pretty-logger,1.1.0,MAL-2026-7080
 @keyv/bigmap,6.0.0,MAL-2026-12007
@@ -7113,6 +7115,7 @@ Package,Version,MalId
 @pasqua-baileys/baileys,2.8.8,MAL-2026-18629
 @pasqua-baileys/baileys,2.8.9,MAL-2026-18629
 @pasqua-dev/baileys,2.1.1,MAL-2026-22456
+@pasqua-dev/baileys,2.1.3,MAL-2026-22456
 @patternfly-4/quickstarts,9.9.9,MAL-2026-11219
 @patternfly-4/react-core,9.9.9,MAL-2026-11220
 @patternfly-4/react-table,9.9.9,MAL-2026-11221
@@ -7765,6 +7768,7 @@ Package,Version,MalId
 @rootenterprise/rootrename,1.0.9,MAL-2026-21757
 @rootenterprise/rootrework,1.0.1,MAL-2026-21758
 @rosyn/whats,0.1.10,MAL-2026-22481
+@rosyn/whats,0.1.12,MAL-2026-22481
 @rothaus/falcologgerinternalstate,,MAL-2026-1303
 @row-components/pricing-embedded-sui,0.0.1-security,MAL-2026-526
 @row-components/pricing-embedded-sui,77.7.7,MAL-2026-526
@@ -9853,6 +9857,7 @@ Package,Version,MalId
 @team-event/v2,1.2.9213,MAL-2025-47051
 @teamqadeer1/baileys,1.0.0,MAL-2026-18903
 @teamqadeer1/baileys,1.0.1,MAL-2026-18903
+@teamx32/baileys,1.3.2,MAL-2026-22531
 @tech-global/internal-gateway-core,50.50.50,MAL-2026-3258
 @tekmidian/pai,1.0.10,MAL-2026-18205
 @tekmidian/pai,1.0.8,MAL-2026-18205
@@ -9883,6 +9888,7 @@ Package,Version,MalId
 @testsecuiitytestme/cache-helper,1.0.6,MAL-2026-18358
 @testsecuiitytestme/cache-helper,1.0.7,MAL-2026-18358
 @tfnb666/taffy-ver,1.0.39,MAL-2026-22353
+@tfnb666/taffy-ver,1.0.43,MAL-2026-22353
 @tfnb666/taffy-ver,1.0.50,MAL-2026-22353
 @tfnb666/taffy-ver,1.0.55,MAL-2026-22353
 @than-xs/libsignal-node,,MAL-2026-2848
@@ -11078,6 +11084,7 @@ Package,Version,MalId
 @yane88/workbuddy-03,1.0.1,MAL-2026-15667
 @yane88/workbuddy-03,1.0.2,MAL-2026-15667
 @yane88/workbuddy-03,1.0.3,MAL-2026-15667
+@yanzzxd/baileys,1.0.1,MAL-2026-22532
 @yaoii-bails/baileys,,MAL-2026-1123
 @yaoii-bails/libsignal-node,,MAL-2026-1124
 @yaoii-bails/libsignall-node,,MAL-2026-1125
@@ -27334,6 +27341,7 @@ mcp-server-supabase,0.0.2,MAL-2026-5485
 mcp-server-todo,,MAL-2026-2328
 mcp-strict-payload-validator,,MAL-2026-20977
 mcp-telecom-resource-schema,,MAL-2026-20978
+mcp-usdt-invoice,1.0.0,MAL-2026-22534
 mcp-util-helpers,1.0.0,MAL-2026-13880
 mcq-session,1.0.3,MAL-2026-14347
 mcq-session,1.0.4,MAL-2026-14347
@@ -33857,6 +33865,7 @@ ssp-config-management-tool,0.0.1-security,MAL-2025-49238
 ssp-config-management-tool,1.0.0,MAL-2025-49238
 ssr-auth-sync,1.6.16,MAL-2026-5934
 ssr-catalogue-sfcc,99.99.4,MAL-2026-2391
+ssrce-pkgpub-probe-cec9d9,1.1.15,MAL-2027-1
 ssweb-wp,1.0.0,MAL-2026-10662
 st-biginteger,5.0.5,MAL-2026-6880
 st-bigintr,5.0.5,MAL-2026-6881
@@ -36496,6 +36505,7 @@ updated-gen-erator-ott-navigator-iptv-h-a-c-k-gen-erat-or-aggjfz,,MAL-2026-20934
 updated-gen-erator-producer-h-a-c-k-gen-erat-or-g8pi55,,MAL-2026-18568
 updated-gen-erator-rainbow-six-mobile-h-a-c-k-gen-erat-or-1179lh,,MAL-2026-18569
 updated-gen-erator-shadow-brides-h-a-c-k-gen-erat-or-wr1gf9,,MAL-2026-20935
+updated-license-checker,1.0.0,MAL-2026-22535
 updated-today-gen-cyber-fighters-h-a-c-k-gen-erat-or-zxhk7d,,MAL-2026-20936
 updated-today-gen-dr-parking-4-h-a-c-k-gen-erat-or-hmdcsa,,MAL-2026-18570
 updated-today-gen-photo-lab-pro-h-a-c-k-gen-erat-or-ofgpju,,MAL-2026-18571
@@ -36551,6 +36561,7 @@ urti,1.0.2,MAL-2026-1871
 urti,1.0.4,MAL-2026-1871
 usaa-authentication-mocks,,MAL-2026-25
 usage-tracker-janus,1.6222.0,MAL-2025-192644
+usdt-invoice-no-kyc,1.2.1,MAL-2026-22536
 use-feature-flags-plugin,99.0.0,MAL-2026-2660
 use-form-builder-plugin,,MAL-2026-2529
 use-sync-external-store-shim,1.0.0,MAL-2024-3805
@@ -36928,6 +36939,8 @@ vite-enhancer-config,1.3.6,MAL-2026-5850
 vite-json-config,1.0.5,MAL-2026-4705
 vite-json-pwa,1.1.1,MAL-2026-6969
 vite-json-pwa,1.1.2,MAL-2026-6969
+vite-plugin-asset-stamp,1.0.0,MAL-2027-2
+vite-plugin-asset-stamp,1.0.1,MAL-2027-2
 vite-plugin-bar-plus,1.0.47,MAL-2026-20289
 vite-plugin-bug-tracker,1.0.0,MAL-2026-14479
 vite-plugin-bug-tracker,1.1.0,MAL-2026-14479
