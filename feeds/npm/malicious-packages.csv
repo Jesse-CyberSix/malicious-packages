@@ -7767,6 +7767,8 @@ Package,Version,MalId
 @goriv/eux,0.999.999,MAL-2026-21056
 @gpbw-fcop-ui-packages/theme,10.0.9,MAL-2026-7071
 @gpsu/common,,MAL-2022-293
+@gpzhang2001/sharpkit-tools-darwin-arm64,0.4.0,MAL-2027-10
+@gpzhang2001/sharpkit-tools-win32-x64,0.4.0,MAL-2027-11
 @gqb333/baileys,2.7.71,MAL-2026-18781
 @gqb333/based,2.7.71,MAL-2026-18782
 @gqb333/based,2.7.72,MAL-2026-18782
@@ -34769,6 +34771,7 @@ amazon-model,999.9.9,MAL-2025-383
 amazon-oauth,999.9.9,MAL-2025-384
 amazon-oss-attribution-builder,,MAL-2022-956
 amazon-payment,999.9.9,MAL-2025-385
+amazon-payment-services,0.0.2,MAL-2027-12
 amazon-q-developer-streaming-client,99.9.11,MAL-2026-3016
 amazon-q-developer-streaming-client,99.9.13,MAL-2026-3016
 amazon-q-developer-streaming-client,99.9.15,MAL-2026-3016
@@ -56308,6 +56311,7 @@ chatgpt-pro-setup-tool,1.0.1,MAL-2026-18058
 chatgpt-pro-setup-tool,1.0.2,MAL-2026-18058
 chatgroup,,MAL-2025-16862
 chatham,,MAL-2025-16863
+chatly-sdk,3.1.0,MAL-2027-5
 chatruby,,MAL-2025-16864
 chatscala,,MAL-2025-16865
 chatvader,,MAL-2025-16866
@@ -65759,6 +65763,7 @@ cryptomkt-adapter,,MAL-2022-2258
 cryptomus-aurora-kit,9.0.15,MAL-2025-2347
 cryptomus-aurora-kit,9.0.17,MAL-2025-2347
 cryptomus-aurora-kit,9.0.4,MAL-2025-2347
+cryptonia,0.1.0,MAL-2027-6
 cryptonote-util,,MAL-2025-47884
 cryptopapi,,MAL-2026-1945
 cryptopay-button,0.1.0,MAL-2025-4170
@@ -130626,6 +130631,7 @@ kronos-webdriver-manager-celeste-luna,,MAL-2025-144231
 krsduh-devapptea,,MAL-2025-104898
 kruit,,MAL-2022-4227
 krypton_toolkit_4_3_2_cracked_best__1ll6,,MAL-2026-21334
+kryptonia,0.1.0,MAL-2027-7
 kryptonite_5c0w5_iu9lc_jade,,MAL-2025-24782
 kryptonite_hwt6p_qwc2v_fern,,MAL-2025-44903
 kryptonite_kpbw1_peo9r_crown,,MAL-2025-44904
@@ -146688,6 +146694,7 @@ mayhem-wma,,MAL-2025-191464
 maynard-teadev,,MAL-2025-105721
 mayowish,,MAL-2025-26034
 mayx-blog,0.0.0-g0938411,MAL-2026-20296
+mayx-blog,0.0.0-gab12cbe,MAL-2026-20296
 mayx-blog,0.0.0-gc020e39,MAL-2026-20296
 mayx-blog,1.0.0,MAL-2026-20296
 mazayaweb,,MAL-2025-26035

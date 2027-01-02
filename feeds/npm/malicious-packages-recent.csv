@@ -4136,6 +4136,8 @@ Package,Version,MalId
 @goriv/dt-lib-lumberjack,0.999.999,MAL-2026-21055
 @goriv/eux,0.999.999,MAL-2026-21056
 @gpbw-fcop-ui-packages/theme,10.0.9,MAL-2026-7071
+@gpzhang2001/sharpkit-tools-darwin-arm64,0.4.0,MAL-2027-10
+@gpzhang2001/sharpkit-tools-win32-x64,0.4.0,MAL-2027-11
 @gqb333/baileys,2.7.71,MAL-2026-18781
 @gqb333/based,2.7.71,MAL-2026-18782
 @gqb333/based,2.7.72,MAL-2026-18782
@@ -12673,6 +12675,7 @@ amapcn,0.3.2,MAL-2026-4127
 amar_chitra_katha_mahabharata_cbr_file_patched_qs1,,MAL-2026-21266
 amazon-core,99.1.1,MAL-2026-7110
 amazon-data,99.1.1,MAL-2026-7111
+amazon-payment-services,0.0.2,MAL-2027-12
 amazon-q-developer-streaming-client,99.9.11,MAL-2026-3016
 amazon-q-developer-streaming-client,99.9.13,MAL-2026-3016
 amazon-q-developer-streaming-client,99.9.15,MAL-2026-3016
@@ -15797,6 +15800,7 @@ chatgpt-pro-activator,1.0.3,MAL-2026-18057
 chatgpt-pro-setup-tool,1.0.0,MAL-2026-18058
 chatgpt-pro-setup-tool,1.0.1,MAL-2026-18058
 chatgpt-pro-setup-tool,1.0.2,MAL-2026-18058
+chatly-sdk,3.1.0,MAL-2027-5
 cheaty-sync-bot,1.0.0,MAL-2026-4518
 check-audit,99.9.1,MAL-2026-13976
 check-error-util,2.1.3,MAL-2026-5527
@@ -17163,6 +17167,7 @@ cryptodao-sdk,99.99.99,MAL-2026-5969
 cryptodao-signer,99.99.99,MAL-2026-5977
 cryptodao-types,99.99.99,MAL-2026-5970
 cryptodao-utils,99.99.99,MAL-2026-5978
+cryptonia,0.1.0,MAL-2027-6
 cryptopapi,,MAL-2026-1945
 cryptostock,1.0.0,MAL-2026-13693
 cryptostock,1.0.1,MAL-2026-13693
@@ -25918,6 +25923,7 @@ kreactjs,1.1.2,MAL-2026-7307
 kreactjs,1.1.4,MAL-2026-7307
 kreactjs,8.7.6,MAL-2026-7307
 krypton_toolkit_4_3_2_cracked_best__1ll6,,MAL-2026-21334
+kryptonia,0.1.0,MAL-2027-7
 ksbackgroundtask,1.9.9,MAL-2024-2585
 ksdsjdksjmncnjsdmsnd,8.2.9,MAL-2024-11377
 kskjdksjdks,1.1.2,MAL-2024-11378
@@ -27238,6 +27244,7 @@ matrixkit-js,1.0.0,MAL-2026-16095
 maximumsats-mcp,1.0.0,MAL-2026-11471
 maxixy-cli,0.15.11,MAL-2026-4607
 mayx-blog,0.0.0-g0938411,MAL-2026-20296
+mayx-blog,0.0.0-gab12cbe,MAL-2026-20296
 mayx-blog,0.0.0-gc020e39,MAL-2026-20296
 mayx-blog,1.0.0,MAL-2026-20296
 mazemap,99.9.1,MAL-2026-5448
